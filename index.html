@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="data:,">
 <title>Zihinsel Dönüşüm Semineri</title>
-<!-- derleme 2026-12-09 15:51 · zk-seminer-ust-surum · 155 slayt · kaynak 111/111 -->
+<!-- derleme 2026-12-09 16:35 · zk-seminer-ust-surum · 155 slayt · kaynak 111/111 -->
 <script>window.__zkHatalar = []; window.addEventListener('error', function (e) { window.__zkHatalar.push(String(e.message || 'hata') + (e.lineno ? ' (satır ' + e.lineno + ')' : '')); });</script>
 <style>
 /* Zihin Kodlama UI Dili — generated from tokens.json */
@@ -415,6 +415,21 @@ html.metin-hizli::view-transition-group(*), html.metin-hizli::view-transition-ol
 .slayt [data-acilis], .slayt [data-efekt], .slayt [data-kinetik], .slayt [data-birles], .slayt .k, .slayt [data-isaret] { transition: none; }
 .slayt [data-acilis]:not(.gorunur), .slayt [data-efekt]:not(.gorunur), .slayt [data-kinetik]:not(.gorunur) { transform: none; }
 .slayt [data-acilis="ciz"] { transition: none; }
+/* Hareket dili (9 Aralık) · jest: yazısız SVG parçası (göz kapağı, figür duruşu) data-isaret="k" ile k. basışta yeni duruşa
+   geçer. Son kare CSS'tedir (.isaretli); geçiş tek eğri (E_SINEMA) ve token süreyle bir kez oynar; geri, atlama, yakala ve
+   azaltılmış harekette anlık. Kalem altı data-isaret ile geldiğinde de çizilerek gelir (anlık değil). */
+.slayt .jest[data-isaret] { transition: transform var(--jest-sure, var(--sure-yavas)) var(--e-sinema) var(--gecikme, 0ms), d var(--jest-sure, var(--sure-yavas)) var(--e-sinema) var(--gecikme, 0ms); }
+.slayt .kalem-alti[data-isaret].isaretli { transition: background-size var(--sure-yavas) var(--e-kalem) var(--gecikme, 0ms); }
+/* Hareket dili · kontur figür (kf) ve çizgi göz: yetişkin oran, yüz yok; 3 sp çizgi gecede krem, kağıtta lacivert. Gövde ve
+   baş yüzey rengiyle dolu (yalnız arkadaki çizgiyi örter, görünür dolgu değildir). Turuncu yalnız anlam izi (kf-v). */
+.kf-sahne { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; pointer-events: none; z-index: 0; }
+.kf-c { fill: none; stroke: var(--z-metin); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.kf-c.kf-d { fill: var(--z-zemin); }
+.kf-c.kf-v, .kf-v { stroke: var(--z-isaret); }
+.kf-vd { fill: var(--z-isaret); stroke: none; }
+.kf-ince { stroke-width: 2; }
+/* jest ekseni satır içi transform-origin ile sahne koordinatında verilir (view-box: kullanıcı koordinatı) */
+.kf, .kf-ust, .kf-bas, .kf-kol, .kf-onkol, .kf-govde, .kf-bacak, .kf-vd { transform-box: view-box; }
 /* Kit · metin_gecisi. engine.js yazı taşıyan öğeye data-metin-tasir yazar (kendi metni ya da içinde görünür metin;
    yalnız görsel, SVG, tuval taşıyan öğe yazı sayılmaz). "hizli": CSS açılması 170 ms (yaz 200 ms), gecikme en çok
    60 ms. "yok": yazı taşıyan öğe anında açılır. "kelime" ve yazısız öğeler seminer süreleriyle açılır. */
@@ -424,6 +439,7 @@ html.metin-yok .slayt [data-metin-tasir], html.metin-yok .slayt [data-metin-tasi
 @media (prefers-reduced-motion: reduce) {
   .slayt [data-adim], .slayt .sahne-efekt, #dunya, .z-kat { transition-duration: 1ms !important; transition-delay: 0ms !important; }
   .slayt [data-adim]:not(.gorunur) { transform: none !important; }
+  .slayt .jest[data-isaret], .slayt .kalem-alti[data-isaret] { transition-duration: 1ms !important; transition-delay: 0ms !important; }
 }
 
 /* ------------------------------------------- Motor ekleri · kayan şerit -- */
@@ -459,18 +475,17 @@ html.kayan-acik #slaytlar [data-kayan] .kayan-kopya { visibility: inherit; }
 [data-zemin="kagit"] .k-anahtar:not([data-isaret]), [data-zemin="kagit"] .k-anahtar.isaretli { color: var(--z-guclu); }
 
 /* ------------------------------------------------ Mürekkep (B) -------- */
-/* .kalem + data-isaret="k": k. basışta üstü kalemle çizilir, yazı söner. */
+/* .kalem + data-isaret="k": k. basışta üstü kalemle çizilir; yazı tam renkte kalır. */
 .kalem { position: relative; display: inline-block; transition: color 300ms var(--egri-yerles) 180ms; }
 .kalem::after { content: ""; position: absolute; left: 0; right: 0; top: 54%; height: .09em; min-height: 5px; background: var(--z-isaret);
   transform: scaleX(0) rotate(-1.2deg); transform-origin: left center; transition: transform 320ms var(--e-kalem) var(--gecikme, 0ms); }
-.kalem.isaretli { color: var(--z-sonuk); }
+/* hareket dili (9 Aralık): üstü çizilen yazı tam renkte kalır; soluk yok (tek istisna eski fiyat) */
 .kalem.isaretli::after { transform: scaleX(1) rotate(-1.2deg); }
 /* .kalem-alti: kalemle altı çizilir; içinde bulunduğu öğe görününce (ya da data-isaret ile) çizgi kendini çizer */
 .kalem-alti { position: relative; display: inline; background: linear-gradient(var(--z-isaret), var(--z-isaret)) no-repeat 0 94% / 100% .1em;
   -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background-size 640ms var(--e-kalem) 420ms; }
 .slayt:not(.etkin) .kalem-alti, .slayt [data-adim]:not(.gorunur) .kalem-alti, .kalem-alti[data-adim]:not(.gorunur), .kalem-alti[data-isaret]:not(.isaretli) { background-size: 0% .1em; transition-duration: 1ms; transition-delay: 0ms; }
-/* .geri + data-isaret="k": k. basışta geri çekilir (sarsılır, söner): eski kod, eski fiyat */
-.geri.isaretli { opacity: .7; }
+/* .geri + data-isaret="k": k. basışta bir kez geri çekilir; sönmez (hareket dili, 9 Aralık): eski kod, eski fiyat */
 /* .yan + data-isaret="k": k. basışta turuncu yanar */
 .yan.isaretli { color: var(--z-anlam); }
 .yan, .dik-kal { display: inline-block; }
@@ -556,13 +571,12 @@ svg text.t-taban, svg text.t-okuma, svg text.t-alt { fill: currentColor; }
 .kunye dd { font-size: var(--t-taban); line-height: 1.4; font-weight: 500; color: var(--z-metin); }
 .kunye--yan > div { grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 32px; }
 .kunye--yan dd { font-size: var(--t-okuma); font-weight: 700; color: var(--z-guclu); text-align: right; white-space: nowrap; }
-/* Madde listesi: düğüm imi; etkin madde turuncu düğüm + halka; geçen madde söner */
+/* Madde listesi: düğüm imi; etkin madde turuncu düğüm + halka; geçen madde tam renkte kalır (hareket dili, 9 Aralık) */
 .liste { list-style: none; display: grid; gap: 28px; counter-reset: madde; }
 .liste > li { position: relative; padding-left: 72px; font-size: var(--t-okuma); line-height: 1.3; font-weight: 500; color: var(--z-metin); }
 .liste > li::before { content: ""; position: absolute; left: 8px; top: calc(.65em - 10px); width: 20px; height: 20px; border-radius: var(--dugum); background: var(--z-dugum);
   transition: background-color var(--sure-hizli) var(--egri-guclu), box-shadow var(--sure-hizli) var(--egri-guclu); }
 .liste > li.simdi::before { background: var(--z-isaret); box-shadow: 0 0 0 6px var(--z-zemin), 0 0 0 9px var(--z-isaret); }
-.liste > li.gecti { color: var(--z-sonuk); }
 .liste--sayili > li { counter-increment: madde; padding-left: 96px; }
 .liste--buyuk > li { font-size: var(--t-alt); }
 .liste--taban { gap: 16px; }
@@ -573,9 +587,8 @@ svg text.t-taban, svg text.t-okuma, svg text.t-alt { fill: currentColor; }
 .liste--buyuk.liste--sayili > li { padding-left: 112px; }
 .liste--sayili > li::before { content: counter(madde) "."; left: 0; top: 0; width: auto; height: auto; border-radius: 0; background: none; font-weight: 800; color: var(--z-ikincil); }
 .liste--sayili > li.simdi::before { background: none; box-shadow: none; color: var(--z-isaret); }
-.liste--sayili > li.gecti::before { color: var(--z-sonuk); }
 /* v2 · liste--omurga (B+C): solda kalem omurgası, her maddede düğüm ve iki haneli numara.
-   Etkin madde turuncu düğüm + halka; geçenler sakinleşir. Omurga slayt açılınca kendini çizer. */
+   Etkin madde turuncu düğüm + halka; geçenler tam renkte kalır. Omurga slayt açılınca kendini çizer. */
 .liste--omurga { position: relative; gap: 30px; padding-left: 0; }
 .liste--omurga::before { content: ""; position: absolute; left: 13px; top: 18px; bottom: 18px; width: 3px; background: var(--z-cizgi-guclu); opacity: .35; transform-origin: 50% 0; transition: transform 900ms var(--e-kalem) 300ms; }
 .slayt:not(.etkin) .liste--omurga::before { transform: scaleY(0); transition-duration: 1ms; transition-delay: 0ms; }
@@ -588,7 +601,6 @@ svg text.t-taban, svg text.t-okuma, svg text.t-alt { fill: currentColor; }
 .liste--omurga > li > * , .liste--omurga > li { min-width: 0; }
 .liste--omurga > li.simdi::after { color: var(--z-isaret); }
 [data-zemin="kagit"] .liste--omurga > li.simdi::after { color: var(--z-guclu); }
-.liste--omurga > li.gecti::after { color: var(--z-sonuk); }
 .liste--omurga > li > .madde { grid-column: 2; }
 /* v2 · zincir: adım adım uzayan düğüm zinciri (eski kod / yeni kod, süreç). Bağ çizgisi madde gelince çizilir. */
 .zincir { --aralik: 30px; list-style: none; display: grid; gap: var(--aralik); }
@@ -598,9 +610,7 @@ svg text.t-taban, svg text.t-okuma, svg text.t-alt { fill: currentColor; }
 .zincir > li[data-adim]:not(.gorunur)::after { transform: scaleY(0); }
 .zincir > li.simdi::before { background: var(--z-isaret); box-shadow: 0 0 0 7px var(--z-zemin), 0 0 0 10px var(--z-isaret); }
 .zincir > li.gecti { color: var(--z-metin); }
-.zincir > li.zincir-bos::before { background: transparent; box-shadow: inset 0 0 0 4px var(--z-sonuk); }
-.zincir > li.zincir-bos { color: var(--z-sonuk); }
-.zincir--sonuk > li, .zincir--sonuk > li.gecti { color: var(--z-sonuk); }
+.zincir > li.zincir-bos::before { background: transparent; box-shadow: inset 0 0 0 4px var(--z-cizgi-guclu); }
 /* Sonuç bandı (C): kağıtta tek yerde turuncu dolgu, yazı mürekkep */
 .bant { position: relative; display: inline-block; padding: 0 .22em; color: var(--v2-murekkep); }
 .bant::before { content: ""; position: absolute; inset: -.06em 0 -.04em; z-index: -1; background: var(--v2-turuncu); transform-origin: left center; transition: transform 420ms var(--e-vur) 260ms; }
@@ -655,7 +665,7 @@ li .bant { isolation: isolate; }
   -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, .08) 0%, rgba(0, 0, 0, .3) 45%, #000 75%);
           mask-image: linear-gradient(90deg, rgba(0, 0, 0, .08) 0%, rgba(0, 0, 0, .3) 45%, #000 75%); }
 .slayt > .tam-gorsel ~ * { position: relative; z-index: 1; }
-.slayt > .tam-gorsel ~ .blok, .slayt > .tam-gorsel ~ .sayfa, .slayt > .tam-gorsel ~ .yari { position: absolute; }
+.slayt > .tam-gorsel ~ .blok, .slayt > .tam-gorsel ~ .sayfa, .slayt > .tam-gorsel ~ .yari, .slayt > .tam-gorsel ~ .kf-sahne { position: absolute; }
 
 /* ======================================================= Düzen sınıfları ==
    Her slaytta tam bir d-* sınıfı. Ölçüler sahne pikseli; içerik 96 sp güvenli alanın içinde. */
@@ -1221,9 +1231,23 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 /* 1 · kapak: üretimden gelen arka planı kesilmiş portre, çerçevesiz, sahne tabanına oturur */
 [data-bolum="acilis"][data-kaynak="1"] .kapak-portre { right: 140px; top: auto; bottom: 0; width: auto; height: 1080px; }
 [data-bolum="acilis"][data-kaynak="1"] .kapak-portre > img { width: auto; height: 100%; object-fit: contain; -webkit-mask-image: none; mask-image: none; }
-/* 2 · soru: fotoğrafın yüzü sağda kalsın */
-[data-bolum="acilis"][data-kaynak="2"] .tam-gorsel > img { object-position: 100% 50%; }
-[data-bolum="acilis"] .ac-soru2 { max-width: 1040px; }
+/* 2 · hareket dili (9 Aralık): kodla çizilen göz. Giriş: kapalı göz kendini çizer. 1: soru gelir, kapaklar açılır
+   (d yolu, 900 ms, E_SINEMA), iris çizilir, turuncu bebek oturur. 2: "gözleri açık" altı kalemle çizilir, irisin
+   içinde zihin ağı belirir. Portre ve sis kalktı; soru Y77D alanında ortalı, kinetik yok. */
+[data-bolum="acilis"] .ac-goz { position: absolute; left: 560px; top: 236px; width: 800px; height: 280px; overflow: visible; }
+[data-bolum="acilis"] .goz-c { fill: none; stroke: var(--z-metin); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+[data-bolum="acilis"] .ac-goz .goz-ust, [data-bolum="acilis"] .ac-goz .goz-alt { --jest-sure: 900ms; d: path("M20 140Q400 200 780 140"); }
+[data-bolum="acilis"] .ac-goz .goz-ust.isaretli { d: path("M20 140Q400 -60 780 140"); }
+[data-bolum="acilis"] .ac-goz .goz-alt.isaretli { d: path("M20 140Q400 340 780 140"); }
+[data-bolum="acilis"] .goz-bebek { fill: var(--z-isaret); transform-box: fill-box; transform-origin: center; }
+[data-bolum="acilis"] .goz-ag-k { fill: none; stroke: var(--z-metin); stroke-width: 2; stroke-linecap: round; }
+[data-bolum="acilis"] .goz-ag-d { fill: var(--z-metin); }
+[data-bolum="acilis"][data-kaynak="2"] .soru { position: absolute; left: 96px; top: 596px; width: 1728px; max-width: none; text-align: center; }
+[data-bolum="acilis"] .ac-soru2 { max-width: none; }
+/* 3 · köprü: 2. slayttaki göz küçülerek sağ üst köşeye akar (data-tasi) ve açık, ağlı haliyle bekler */
+[data-bolum="acilis"] .ac-goz3 { position: absolute; left: 1424px; top: 104px; width: 400px; height: 140px; overflow: visible; z-index: 1; }
+[data-bolum="acilis"] .ac-goz3 .goz-ag-k { stroke-width: 1.5; }
+[data-bolum="acilis"] .ac-goz3 .goz-c { stroke-width: 2.5; }
 /* 3 · metafor */
 [data-bolum="acilis"].d-iki--satir .iki-sutun { grid-template-columns: 520px minmax(0, 1fr); }
 [data-bolum="acilis"].d-iki--satir .iki { gap: 12px; }
@@ -1319,18 +1343,18 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 
 <!-- ============================================================ 2 · soru (v2: gece, karart ile açılır, doğal fotoğraf) -->
 <section data-no="2" class="slayt d-soru" data-kaynak="2" data-bolum="acilis" data-zemin="gece" data-ag="kapali"
-  data-degisim="v3 sahne efekti: soru gelirken (1) fotoğrafın önüne sis çöker (uyuyarak yaşamak), “gözleri açık” vurgusunda (2) sis çekilir. Fotoğraf sağa alındı; sarı vurgular anahtar kelime; soru imi yazıyla. v2: fotoğraf doğal renkte (kaynak image9015, ton yok), geceye erir; slayt karartla açılır; soru 1. basışta kelime kelime gelir; 2. basışta “gözleri açık” ve “uyuyarak” turuncuya döner ve zıplar (1 adım 2 oldu); ayrı soru imi kaldırıldı.">
-  <figure class="tam-gorsel tam-gorsel--sag"><img src="medya/b01/s002-yuz-dogal.jpg" alt=""></figure>
-  <div data-sahne="sis" data-adim="1" data-cik="2"></div>
+  data-degisim="Hareket dili (9 Aralık): portre ve sis kalktı; kodla çizilen göz geldi. Giriş: kapalı göz kendini çizer. 1. basış: soru tek blok gelir (kinetik yok), göz açılır, iris ve turuncu bebek. 2. basış: tek vurgu, “gözleri açık” altı kalemle çizilir; irisin içinde zihin ağı belirir; “uyuyarak” vurgusuz. Göz 3. slayta küçülerek akar. | v3 sahne efekti: soru gelirken (1) fotoğrafın önüne sis çöker (uyuyarak yaşamak), “gözleri açık” vurgusunda (2) sis çekilir. Fotoğraf sağa alındı; sarı vurgular anahtar kelime; soru imi yazıyla. v2: fotoğraf doğal renkte (kaynak image9015, ton yok), geceye erir; slayt karartla açılır; soru 1. basışta kelime kelime gelir; 2. basışta “gözleri açık” ve “uyuyarak” turuncuya döner ve zıplar (1 adım 2 oldu); ayrı soru imi kaldırıldı.">
+  <svg class="ac-goz" data-tasi="ac-goz" viewBox="0 0 800 280" width="800" height="280" aria-hidden="true" data-ag-kacin focusable="false"><path class="goz-c goz-ust jest" data-isaret="1" pathLength="1" data-acilis="ciz" d="M20 140Q400 200 780 140"/><path class="goz-c goz-alt jest" data-isaret="1" pathLength="1" data-acilis="ciz" d="M20 140Q400 200 780 140"/><path class="goz-c goz-iris" data-adim="1" pathLength="1" data-acilis="ciz" style="--gecikme:450ms" d="M400 56a84 84 0 1 1 0 168a84 84 0 1 1 0 -168"/><g class="goz-ag" data-adim="2"><path class="goz-ag-k" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:200ms" d="M427.1 119.4L450 102"/><path class="goz-ag-k" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:260ms" d="M381.4 168.5L366 192"/><path class="goz-ag-k" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:320ms" d="M450 102L464 152"/><path class="goz-ag-k" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:380ms" d="M464 152L428 196"/><path class="goz-ag-k" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:440ms" d="M366 192L336 146"/><path class="goz-ag-k" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:500ms" d="M336 146L370 88"/><path class="goz-ag-k" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:560ms" d="M370 88L450 102"/><circle class="goz-ag-d" data-acilis="solma" style="--gecikme:500ms" cx="450" cy="102" r="7"/><circle class="goz-ag-d" data-acilis="solma" style="--gecikme:560ms" cx="464" cy="152" r="7"/><circle class="goz-ag-d" data-acilis="solma" style="--gecikme:620ms" cx="428" cy="196" r="7"/><circle class="goz-ag-d" data-acilis="solma" style="--gecikme:680ms" cx="366" cy="192" r="7"/><circle class="goz-ag-d" data-acilis="solma" style="--gecikme:740ms" cx="336" cy="146" r="7"/><circle class="goz-ag-d" data-acilis="solma" style="--gecikme:800ms" cx="370" cy="88" r="7"/></g><circle class="goz-bebek" data-adim="1" data-acilis="olcek" style="--gecikme:700ms" cx="400" cy="140" r="28"/></svg>
   <div class="soru">
-    <h2 class="t-baslik ac-soru2" data-adim="1" data-kinetik>Bir insan hayatı boyunca<br>her an <span class="k-anahtar" data-isaret="2">gözleri açık</span><br>bir şekilde <span class="k-anahtar" data-isaret="2">uyuyarak</span><br>yaşayabilir mi?</h2>
+    <h2 class="t-baslik ac-soru2" data-adim="1"><span class="t-baglam">Bir insan hayatı boyunca her an</span><br><span class="kalem-alti" data-isaret="2">gözleri açık</span> bir şekilde uyuyarak<br>yaşayabilir mi?</h2>
   </div>
 </section>
 
 <!-- ============================================================ 3 · metafor (v2: kağıt, mürekkep) -->
 <section data-no="3" class="slayt d-iki d-iki--satir" data-kaynak="3" data-bolum="acilis" data-zemin="kagit" data-ag="sessiz"
-  data-degisim="v3 metin: iki paragraf çekirdeğe indi (balığın sorusu; “kendi düşünce sisteminin içinde yaşar” + son cümle), tamamı notlarda; ağ sessiz. Başlık slaytla gelir (v5'teki 1. tık kaldırıldı, 7 adım 6 oldu); iki sütun iki satıra çevrildi; turuncu vurgular anahtar kelime; soru imi ve 3×3 nokta süsü kaldırıldı. v2: kağıt yüzey (öğretme); ara başlıklar el yazısı gibi açılır; son cümlenin altı kalemle çizilir. v3: balık geldiğinde (1) üst satırın arkasında su sahnesi (ışık dalgaları, kabarcık), insan eşdeğerine geçerken (4) söner.">
+  data-degisim="Hareket dili (9 Aralık): 2. slayttaki göz küçülerek sağ üst köşeye akar (ortak öğe akışı) ve açık, ağlı haliyle bekler; 4. basıştaki göz çizimiyle aynı temayı taşır. | v3 metin: iki paragraf çekirdeğe indi (balığın sorusu; “kendi düşünce sisteminin içinde yaşar” + son cümle), tamamı notlarda; ağ sessiz. Başlık slaytla gelir (v5'teki 1. tık kaldırıldı, 7 adım 6 oldu); iki sütun iki satıra çevrildi; turuncu vurgular anahtar kelime; soru imi ve 3×3 nokta süsü kaldırıldı. v2: kağıt yüzey (öğretme); ara başlıklar el yazısı gibi açılır; son cümlenin altı kalemle çizilir. v3: balık geldiğinde (1) üst satırın arkasında su sahnesi (ışık dalgaları, kabarcık), insan eşdeğerine geçerken (4) söner.">
   <h2 class="baslik t-baslik" data-kinetik>Gerçeklik Yanılsaması:</h2>
+  <svg class="ac-goz3" data-tasi="ac-goz" viewBox="0 0 400 140" width="400" height="140" aria-hidden="true" data-ag-kacin focusable="false"><path class="goz-c" d="M10 70Q200 -30 390 70"/><path class="goz-c" d="M10 70Q200 170 390 70"/><path class="goz-c" d="M200 28a42 42 0 1 1 0 84a42 42 0 1 1 0 -84"/><path class="goz-ag-k" pathLength="1" d="M213.5 59.7L225 51"/><path class="goz-ag-k" pathLength="1" d="M190.7 84.2L183 96"/><path class="goz-ag-k" pathLength="1" d="M225 51L232 76"/><path class="goz-ag-k" pathLength="1" d="M232 76L214 98"/><path class="goz-ag-k" pathLength="1" d="M183 96L168 73"/><path class="goz-ag-k" pathLength="1" d="M168 73L185 44"/><path class="goz-ag-k" pathLength="1" d="M185 44L225 51"/><circle class="goz-ag-d" cx="225" cy="51" r="3.5"/><circle class="goz-ag-d" cx="232" cy="76" r="3.5"/><circle class="goz-ag-d" cx="214" cy="98" r="3.5"/><circle class="goz-ag-d" cx="183" cy="96" r="3.5"/><circle class="goz-ag-d" cx="168" cy="73" r="3.5"/><circle class="goz-ag-d" cx="185" cy="44" r="3.5"/><circle class="goz-bebek" cx="200" cy="70" r="14"/></svg>
   <div data-sahne="su" data-alan="ust" data-adim="1" data-cik="4"></div>
   <div class="iki">
     <div class="iki-sutun">
@@ -2098,7 +2122,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   data-degisim="Başlık slaytla gelir (10 adım 9 oldu); dev ‘DUR’ yazısı, filigran daire, ‘Panikle’ yazı görseli, ok görseli ve turuncu çarpı daireleri satır içi SVG ile yeniden çizildi; ‘DUR’ tek turuncu öğe (çarpılar olumsuz kavram rengi); onay işaretleri kaldırıldı. v2: gece yüzey (duraklama, DUR anı); dev ‘Dur’ 1. basışta tek başına solar ve ekran durağan kalır (hiçbir şey hareket etmez); eski kodun üç eksiği çarpıyla, ‘Dur’ yalnız turuncu öğe; yeni iç ses 8-9. basışlarda yükselir. Adımlar aynı (9). v3: 8. basışta eski kod (Eski Kod, Panikle, Sorgulama, Strateji, Eylem) söner; ekranda “Dur” ve “Durmak kontrolü geri almaktır.” kalır, 9'da yeni iç ses gelir (aynı anda yalnız eski ya da yeni kod); yazı aynı; ağ sessiz.">
   <h2 class="baslik t-baslik" data-kinetik>Eski kodun çözümsüzlüğünden çıkış: Yeni Zihin Kodunun İlk Adımı</h2>
   <div class="sema-alan sema-alan--dikey">
-    <div class="dur-kap"><p class="t-ekran dur-yazi" data-adim="1" data-efekt="bam">Dur</p>
+    <div class="dur-kap"><p class="t-ekran dur-yazi" data-adim="1" data-efekt="bam" data-bam-sessiz>Dur</p>
     <svg class="sema" viewBox="0 0 1728 380" width="1728" height="380" role="img" aria-label="Dur; eski kod: panikle, sorgulama yok, strateji yok, eylem yok">
       <text class="s-etiket t-alt" data-adim="2" data-cik="8" x="460" y="50">Eski Kod</text>
       <text class="s-etiket s-vurgu t-okuma" data-adim="3" data-cik="8" x="460" y="130">Panikle</text>
@@ -2143,7 +2167,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
     </div>
     <div class="soru-satir" data-adim="5" data-cik="6" data-acilis="yuksel">
       <p class="t-okuma"><b>Gerçek</b></p>
-      <div><p class="t-alt"><span class="anlam" data-efekt="bam" style="display:inline-block; --gecikme:200ms">Hayır</span></p></div>
+      <div><p class="t-alt"><span class="anlam" data-efekt="bam" data-bam-sessiz style="display:inline-block; --gecikme:200ms">Hayır</span></p></div>
     </div>
     <div class="soru-satir" data-adim="6" data-acilis="yuksel">
       <p class="t-okuma"><b>Kontrol</b></p>
@@ -2534,15 +2558,28 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 .slayt[data-bolum="beden-bagimlilik"] .blok--alt .t-alt { max-width: 1500px; }
 .slayt[data-bolum="beden-bagimlilik"].b04-ustte { justify-content: flex-start; padding-top: 150px; }
 .slayt[data-bolum="beden-bagimlilik"].b04-dar780 .metin-dar { max-width: 780px; }
-[data-bolum="beden-bagimlilik"] .b04-sol54 .t-okuma { color: var(--z-ikincil); }
 [data-bolum="beden-bagimlilik"] .b04-hucre .t-taban { max-width: 18ch; }
 .slayt[data-bolum="beden-bagimlilik"].b04-orta { display: flex; flex-direction: column; justify-content: center; }
 .slayt[data-bolum="beden-bagimlilik"].b04-orta .baslik { margin-bottom: 48px; }
-/* v4 hareket (Eren, 29 Kasım): sevimli figürler, deve → uçak yolculuğu, küçük simgeler */
-.slayt[data-bolum="beden-bagimlilik"] .b04-figur { position: absolute; pointer-events: none; z-index: 1; }
-[data-bolum="beden-bagimlilik"] .b04-figur img { display: block; width: 100%; height: auto; }
-.slayt[data-bolum="beden-bagimlilik"] .b04-figur--su { left: var(--kenar); bottom: 56px; width: 220px; }
-.slayt[data-bolum="beden-bagimlilik"] .b04-figur--yuru { right: 120px; bottom: 56px; width: 190px; }
+/* hareket dili (9 Aralık): kilo bölümünde (51-54+) sevimli PNG figürler ve figür ortamı kalktı; yerine yetişkin kontur
+   figürler (kadın ve erkek, yüz yok, çizgi 3 sp). Her jest bir kez oynar (data-isaret, 560 ms, E_SINEMA); döngü yok. */
+[data-bolum="beden-bagimlilik"] .kf-sahne { z-index: 0; }
+[data-bolum="beden-bagimlilik"] .kf-k61 .j-kol-s.isaretli { transform: rotate(-18deg); }
+[data-bolum="beden-bagimlilik"] .kf-k61 .j-onkol-s.isaretli { transform: rotate(-80deg); }
+[data-bolum="beden-bagimlilik"] .kf-k61 .j-kol-d.isaretli { transform: rotate(18deg); }
+[data-bolum="beden-bagimlilik"] .kf-k61 .j-onkol-d.isaretli { transform: rotate(80deg); }
+[data-bolum="beden-bagimlilik"] .kf-e61 .j-bas.isaretli { transform: rotate(10deg); }
+[data-bolum="beden-bagimlilik"] .kf-e61 .j-kol-d.isaretli { transform: rotate(16deg); }
+[data-bolum="beden-bagimlilik"] .kf-e61 .j-onkol-d.isaretli { transform: rotate(84deg); }
+[data-bolum="beden-bagimlilik"] .b61 .j-tum.isaretli { transform: translateY(-14px) scale(.93); --jest-sure: 900ms; }
+[data-bolum="beden-bagimlilik"] .b66 .j-govde.isaretli { transform: scaleX(1.12); }
+[data-bolum="beden-bagimlilik"] .b66 .j-kol-s.isaretli { transform: translateX(-9px); }
+[data-bolum="beden-bagimlilik"] .b66 .j-kol-d.isaretli { transform: translateX(9px); }
+[data-bolum="beden-bagimlilik"] .b69 .j-ust { transform: scaleY(.955); }
+[data-bolum="beden-bagimlilik"] .b69 .j-bas { transform: translateY(5px) rotate(7deg); }
+[data-bolum="beden-bagimlilik"] .b69 .j-ust.isaretli, [data-bolum="beden-bagimlilik"] .b69 .j-bas.isaretli { transform: none; }
+[data-bolum="beden-bagimlilik"] .sema .b04-dugum-son { fill: var(--z-isaret); }
+[data-bolum="beden-bagimlilik"] .sema .b04-kapanis { stroke: var(--z-isaret); }
 .slayt[data-bolum="beden-bagimlilik"].b04-tam { padding: 0; }
 .slayt[data-bolum="beden-bagimlilik"].b04-tam .tam-gorsel .b04-kat { position: absolute; inset: 0; }
 .slayt[data-bolum="beden-bagimlilik"].b04-tam .tam-gorsel .b04-kat img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -2580,8 +2617,9 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </style>
 
 <!-- ============================================================ 51 · kilo: iç sesler (gece: duygu) -->
-<section data-no="61" class="slayt d-liste b04-orta" data-kaynak="51" data-bolum="beden-bagimlilik" data-zemin="gece" data-ag="kapali" data-ortam="figurler" data-ortam-sure="30000"
-  data-degisim="Bölündü (51, 51+): iki yarı tek ekrana sığmadı. Başlık slaytla gelir (v5'teki 1. tık kaldırıldı). Dört iç ses tek tek; fotoğraf (kadın, karnını sıkıyor), balonlar, ikonlar ve alt bant kaldırıldı. Başlık büyük harften cümle düzenine; tırnaklar “ ”. | v2: gece (duygu); başlık kinetik, soru kinetik+anahtar kelime, maddeler omurgada tek tek. | v4: sağ boşta motorun tombul, gülümseyen, el sallayan figürleri (data-ortam figurler, 30 sn sonra durur); cümlelere bakmazlar, yanında dururlar.">
+<section data-no="61" class="slayt d-liste b04-orta" data-kaynak="51" data-bolum="beden-bagimlilik" data-zemin="gece" data-ag="kapali"
+  data-degisim="Hareket dili (9 Aralık): figür ortamı kalktı. Sağda ayna (1. basışta çizilir) ve yansımada bir kadın ile bir erkek; her iç seste tek jest: 2 erkek başını çevirir, 3 kadın kollarını gövdesine kapatır, 4 erkeğin eli karnına gider, 5 ikisi yarım adım geri çekilir. Geçen maddeler tam renkte. | Bölündü (51, 51+): iki yarı tek ekrana sığmadı. Başlık slaytla gelir (v5'teki 1. tık kaldırıldı). Dört iç ses tek tek; fotoğraf (kadın, karnını sıkıyor), balonlar, ikonlar ve alt bant kaldırıldı. Başlık büyük harften cümle düzenine; tırnaklar “ ”. | v2: gece (duygu); başlık kinetik, soru kinetik+anahtar kelime, maddeler omurgada tek tek. | v4: sağ boşta motorun tombul, gülümseyen, el sallayan figürleri (data-ortam figurler, 30 sn sonra durur); cümlelere bakmazlar, yanında dururlar.">
+  <svg class="kf-sahne b61" viewBox="1340 190 500 750" width="500" height="750" style="left:1340px;top:190px;width:500px;height:750px" aria-hidden="true" focusable="false" data-ag-kacin><path class="kf-c" data-adim="1" pathLength="1" data-acilis="ciz" data-ciz-sure="900" d="M1368 214H1808V912H1368Z"/><g class="kf kf-k61 jest j-tum" data-isaret="5" style="transform-origin:1496px 862px"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1472.8 641.2L1470.2 751.6L1469.2 862l-20.7 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1519.2 641.2L1521.8 751.6L1522.8 862l20.7 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1449.1 500.9C1449.1 533.1 1454.6 551.5 1459.2 588.3C1459.2 611.3 1444.5 615.9 1444.5 643.5Q1496 655 1547.5 643.5C1547.5 615.9 1532.8 611.3 1532.8 588.3C1537.4 551.5 1542.9 533.1 1542.9 500.9C1542.9 487.1 1529.8 478.8 1510.1 477.9Q1496 474.2 1481.9 477.9C1462.2 478.8 1449.1 487.1 1449.1 500.9Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1496 465.6V477"/></g><g class="kf-kol jest j-kol-s" data-isaret="3" style="transform-origin:1456px 498.6px"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1456 498.6L1433 586"/><g class="kf-onkol jest j-onkol-s" data-isaret="3" style="transform-origin:1433px 586px"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1433 586L1428.4 655"/></g></g><g class="kf-kol jest j-kol-d" data-isaret="3" style="transform-origin:1536px 498.6px"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1536 498.6L1559 586"/><g class="kf-onkol jest j-onkol-d" data-isaret="3" style="transform-origin:1559px 586px"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1559 586L1563.6 655"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1457.8 467.1C1451.6 440.5 1451.6 393.6 1496 395.5C1540.4 393.6 1540.4 440.5 1534.2 467.1"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1496 403a31.3 31.3 0 1 1 0 62.6a31.3 31.3 0 1 1 0 -62.6"/></g></g></g><g class="kf kf-e61 jest j-tum" data-isaret="5" style="transform-origin:1680px 862px"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1655.6 641.2L1652.9 751.6L1651.8 862l-20.7 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1704.4 641.2L1707.1 751.6L1708.2 862l20.7 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1619.3 500.9C1619.3 533.1 1616.5 551.5 1621.1 588.3C1621.1 611.3 1625.7 615.9 1625.7 643.5Q1680 655 1734.3 643.5C1734.3 615.9 1738.9 611.3 1738.9 588.3C1743.5 551.5 1740.7 533.1 1740.7 500.9C1740.7 487.1 1723.7 478.8 1698.2 477.9Q1680 474.2 1661.8 477.9C1636.3 478.8 1619.3 487.1 1619.3 500.9Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1680 465.6V477"/></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1626.2 498.6L1603.2 586"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1603.2 586L1598.6 655"/></g></g><g class="kf-kol jest j-kol-d" data-isaret="4" style="transform-origin:1733.8px 498.6px"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1733.8 498.6L1756.8 586"/><g class="kf-onkol jest j-onkol-d" data-isaret="4" style="transform-origin:1756.8px 586px"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1756.8 586L1761.4 655"/></g></g><g class="kf-bas jest j-bas" data-isaret="2" style="transform-origin:1680px 465.6px"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1680 403a31.3 31.3 0 1 1 0 62.6a31.3 31.3 0 1 1 0 -62.6"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1647.8 432.7C1645.6 393.6 1714.4 391.7 1712.5 430.5C1697.2 414.9 1667.5 412.4 1647.8 432.7Z"/></g></g></g></svg>
   <h2 class="baslik t-baslik" data-kinetik>Birçok insanın hayatındaki problem:<br>Kilo verememek</h2>
   <p class="t-alt b04-ara" data-adim="1" data-kinetik>Kendine ne <span class="k-anahtar">diyorsun?</span></p>
   <ol class="liste liste--omurga liste--buyuk">
@@ -2593,10 +2631,11 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <section data-no="62" class="slayt d-ifade" data-kaynak="51+" data-bolum="beden-bagimlilik" data-zemin="kagit" data-ag="sessiz"
-  data-degisim="51'in devamı: 'Bu cümlelerdeki nedenler sana mı ait?' (v5 7. ve 8. tık: ok + soru) slayt geçişiyle gelir; ok yerine boşluk. HAYIR, BUNLAR… ve ilke cümlesi cümle düzeninde; 'Hayır' tek adım. Kafa, üç kişi, hedef ikonları ve alt bant kaldırıldı. | v2: kağıt (öğretme); Hayır düşer, ilke cümlesi kalem altı. | v4: 'Hayır' ekrana çarpar (data-efekt bam halka, Eren 29 Kasım); slaytın tek güçlü hareketi, figür eklenmedi.">
+  data-degisim="Hareket dili (9 Aralık): sağ üstte üç “başkası” büstü ve figüre inen ince oklar (dış nedenler). “Hayır” çarpar, sarsıntı yok. 3. basışta oklar söner; figürün göğsünden başına turuncu iç neden çizgisi çıkar, baş halkası turuncu. | 51'in devamı: 'Bu cümlelerdeki nedenler sana mı ait?' (v5 7. ve 8. tık: ok + soru) slayt geçişiyle gelir; ok yerine boşluk. HAYIR, BUNLAR… ve ilke cümlesi cümle düzeninde; 'Hayır' tek adım. Kafa, üç kişi, hedef ikonları ve alt bant kaldırıldı. | v2: kağıt (öğretme); Hayır düşer, ilke cümlesi kalem altı. | v4: 'Hayır' ekrana çarpar (data-efekt bam halka, Eren 29 Kasım); slaytın tek güçlü hareketi, figür eklenmedi.">
+  <svg class="kf-sahne b62" viewBox="1510 100 320 560" width="320" height="560" style="left:1510px;top:100px;width:320px;height:560px" aria-hidden="true" focusable="false" data-ag-kacin><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="600" d="M1560 135a15 15 0 1 1 0 30a15 15 0 1 1 0-30"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="600" style="--gecikme:100ms" d="M1532 202C1532 176 1588 176 1588 202"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="600" style="--gecikme:90ms" d="M1680 135a15 15 0 1 1 0 30a15 15 0 1 1 0-30"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="600" style="--gecikme:190ms" d="M1652 202C1652 176 1708 176 1708 202"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="600" style="--gecikme:180ms" d="M1800 135a15 15 0 1 1 0 30a15 15 0 1 1 0-30"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="600" style="--gecikme:280ms" d="M1772 202C1772 176 1828 176 1828 202"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:500ms" data-cik="3" d="M1572.2 214L1662 282M1648.2 279.8L1662 282L1656.1 269.3"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:590ms" data-cik="3" d="M1680 214L1680 276M1673.4 263.6L1680 276L1686.6 263.6"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:680ms" data-cik="3" d="M1787.8 214L1698 282M1703.9 269.3L1698 282L1711.8 279.8"/><g class="kf kf-e62"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1665.4 467.6L1663.8 546.8L1663.2 626l-14.8 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1694.6 467.6L1696.2 546.8L1696.8 626l14.8 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1638.8 366.9C1638.8 390.1 1644.4 403.2 1647.7 429.6C1647.7 446.1 1647.7 449.4 1647.7 469.2Q1680 477.5 1712.3 469.2C1712.3 449.4 1712.3 446.1 1712.3 429.6C1715.6 403.2 1721.2 390.1 1721.2 366.9C1721.2 357.1 1709.7 351.1 1692.4 350.4Q1680 347.8 1667.6 350.4C1650.3 351.1 1638.8 357.1 1638.8 366.9Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1680 341.9V349.8"/></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1643.7 365.3L1627.2 428"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1627.2 428L1623.9 477.5"/></g></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1716.3 365.3L1732.8 428"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1732.8 428L1736.1 477.5"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1680 297a22.4 22.4 0 1 1 0 44.9a22.4 22.4 0 1 1 0 -44.9"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1656.9 318.3C1655.3 290.3 1704.7 288.9 1703.3 316.7C1692.3 305.5 1671 303.7 1656.9 318.3Z"/></g></g></g><circle class="kf-vd" data-adim="3" data-acilis="olcek" style="--gecikme:200ms;transform-origin:1680px 391.1px" cx="1680" cy="391.1" r="7"/><path class="kf-c kf-v" data-adim="3" pathLength="1" data-acilis="ciz" data-ciz-sure="500" style="--gecikme:300ms" d="M1680 381.1V343.9"/><path class="kf-c kf-v" data-adim="3" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:650ms" d="M1680 297a22.4 22.4 0 1 1 0 44.9a22.4 22.4 0 1 1 0 -44.9"/></svg>
   <div class="ifade b04-genis b04-sik">
     <h2 class="t-baslik" data-kinetik>Bu cümlelerdeki nedenler sana mı ait?</h2>
-    <p class="t-buyuk anlam" data-adim="1" data-efekt="bam halka">Hayır</p>
+    <p class="t-buyuk anlam" data-adim="1" data-efekt="bam halka" data-bam-sessiz>Hayır</p>
     <p class="t-alt" data-adim="2" data-acilis="yuksel">Bunlar, başkaları tarafından güzel görünme isteği.</p>
     <hr class="cizgi" data-adim="3" data-acilis="cizgi">
     <p class="t-alt" data-adim="3" data-acilis="yuksel"><b>Gerçek dönüşüm, <span class="kalem-alti">kendine ait gerçek bir nedenle</span> başlar.</b></p>
@@ -2605,23 +2644,23 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 
 <!-- ============================================================ 52 · ne uyguladın (gece: kişisel, foto) -->
 <section data-no="63" class="slayt d-liste" data-kaynak="52" data-bolum="beden-bagimlilik" data-zemin="gece" data-ag="sessiz"
-  data-degisim="Bölündü (52, 52+). Başlık slaytla gelir (7 adım 6 oldu, kalan sıra aynı). Illüstrasyon fotoğraf olarak gece tonuyla sağa alındı, içine gömülü yazılar (İRADE SAVAŞI, ŞEKER YOK, UN YOK, YAĞ YOK, AKŞAM YEMEĞİ YOK, SPOR, DİSİPLİN, KİLO VERMELİYİM!) kırpıldı, ekrana yazılmadı. Madde işaretleri onay işareti yerine düğüm. | v2: gece; fotoğraf doğal renkte (image220 yeniden aktarım, yazılı kısım kırpılı); soru kinetik. | v4: fotoğrafta yavaş yakınlaşma (kenburns 1,04, 12 sn); listeye figür eklenmedi.">
+  data-degisim="Hareket dili (9 Aralık): geçen maddeler tam renkte kalır; 4. basışta üç yöntemin üstü 60 ms arayla turuncu kalemle çizilir, yazı sönmez. | Bölündü (52, 52+). Başlık slaytla gelir (7 adım 6 oldu, kalan sıra aynı). Illüstrasyon fotoğraf olarak gece tonuyla sağa alındı, içine gömülü yazılar (İRADE SAVAŞI, ŞEKER YOK, UN YOK, YAĞ YOK, AKŞAM YEMEĞİ YOK, SPOR, DİSİPLİN, KİLO VERMELİYİM!) kırpıldı, ekrana yazılmadı. Madde işaretleri onay işareti yerine düğüm. | v2: gece; fotoğraf doğal renkte (image220 yeniden aktarım, yazılı kısım kırpılı); soru kinetik. | v4: fotoğrafta yavaş yakınlaşma (kenburns 1,04, 12 sn); listeye figür eklenmedi.">
   <figure class="tam-gorsel tam-gorsel--sag" data-tasi="b04-irade"><img src="medya/b04/s052-irade-v3.jpg" alt="Halatı var gücüyle çeken kadın" data-goruntu="kenburns" data-kenburns-olcek="1.04" data-kenburns-sure="12000" data-odak="60% 45%"></figure>
   <div class="metin-dar">
     <h2 class="baslik t-baslik" data-kinetik>Bugüne kadar ne uyguladın?</h2>
     <ul class="liste liste--buyuk">
-      <li data-adim="1" data-acilis="sol">Sıkı diyetler uyguladın.</li>
-      <li data-adim="2" data-acilis="sol">Spor salonlarına yazıldın.</li>
-      <li data-adim="3" data-acilis="sol">İradenle savaştın.</li>
+      <li data-adim="1" data-acilis="sol"><span class="kalem" data-isaret="4">Sıkı diyetler uyguladın.</span></li>
+      <li data-adim="2" data-acilis="sol"><span class="kalem" data-isaret="4" style="--gecikme:60ms">Spor salonlarına yazıldın.</span></li>
+      <li data-adim="3" data-acilis="sol"><span class="kalem" data-isaret="4" style="--gecikme:120ms">İradenle savaştın.</span></li>
     </ul>
     <p class="t-alt" data-adim="4" data-kinetik><b>Bu uygulamalarla <span class="k-anahtar">neden</span> kilo veremedin?</b></p>
   </div>
 </section>
 
-<section data-no="64" class="slayt d-ifade" data-kaynak="52+" data-bolum="beden-bagimlilik" data-zemin="gece" data-ag="sessiz"
-  data-degisim="52'nin devamı: 'Belki de şu cümleyi kurdun; “Su içsem yarıyor.”' (v5 6. tık) slayt geçişiyle gelir; alt kutu çerçevesi kaldırıldı, 'Peki kilo vermek sadece fiziksel bir konu mu?' tek adım. | v2: gece; aynı fotoğraf; soru kinetik. | v4: sağ alt boş köşede elinde sıcak içecek tutan tombul, gülümseyen figür (figurler-cay; su bardaklı figür üretilmediği için en yakın yedek) bir kez yükselerek gelir ve durur.">
+<section data-no="64" class="slayt d-ifade b04-ustte" data-kaynak="52+" data-bolum="beden-bagimlilik" data-zemin="gece" data-ag="sessiz"
+  data-degisim="Hareket dili (9 Aralık): çay tutan sevimli figür kalktı; yazı üste alındı. Sol altta terazinin üstünde elinde su bardağı tutan kadın (kontur, girişte çizilir). 1. basışta teraziden başa turuncu çizgi uzanır, baş halkası turuncu olur: konu zihinsel. | 52'nin devamı: 'Belki de şu cümleyi kurdun; “Su içsem yarıyor.”' (v5 6. tık) slayt geçişiyle gelir; alt kutu çerçevesi kaldırıldı, 'Peki kilo vermek sadece fiziksel bir konu mu?' tek adım. | v2: gece; aynı fotoğraf; soru kinetik. | v4: sağ alt boş köşede elinde sıcak içecek tutan tombul, gülümseyen figür (figurler-cay; su bardaklı figür üretilmediği için en yakın yedek) bir kez yükselerek gelir ve durur.">
   <figure class="tam-gorsel tam-gorsel--sag" data-tasi="b04-irade"><img src="medya/b04/s052-irade-v3.jpg" alt=""></figure>
-  <div class="b04-figur b04-figur--su" data-acilis="yuksel" style="--gecikme:900ms" aria-hidden="true"><img src="medya/b04/figur-cay.png" alt=""></div>
+  <svg class="kf-sahne b64" viewBox="140 590 400 430" width="400" height="430" style="left:140px;top:590px;width:400px;height:430px" aria-hidden="true" focusable="false" data-ag-kacin><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="700" d="M162 966H418V1000H162Z"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="500" style="--gecikme:300ms" d="M276 992a14 14 0 0 1 28 0"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="300" style="--gecikme:500ms" d="M290 992L298 981"/><g class="kf kf-k64"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M273.4 807.6L271.5 886.8L270.8 966l-14.8 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M306.6 807.6L308.5 886.8L309.2 966l14.8 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M256.3 706.9C256.3 730 260.3 743.2 263.6 769.6C263.6 786.1 253 789.5 253 809.2Q290 817.5 327 809.2C327 789.5 316.4 786.1 316.4 769.6C319.7 743.2 323.7 730 323.7 706.9C323.7 697 314.2 691.1 300.1 690.4Q290 687.8 279.9 690.4C265.8 691.1 256.3 697 256.3 706.9Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" d="M290 681.9V689.8"/></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M261.3 705.3L244.8 768"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M244.8 768L241.5 817.5"/></g></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M318.7 705.3L335.2 768"/><g class="kf-onkol" transform="rotate(150 335.2 768)"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M335.2 768L338.5 817.5"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M290 617.7a9.9 9.9 0 1 1 0 19.7a9.9 9.9 0 1 1 0 -19.7"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M290 637a22.4 22.4 0 1 1 0 44.9a22.4 22.4 0 1 1 0 -44.9"/></g></g></g><path class="kf-c kf-d kf-ince" pathLength="1" data-acilis="ciz" d="M295.6 696.8L298.6 736.8L316.6 736.8L319.6 696.8"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="500" style="--gecikme:300ms" d="M297.1 712.8H318.1"/><path class="kf-c kf-v" data-adim="1" pathLength="1" data-acilis="ciz" data-ciz-sure="900" d="M306 990C500 960 500 639.4 320.4 659.4"/><path class="kf-c kf-v" data-adim="1" pathLength="1" data-acilis="ciz" data-ciz-sure="600" style="--gecikme:700ms" d="M290 637a22.4 22.4 0 1 1 0 44.9a22.4 22.4 0 1 1 0 -44.9"/></svg>
   <div class="ifade metin-dar">
     <p class="t-okuma" data-acilis="solma">Belki de şu cümleyi kurdun;</p>
     <h2 class="t-buyuk" data-kinetik>“Su içsem yarıyor.”</h2>
@@ -2630,28 +2669,18 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <!-- ============================================================ 53 · yemek ve anlam (kağıt: öğretme) -->
-<section data-no="65" class="slayt d-sema" data-kaynak="53" data-bolum="beden-bagimlilik" data-zemin="kagit" data-ag="kapali" data-ortam="figurler" data-ortam-src="medya/b04/figur-salata.png,medya/b04/figur-cay.png" data-ortam-adim="1" data-ortam-sure="30000"
-  data-degisim="Bölündü (53, 53+, 53+): 14 adımlık iki zincir ve sonuç tek ekrana sığmadı. Başlık slaytla gelir. Birinci zincir (mutluluk, zihin, yemek, beden) satır içi SVG; pasta, kalpli beyin, mide ikonları kaldırıldı; zincir soldan sağa yerine yukarıdan aşağıya. | v2: kağıt; zincir çizilir. | v4: soru gelince alt boşlukta yemeğinin tadını çıkaran, gülümseyen tombul figürler (figurler-salata, figurler-cay) hafifçe zıplar; 30 sn sonra durur. Zincir adımlarına bağlı figür değişimi motorda yok (Motor isteği).">
+<section data-no="65" class="slayt d-sema" data-kaynak="53" data-bolum="beden-bagimlilik" data-zemin="kagit" data-ag="kapali"
+  data-degisim="Hareket dili (9 Aralık): figür ortamı kalktı; zincir bir döngüye döndü: dört halka çember üzerinde, her basışta bir yay ve düğüm çizilir. 5. basışta son halka turuncu olur, turuncu yay ilk halkaya döner: kısır döngü kapanır. | Bölündü (53, 53+, 53+): 14 adımlık iki zincir ve sonuç tek ekrana sığmadı. Başlık slaytla gelir. Birinci zincir (mutluluk, zihin, yemek, beden) satır içi SVG; pasta, kalpli beyin, mide ikonları kaldırıldı; zincir soldan sağa yerine yukarıdan aşağıya. | v2: kağıt; zincir çizilir. | v4: soru gelince alt boşlukta yemeğinin tadını çıkaran, gülümseyen tombul figürler (figurler-salata, figurler-cay) hafifçe zıplar; 30 sn sonra durur. Zincir adımlarına bağlı figür değişimi motorda yok (Motor isteği).">
   <h2 class="baslik t-baslik" data-kinetik>Kilo vermek sadece fiziksel bir konu mu?</h2>
   <p class="t-okuma b04-ara" data-adim="1" data-acilis="yuksel"><b>Sen hiç yemek yemenin senin için nasıl bir anlamı olduğunu sorguladın mı?</b></p>
   <svg class="sema sema-zincir" viewBox="0 0 1728 560" role="img" aria-label="Yemek mutluluksa: zihin ihtiyaç der, yemekle karşılar, beden bırakmak ister mi">
-    <text class="s-etiket t-okuma" data-adim="2" x="0" y="44">Örnek</text>
-    <circle class="s-dugum" data-adim="2" data-giris="olcek" cx="14" cy="100" r="14"/>
-    <text class="s-etiket t-okuma" data-adim="2" style="--gecikme:60ms" x="0" y="180"><tspan x="0" dy="0">Yemek</tspan><tspan x="0" dy="66">mutluluk</tspan></text>
-    <line class="s-kenar" pathLength="1" data-adim="3" data-giris="ciz" x1="42" y1="100" x2="432" y2="100"/>
-    <circle class="s-dugum" data-adim="3" data-giris="olcek" style="--gecikme:200ms" cx="446" cy="100" r="14"/>
-    <text class="s-etiket t-okuma" data-adim="3" style="--gecikme:260ms" x="432" y="180"><tspan x="432" dy="0">Zihin:</tspan><tspan x="432" dy="66">gerekli!</tspan></text>
-    <line class="s-kenar" pathLength="1" data-adim="4" data-giris="ciz" x1="474" y1="100" x2="864" y2="100"/>
-    <circle class="s-dugum" data-adim="4" data-giris="olcek" style="--gecikme:200ms" cx="878" cy="100" r="14"/>
-    <text class="s-etiket t-okuma" data-adim="4" style="--gecikme:260ms" x="864" y="180"><tspan x="864" dy="0">Yemekle</tspan><tspan x="864" dy="66">karşılar</tspan></text>
-    <line class="s-kenar" pathLength="1" data-adim="5" data-giris="ciz" x1="906" y1="100" x2="1296" y2="100"/>
-    <circle class="s-dugum" data-adim="5" data-giris="olcek" style="--gecikme:200ms" cx="1310" cy="100" r="14"/>
-    <text class="s-etiket t-okuma" data-adim="5" style="--gecikme:260ms" x="1296" y="180"><tspan x="1296" dy="0">Beden bırakmak</tspan><tspan x="1296" dy="66">ister mi?</tspan></text>
+    <text class="s-etiket t-okuma" data-adim="2" x="0" y="44">Örnek</text><circle class="s-dugum" data-adim="2" data-giris="olcek" cx="678" cy="286" r="14"/><text class="s-etiket t-okuma" data-adim="2" style="--gecikme:60ms" x="638" y="306" text-anchor="end"><tspan>Yemek</tspan><tspan dx="16">mutluluk</tspan></text><path class="s-kenar" pathLength="1" data-adim="2" data-giris="ciz" d="M680.1 258.1A186 186 0 0 1 836.1 102.1M823.3 111.6L836.1 102.1L821 96.8"/><circle class="s-dugum" data-adim="2" data-giris="olcek" style="--gecikme:200ms" cx="864" cy="100" r="14"/><text class="s-etiket t-okuma" data-adim="2" style="--gecikme:260ms" x="904" y="70"><tspan>Zihin:</tspan><tspan dx="16">gerekli!</tspan></text><path class="s-kenar" pathLength="1" data-adim="3" data-giris="ciz" d="M891.9 102.1A186 186 0 0 1 1047.9 258.1M1038.4 245.3L1047.9 258.1L1053.2 243"/><circle class="s-dugum" data-adim="3" data-giris="olcek" style="--gecikme:200ms" cx="1050" cy="286" r="14"/><text class="s-etiket t-okuma" data-adim="3" style="--gecikme:260ms" x="1090" y="306"><tspan>Yemekle</tspan><tspan dx="16">karşılar</tspan></text><path class="s-kenar" pathLength="1" data-adim="4" data-giris="ciz" d="M1047.9 313.9A186 186 0 0 1 891.9 469.9M904.7 460.4L891.9 469.9L907 475.2"/><circle class="s-dugum b04-dugum-son" data-adim="4" data-giris="olcek" style="--gecikme:200ms" cx="864" cy="472" r="14"/><text class="s-etiket t-okuma" data-adim="4" style="--gecikme:260ms" x="904" y="518"><tspan>Beden bırakmak</tspan><tspan dx="16">ister mi?</tspan></text><path class="s-kenar b04-kapanis" pathLength="1" data-adim="5" data-giris="ciz" style="--gecikme:500ms" d="M836.1 469.9A186 186 0 0 1 680.1 313.9M689.6 326.7L680.1 313.9L674.8 329"/>
   </svg>
 </section>
 
-<section data-no="66" class="slayt d-liste b04-orta" data-kaynak="53+" data-bolum="beden-bagimlilik" data-zemin="kagit" data-ag="kapali" data-ortam="figurler" data-ortam-sure="20000"
-  data-degisim="v4: sağ boşta motorun dik duran, gülümseyen tombul figürleri (data-ortam figurler, sakin, 20 sn sonra durur). | 53'ün devamı: ikinci örnek (iri görünmek). Ara çizgi ve ikinci 'Örnek' + soru (v5 7. ve 8. tık) slayt geçişiyle gelir; 'Örnek' sözü soruya iki nokta ile bağlandı. Pazı, kilitli beyin, kalkanlı figür ikonları kaldırıldı. | v2: kağıt; omurga liste.">
+<section data-no="66" class="slayt d-liste b04-orta" data-kaynak="53+" data-bolum="beden-bagimlilik" data-zemin="kagit" data-ag="kapali"
+  data-degisim="Hareket dili (9 Aralık): figür ortamı kalktı. Sağda geniş omuzlu erkek (kontur): 1 omuz çizgisi bir kez genişler, 2 çevresinde kalkan halkası çizilir, 3 halka baş düğümüne turuncu bağla kilitlenir; figür kıpırdamaz. | v4: sağ boşta motorun dik duran, gülümseyen tombul figürleri (data-ortam figurler, sakin, 20 sn sonra durur). | 53'ün devamı: ikinci örnek (iri görünmek). Ara çizgi ve ikinci 'Örnek' + soru (v5 7. ve 8. tık) slayt geçişiyle gelir; 'Örnek' sözü soruya iki nokta ile bağlandı. Pazı, kilitli beyin, kalkanlı figür ikonları kaldırıldı. | v2: kağıt; omurga liste.">
+  <svg class="kf-sahne b66" viewBox="1390 320 420 640" width="420" height="640" style="left:1390px;top:320px;width:420px;height:640px" aria-hidden="true" focusable="false" data-ag-kacin><path class="kf-c" data-adim="2" pathLength="1" data-acilis="ciz" data-ciz-sure="900" d="M1600 336a194 304 0 1 1 0 608a194 304 0 1 1 0-608"/><g class="kf kf-e66"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1576.1 650.4L1573.5 775.2L1572.4 900l-23.4 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1623.9 650.4L1626.5 775.2L1627.6 900l23.4 0"/></g><g class="kf-ust"><g class="kf-govde jest j-govde" data-isaret="1" style="transform-origin:1600px 476.2px"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1526.2 491.8C1526.2 528.2 1537.6 549 1542.8 590.6C1542.8 616.6 1547 621.8 1547 653Q1600 666 1653 653C1653 621.8 1657.2 616.6 1657.2 590.6C1662.4 549 1673.8 528.2 1673.8 491.8C1673.8 476.2 1653.2 466.8 1622.2 465.8Q1600 461.6 1577.8 465.8C1546.8 466.8 1526.2 476.2 1526.2 491.8Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1600 451.7V464.8"/></g><g class="kf-kol jest j-kol-s" data-isaret="1" style="transform-origin:1534px 489.2px"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1534 489.2L1508 588"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1508 588L1502.8 666"/></g></g><g class="kf-kol jest j-kol-d" data-isaret="1" style="transform-origin:1666px 489.2px"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1666 489.2L1692 588"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1692 588L1697.2 666"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1600 381a35.4 35.4 0 1 1 0 70.7a35.4 35.4 0 1 1 0 -70.7"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1563.6 414.6C1561.1 370.4 1638.9 368.3 1636.8 412.1C1619.4 394.4 1585.9 391.6 1563.6 414.6Z"/></g></g></g><path class="kf-c kf-v" data-adim="3" pathLength="1" data-acilis="ciz" data-ciz-sure="400" d="M1600 338V379"/><path class="kf-c kf-v" data-adim="3" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:300ms" d="M1600 381a35.4 35.4 0 1 1 0 70.7a35.4 35.4 0 1 1 0 -70.7"/><circle class="kf-vd" data-adim="3" data-acilis="olcek" style="--gecikme:200ms;transform-origin:1600px 336px" cx="1600" cy="336" r="8"/></svg>
   <h2 class="baslik t-baslik" data-kinetik>Örnek: Sen hiç iri görünmenin senin için anlamını sorguladın mı?</h2>
   <ol class="liste liste--omurga liste--buyuk">
     <li data-adim="1" data-acilis="sol">İri görünmek = güçlü görünmek</li>
@@ -2660,8 +2689,9 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   </ol>
 </section>
 
-<section data-no="67" class="slayt d-ifade b04-ustte" data-kaynak="53+" data-bolum="beden-bagimlilik" data-zemin="kagit" data-ag="kapali" data-ortam="figurler" data-ortam-src="medya/b04/figur-cay.png,medya/b04/figur-salata.png,medya/b04/figur-kosu.png" data-ortam-sure="2600"
-  data-degisim="v4: girişte üst boşlukta üç sevimli figür bir kez belirir ve 2,6 sn içinde durur (turuncu blok basışında hiçbir şey kıpırdamaz). | 53'ün sonu: sağ ok (v5 12. tık) ile sonuç kutusu (13. tık) slayt geçişiyle gelir; kutu çerçevesi ve hedef ikonu kaldırıldı, alt cümle tek adım. | v2: kağıt + alt yarı turuncu blok (bölümün 1. turuncusu).">
+<section data-no="67" class="slayt d-ifade b04-ustte" data-kaynak="53+" data-bolum="beden-bagimlilik" data-zemin="kagit" data-ag="kapali"
+  data-degisim="Hareket dili (9 Aralık): figür ortamı kalktı. Başlık ile blok arasında baş düğümü (büst), tabak ve aralarında tek turuncu bağ girişte bir kez çizilir: zihin yemeğe tutunur. | v4: girişte üst boşlukta üç sevimli figür bir kez belirir ve 2,6 sn içinde durur (turuncu blok basışında hiçbir şey kıpırdamaz). | 53'ün sonu: sağ ok (v5 12. tık) ile sonuç kutusu (13. tık) slayt geçişiyle gelir; kutu çerçevesi ve hedef ikonu kaldırıldı, alt cümle tek adım. | v2: kağıt + alt yarı turuncu blok (bölümün 1. turuncusu).">
+  <svg class="kf-sahne b67" viewBox="660 340 760 180" width="760" height="180" style="left:660px;top:340px;width:760px;height:180px" aria-hidden="true" focusable="false" data-ag-kacin><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="700" d="M744 356a36 36 0 1 1 0 72a36 36 0 1 1 0 -72"/><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:150ms" d="M674 504C674 450 814 450 814 504"/><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:200ms" d="M1052 440a124 30 0 1 1 248 0a124 30 0 1 1 -248 0"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="600" style="--gecikme:350ms" d="M1100 440a76 15 0 1 1 152 0a76 15 0 1 1 -152 0"/><path class="kf-c kf-ince" pathLength="1" data-acilis="ciz" data-ciz-sure="600" style="--gecikme:450ms" d="M1352 474V400M1342 400V426Q1352 436 1362 426V400"/><path class="kf-c kf-v" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:700ms" d="M786 392C944 382 926 440 1044 440"/></svg>
   <div class="ifade b04-genis">
     <h2 class="t-baslik" data-kinetik>Kilo vermek istediğini düşünsen de aslında <b class="kalem-alti">zihninle yemek yemeye tutunuyorsun.</b></h2>
   </div>
@@ -2672,26 +2702,27 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 
 <!-- ============================================================ 54 · nasıl dönüşümü var edeceksin (gece | kağıt: bölünme) -->
 <section data-no="68" class="slayt d-iki d-iki--kod" data-kaynak="54" data-bolum="beden-bagimlilik" data-zemin="gece" data-ag="kapali"
-  data-degisim="Bölündü (54, 54+). Başlık slaytla gelir (11 adım 6 oldu). Hedef, üç kişi, beğeni ikonları ve kalpli silüet kaldırıldı; ok ile sağ etiket tek adım (v5 6. ve 7. tık gruplandı); çerçeve ve beyin ikonu ile alt cümle 54+'ya geçti. | v2: gece | kağıt bölünme; eski nedenler geri çekilir, kalemle çizilir. | v4: 6. basışta kağıt yarının altında keyifle yürüyen tombul figür (figurler-kosu) soldan birkaç adım gelip durur.">
+  data-degisim="Hareket dili (9 Aralık): sol sütun sönmez (gri yazı ve %70 opaklık kalktı); eski nedenler tam renkte kalır, üstleri turuncu kalemle çizilir. 6. basışta koşan sevimli figür yerine kağıt yarıda yan yana duran kadın ve erkek (kontur, adım duruşu) kendini çizer. | Bölündü (54, 54+). Başlık slaytla gelir (11 adım 6 oldu). Hedef, üç kişi, beğeni ikonları ve kalpli silüet kaldırıldı; ok ile sağ etiket tek adım (v5 6. ve 7. tık gruplandı); çerçeve ve beyin ikonu ile alt cümle 54+'ya geçti. | v2: gece | kağıt bölünme; eski nedenler geri çekilir, kalemle çizilir. | v4: 6. basışta kağıt yarının altında keyifle yürüyen tombul figür (figurler-kosu) soldan birkaç adım gelip durur.">
   <div class="b04-ust">
     <h2 class="t-baslik" data-kinetik>Nasıl Dönüşümü Var Edeceksin?</h2>
     <p class="t-alt" data-adim="1" data-acilis="yuksel">Önce <span class="anlam">neden</span> kilo vermek istediğini tanımla!</p>
   </div>
   <div class="b04-sol54 geri" data-isaret="5">
     <p class="kod-etiket t-alt" data-adim="2" data-acilis="yuksel">Sana ait olmayan nedenler</p>
-    <p class="t-okuma" data-adim="3" data-acilis="sol"><span class="kalem" data-isaret="5" style="--gecikme:300ms">Başka insanlara güzel görünmek için değil</span></p>
-    <p class="t-okuma" data-adim="4" data-acilis="sol"><span class="kalem" data-isaret="5" style="--gecikme:380ms">Başkalarının seni beğenmesi için değil</span></p>
+    <p class="t-okuma" data-adim="3" data-acilis="sol"><span class="kalem" data-isaret="5" style="--gecikme:300ms">Başka insanlara güzel</span> <span class="kalem" data-isaret="5" style="--gecikme:360ms">görünmek için değil</span></p>
+    <p class="t-okuma" data-adim="4" data-acilis="sol"><span class="kalem" data-isaret="5" style="--gecikme:420ms">Başkalarının seni beğenmesi</span> <span class="kalem" data-isaret="5" style="--gecikme:480ms">için değil</span></p>
   </div>
   <div class="yari yari--sag b04-bant" data-zemin="kagit" data-adim="5" data-efekt="bolunme">
     <div class="dikis"></div>
     <p class="kod-etiket t-alt" data-acilis="yuksel">Sana ait nedenler</p>
     <p class="t-okuma" data-adim="6" data-acilis="yuksel">Kilo vermek <span class="bant">kendiliğinden gerçekleşir.</span></p>
-    <div class="b04-figur b04-figur--yuru" data-adim="6" data-acilis="sol" style="--gecikme:200ms" aria-hidden="true"><img src="medya/b04/figur-kosu.png" alt=""></div>
+    <svg class="kf-sahne b68" viewBox="1440 680 360 320" width="360" height="320" style="left:480px;top:300px;width:360px;height:320px" aria-hidden="true" focusable="false"><g data-adim="6"><g class="kf kf-k68"><g class="kf-bacak" transform="rotate(9 1534.8 842.2)"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1534.8 842.2L1533.3 905.1L1532.7 968l-11.8 0"/></g><g class="kf-bacak" transform="rotate(-7 1561.2 842.2)"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1561.2 842.2L1562.7 905.1L1563.3 968l11.8 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1521.3 762.3C1521.3 780.7 1524.4 791.1 1527 812.1C1527 825.2 1518.7 827.8 1518.7 843.5Q1548 850.1 1577.3 843.5C1577.3 827.8 1569 825.2 1569 812.1C1571.6 791.1 1574.7 780.7 1574.7 762.3C1574.7 754.5 1567.2 749.8 1556 749.2Q1548 747.1 1540 749.2C1528.8 749.8 1521.3 754.5 1521.3 762.3Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1548 742.6V748.7"/></g><g class="kf-kol" transform="rotate(-8 1525.2 761)"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1525.2 761L1512.1 810.8"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1512.1 810.8L1509.5 850.1"/></g></g><g class="kf-kol" transform="rotate(8 1570.8 761)"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1570.8 761L1583.9 810.8"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1583.9 810.8L1586.5 850.1"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1526.3 743.5C1522.7 728.4 1522.7 701.7 1548 702.7C1573.3 701.7 1573.3 728.4 1569.7 743.5"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:100ms" d="M1548 707a17.8 17.8 0 1 1 0 35.6a17.8 17.8 0 1 1 0 -35.6"/></g></g></g><g class="kf kf-e68"><g class="kf-bacak" transform="rotate(7 1687.8 835.5)"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1687.8 835.5L1686.5 901.8L1685.9 968l-12.4 0"/></g><g class="kf-bacak" transform="rotate(-9 1712.2 835.5)"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1712.2 835.5L1713.5 901.8L1714.1 968l12.4 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1665.5 751.3C1665.5 770.7 1670.2 781.7 1673 803.8C1673 817.6 1673 820.3 1673 836.9Q1700 843.8 1727 836.9C1727 820.3 1727 817.6 1727 803.8C1729.8 781.7 1734.5 770.7 1734.5 751.3C1734.5 743.1 1724.8 738.1 1710.3 737.5Q1700 735.3 1689.7 737.5C1675.2 738.1 1665.5 743.1 1665.5 751.3Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1700 730.5V737"/></g><g class="kf-kol" transform="rotate(8 1669.6 750)"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1669.6 750L1655.8 802.4"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1655.8 802.4L1653.1 843.8"/></g></g><g class="kf-kol" transform="rotate(-8 1730.4 750)"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1730.4 750L1744.2 802.4"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1744.2 802.4L1746.9 843.8"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1700 693a18.8 18.8 0 1 1 0 37.5a18.8 18.8 0 1 1 0 -37.5"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:250ms" d="M1680.7 710.8C1679.4 687.4 1720.6 686.2 1719.5 709.5C1710.3 700.1 1692.5 698.6 1680.7 710.8Z"/></g></g></g></g></svg>
   </div>
 </section>
 
-<section data-no="69" class="slayt d-ifade" data-kaynak="54+" data-bolum="beden-bagimlilik" data-zemin="gece" data-ag="kapali" data-ortam="figurler" data-ortam-src="medya/b04/figur-cay.png,medya/b04/figur-kosu.png,medya/b04/figur-salata.png" data-ortam-adim="1" data-ortam-sure="20000"
-  data-degisim="v4: 'uyumlanır' gelince boşlukta üç rahat, mutlu figür (dinlenen, yürüyen, yemeğinin tadını çıkaran) hafifçe zıplar; beden değişimi gösterilmez; 20 sn sonra durur. | 54'ün devamı: alt çerçeve ve 'Zihnindeki anlam dönüşürse' (v5 9. ve 10. tık) slayt geçişiyle gelir; 'bedenin de buna uyumlanır.' tek adım; dört satır tek cümleye birleşti, beyin ve silüet ikonları kaldırıldı. | v2: gece; kinetik dev cümle.">
+<section data-no="69" class="slayt d-ifade" data-kaynak="54+" data-bolum="beden-bagimlilik" data-zemin="gece" data-ag="kapali"
+  data-degisim="Hareket dili (9 Aralık): figür ortamı kalktı; bölümün imza anı. Sağda hafif çökük duruşta bir kadın ve bir erkek; girişte baş düğümleri turuncu. 1. basışta turuncu çizgi boyundan omurga boyunca aşağı akar ve duruş dikleşir (560 ms); kare durur. | v4: 'uyumlanır' gelince boşlukta üç rahat, mutlu figür (dinlenen, yürüyen, yemeğinin tadını çıkaran) hafifçe zıplar; beden değişimi gösterilmez; 20 sn sonra durur. | 54'ün devamı: alt çerçeve ve 'Zihnindeki anlam dönüşürse' (v5 9. ve 10. tık) slayt geçişiyle gelir; 'bedenin de buna uyumlanır.' tek adım; dört satır tek cümleye birleşti, beyin ve silüet ikonları kaldırıldı. | v2: gece; kinetik dev cümle.">
+  <svg class="kf-sahne b69" viewBox="1520 400 330 560" width="330" height="560" style="left:1520px;top:400px;width:330px;height:560px" aria-hidden="true" focusable="false" data-ag-kacin><g class="kf kf-k69"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1576.6 699.6L1573.4 814.8L1572.1 930l-21.6 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1635.4 699.6L1638.6 814.8L1639.9 930l21.6 0"/></g><g class="kf-ust jest j-ust" data-isaret="1" style="transform-origin:1606px 702px"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1553.2 553.2C1553.2 586.8 1547.4 606 1552.2 644.4C1552.2 668.4 1540.7 673.2 1540.7 702Q1606 714 1671.3 702C1671.3 673.2 1659.8 668.4 1659.8 644.4C1664.6 606 1658.8 586.8 1658.8 553.2C1658.8 538.8 1644 530.2 1621.8 529.2Q1606 525.4 1590.2 529.2C1568 530.2 1553.2 538.8 1553.2 553.2Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1606 516.3V528.2"/><path class="kf-c kf-v" data-adim="1" pathLength="1" data-acilis="ciz" data-ciz-sure="700" d="M1606 534V687.6"/></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1560.4 550.8L1535.4 642"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1535.4 642L1530.6 714"/></g></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1651.6 550.8L1676.6 642"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" d="M1676.6 642L1681.4 714"/></g></g><g class="kf-bas jest j-bas" data-isaret="1" style="transform-origin:1606px 516.3px"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1606 422.9a14.4 14.4 0 1 1 0 28.7a14.4 14.4 0 1 1 0 -28.7"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" d="M1606 451a32.6 32.6 0 1 1 0 65.3a32.6 32.6 0 1 1 0 -65.3"/><circle class="kf-vd" data-acilis="olcek" style="--gecikme:900ms;transform-origin:1606px 483.6px" cx="1606" cy="483.6" r="9.8"/></g></g></g><g class="kf kf-e69"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1730.8 699.6L1728.5 814.8L1727.5 930l-21.6 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1773.2 699.6L1775.5 814.8L1776.5 930l21.6 0"/></g><g class="kf-ust jest j-ust" data-isaret="1" style="transform-origin:1752px 702px"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1692 553.2C1692 586.8 1700.2 606 1705 644.4C1705 668.4 1705 673.2 1705 702Q1752 714 1799 702C1799 673.2 1799 668.4 1799 644.4C1803.8 606 1812 586.8 1812 553.2C1812 538.8 1795.2 530.2 1770 529.2Q1752 525.4 1734 529.2C1708.8 530.2 1692 538.8 1692 553.2Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1752 516.3V528.2"/><path class="kf-c kf-v" data-adim="1" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:80ms" d="M1752 534V687.6"/></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1699.2 550.8L1675.2 642"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1675.2 642L1670.4 714"/></g></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1804.8 550.8L1828.8 642"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1828.8 642L1833.6 714"/></g></g><g class="kf-bas jest j-bas" data-isaret="1" style="transform-origin:1752px 516.3px"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1752 451a32.6 32.6 0 1 1 0 65.3a32.6 32.6 0 1 1 0 -65.3"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" style="--gecikme:150ms" d="M1718.4 482C1716.1 441.2 1787.9 439.2 1785.9 479.7C1770 463.4 1738.9 460.8 1718.4 482Z"/><circle class="kf-vd" data-acilis="olcek" style="--gecikme:980ms;transform-origin:1752px 483.6px" cx="1752" cy="483.6" r="9.8"/></g></g></g></svg>
   <div class="ifade b04-genis">
     <h2 class="t-buyuk" data-kinetik>Zihnindeki anlam dönüşürse</h2>
     <p class="t-ekran anlam" data-adim="1" data-kinetik>bedenin de buna uyumlanır.</p>
@@ -2699,8 +2730,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 <!-- ============================================================ 55 · video (gece) -->
-<section data-no="70" class="slayt d-video d-video--yan" data-kaynak="55" data-bolum="beden-bagimlilik" data-zemin="gece" data-baslik="Tanıklık videosu: kilo ve yemeğe verilen anlam" data-ortam="figurler" data-ortam-src="medya/b04/figur-kosu.png,medya/b04/figur-cay.png" data-ortam-sure="45000"
-  data-degisim="v4: videonun çevresindeki boşlukta iki sevimli figür kıpırdar (data-ortam figurler); video oynarken ve 45 sn sonra durur. | Video yeniden kuruldu (ortada 1440×810, poster, kendiliğinden başlamaz); v5'in iki video komutu (oynat, duraklat) tek 'oynat' adımı oldu, duraklatma videoya tıklayarak yapılır. | v2: gece; poster doğal.">
+<section data-no="70" class="slayt d-video d-video--yan" data-kaynak="55" data-bolum="beden-bagimlilik" data-zemin="gece" data-baslik="Tanıklık videosu: kilo ve yemeğe verilen anlam"
+  data-degisim="Hareket dili (9 Aralık): videonun çevresindeki figür ortamı kalktı; video sade. | v4: videonun çevresindeki boşlukta iki sevimli figür kıpırdar (data-ortam figurler); video oynarken ve 45 sn sonra durur. | Video yeniden kuruldu (ortada 1440×810, poster, kendiliğinden başlamaz); v5'in iki video komutu (oynat, duraklat) tek 'oynat' adımı oldu, duraklatma videoya tıklayarak yapılır. | v2: gece; poster doğal.">
   <div class="video-kap cerceve">
     <video src="medya/video/s055-taniklik.mp4" poster="medya/b04/s055-poster-dogal.jpg" preload="metadata" playsinline data-adim-oynat="1"></video>
     <span class="oynat" aria-hidden="true"></span>
@@ -3162,7 +3193,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
   data-degisim="v4: arkada soluk zihin kodu satırları yazılır ('kodladıysa'); 1. basışta 'Hayır!' ekrana çarpar (bam halka), çizgi ve 'Konu paraya yüklediğin anlam.' yeni 2. basışta gelir (Eren 29 Kasım: hayır vurguları güçlü) | v1/v2 gerekçeleri bolum-05.md içinde. v3: 'Konu sadece ne kadar para kazandığın değil.' notlara taşındı; ekranda soru ve 'Konu paraya yüklediğin anlam.' (kalemle altı çizili).">
   <div class="ifade">
     <h2 class="t-buyuk" data-kinetik>Zihnin parayı böyle kodladıysa sen gerçekten para kazanabilir misin?</h2>
-    <p class="t-buyuk anlam" data-adim="1" data-efekt="bam halka">Hayır!</p>
+    <p class="t-buyuk anlam" data-adim="1" data-efekt="bam halka" data-bam-sessiz>Hayır!</p>
     <hr class="cizgi" data-adim="2" data-acilis="cizgi">
     <p class="t-baslik" data-adim="2" data-acilis="yuksel" style="--gecikme:200ms">Konu paraya yüklediğin <span class="zk-vurgu k-anahtar">anlam</span>.</p>
   </div>
@@ -3172,7 +3203,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 <section data-no="100" class="slayt d-iki" data-kaynak="73" data-bolum="para-maliyet" data-zemin="kagit"
   data-degisim="v4: başlık açılışta ekrana çarpar (data-efekt bam, olumsuzlama; halka yok, slaytın tek güçlü hareketi) | v1/v2 gerekçeleri bolum-05.md içinde. v3: dört değer slayt açılırken görünür (72 ile 73 arasında 72+ slaytları durduğu için ortak öğe akışı yok); 'Bu zihin yapısında' notlara taşındı; hüküm kısaltıldı ve 6. basışta önceki her şeyin yerine geçer (tam cümle notlarda).">
   <div class="baslik b05-tepe">
-    <h2 class="t-baslik" data-efekt="bam" data-bam-olcek="2">İnsan aslında <span class="k-anahtar">parayı istemez.</span></h2>
+    <h2 class="t-baslik" data-efekt="bam" data-bam-olcek="2" data-bam-sessiz>İnsan aslında <span class="k-anahtar">parayı istemez.</span></h2>
     <p class="t-okuma" style="margin-top: 16px">Paranın sağlayacağını düşündüğü şeyi ister.</p>
   </div>
   <div class="b05-yer" style="margin-top: 24px; min-height: 520px">
@@ -3355,7 +3386,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
       <li><span class="kalem" data-isaret="1">Olumlama</span></li>
     </ul>
     <div style="display: grid; gap: 36px; align-content: start">
-      <p class="t-baslik" data-adim="1" data-efekt="bam halka" data-bam-olcek="2.2">Kalıcı çözüm yok!</p>
+      <p class="t-baslik" data-adim="1" data-efekt="bam halka" data-bam-olcek="2.2" data-bam-sessiz>Kalıcı çözüm yok!</p>
       <div class="b05-yer" style="min-height: 190px">
         <p class="t-alt" data-adim="2" data-cik="3" data-acilis="yuksel">Bugüne kadar sonucu değiştirmeyle ilgilendin.</p>
         <p class="t-alt" data-adim="3" data-acilis="yuksel"><b>Neden durduğu sürece sonuç kalıcı olarak değişmez!</b></p>
@@ -3734,6 +3765,15 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 [data-bolum="teklif"] .katilim-ag .ag-dugum { fill: var(--z-kart); stroke: var(--z-guclu); stroke-width: 3; transform-box: fill-box; transform-origin: center; }
 [data-bolum="teklif"] .katilim-ag .ag-sen { fill: var(--z-isaret); stroke: var(--z-guclu); stroke-width: 3; transform-box: fill-box; transform-origin: center; }
 [data-bolum="teklif"] .katilim-ag text { font-weight: 800; fill: var(--z-guclu); text-anchor: middle; dominant-baseline: central; }
+/* 95 (deste 136) · hareket dili (9 Aralık): açılıştaki göz geri çağrılır. Girişte kapalı göz kendini çizer; 3. basışta
+   (son cümle) kapaklar açılır, iris ve tek turuncu düğüm, beş düz turuncu ışık çizgisi bir kez çizilir. */
+[data-bolum="teklif"] .tk-goz { position: absolute; left: 1340px; top: 150px; width: 440px; overflow: visible; }
+[data-bolum="teklif"] .tk-goz .goz-c { fill: none; stroke: var(--z-metin); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+[data-bolum="teklif"] .tk-goz .goz-ust, [data-bolum="teklif"] .tk-goz .goz-alt { --jest-sure: 900ms; d: path("M11 77Q220 110 429 77"); }
+[data-bolum="teklif"] .tk-goz .goz-ust.isaretli { d: path("M11 77Q220 -33 429 77"); }
+[data-bolum="teklif"] .tk-goz .goz-alt.isaretli { d: path("M11 77Q220 187 429 77"); }
+[data-bolum="teklif"] .tk-goz .goz-bebek { fill: var(--z-isaret); transform-box: fill-box; transform-origin: center; }
+[data-bolum="teklif"] .tk-goz .goz-isin { fill: none; stroke: var(--z-isaret); stroke-width: 2; stroke-linecap: round; }
 </style>
 
 <!-- ============================================================ 90 · liste (kağıt, omurga) -->
@@ -3856,10 +3896,11 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 
 <!-- ============================================================ 95 · soru ve takvim (gece) -->
 <section data-no="136" class="slayt d-soru" data-kaynak="95" data-bolum="teklif" data-zemin="gece" data-ag="kapali"
-  data-degisim="Başlık slaytla gelir (v5'teki 1. tık kaldırıldı, 4 adım 3 oldu); başlık altı çizgisi kaldırıldı; resme gömülü takvim yaprağı (26 KASIM, Note, ŞİMDİ BAŞLA) yazıyla kurulan takvime çevrildi: tarih ayar.js'ten (seminer_tarihi; gün adı da gelir), Note etiketi ve kırmızı elle çizilmiş daire kaldırıldı, ŞİMDİ BAŞLA cümle düzeninde; sarı ŞİMDİ → Şimdi, anahtar kelime rengiyle; düz tek tırnak ‘ ’ oldu. v2: gece (katılımcıya dönen soru); soru slayt açılınca kelime kelime gelir ve durur; takvim kağıt yüzeyli bir yaprak olarak oturur; “En Önemli An: Şimdi” kinetik, Şimdi turuncu zıplar; son cümlede “sorumluluğunu bugün alın” altı kalemle çizilir.">
+  data-degisim="Hareket dili (9 Aralık): açılıştaki göz geri çağrılır; sağ üstte kapalı göz girişte kendini çizer, 3. basışta (son cümle) açılır, tek turuncu düğüm ve beş düz ışık çizgisi bir kez çizilir. | Başlık slaytla gelir (v5'teki 1. tık kaldırıldı, 4 adım 3 oldu); başlık altı çizgisi kaldırıldı; resme gömülü takvim yaprağı (26 KASIM, Note, ŞİMDİ BAŞLA) yazıyla kurulan takvime çevrildi: tarih ayar.js'ten (seminer_tarihi; gün adı da gelir), Note etiketi ve kırmızı elle çizilmiş daire kaldırıldı, ŞİMDİ BAŞLA cümle düzeninde; sarı ŞİMDİ → Şimdi, anahtar kelime rengiyle; düz tek tırnak ‘ ’ oldu. v2: gece (katılımcıya dönen soru); soru slayt açılınca kelime kelime gelir ve durur; takvim kağıt yüzeyli bir yaprak olarak oturur; “En Önemli An: Şimdi” kinetik, Şimdi turuncu zıplar; son cümlede “sorumluluğunu bugün alın” altı kalemle çizilir.">
   <div class="soru">
     <h2 class="t-baslik" data-kinetik>Ömrünün Maliyeti Nedir?</h2>
   </div>
+  <svg class="tk-goz" viewBox="0 -60.5 440 214.5" width="440" height="214.5" aria-hidden="true" data-ag-kacin focusable="false"><path class="goz-c goz-ust jest" data-isaret="3" pathLength="1" data-acilis="ciz" d="M11 77Q220 110 429 77"/><path class="goz-c goz-alt jest" data-isaret="3" pathLength="1" data-acilis="ciz" d="M11 77Q220 110 429 77"/><path class="goz-c goz-iris" data-adim="3" pathLength="1" data-acilis="ciz" style="--gecikme:300ms" d="M220 30.8a46.2 46.2 0 1 1 0 92.4a46.2 46.2 0 1 1 0 -92.4"/><circle class="goz-bebek" data-adim="3" data-acilis="olcek" style="--gecikme:600ms" cx="220" cy="77" r="15.4"/><g data-adim="3"><path class="goz-isin" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:500ms" d="M220 0L220 -30.8"/><path class="goz-isin" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:560ms" d="M289.4 13.9L307.1 -11.3"/><path class="goz-isin" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:620ms" d="M150.6 13.9L132.9 -11.3"/><path class="goz-isin" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:680ms" d="M332.2 48.2L360.7 36.6"/><path class="goz-isin" pathLength="1" data-acilis="ciz" data-ciz-sure="700" style="--gecikme:740ms" d="M107.8 48.2L79.3 36.6"/></g></svg>
   <div class="an-alan">
     <div class="takvim" data-zemin="kagit" data-adim="1" data-acilis="yuksel">
       <p class="t-baslik" data-ayar="seminer_tarihi"></p>
@@ -4776,13 +4817,14 @@ window.ZK_AYAR = {
 
   /* ---- İşaret (data-isaret="k"): öğe görünür kalır, k. basışta durum değiştirir */
   function isaretOyna(el, t) {
-    if (el.classList.contains('kalem')) return;                    /* kalem: CSS çizer */
+    /* kalem, kalem-alti ve jest (hareket dili, 9 Aralık): durum değişimini CSS çizer; nabız ya da zıplama yok */
+    if (el.classList.contains('kalem') || el.classList.contains('kalem-alti') || el.classList.contains('jest')) return;
     var kip = metinKip(el);
     if (kip === 'yok') return;
     if (kip === 'hizli') {
       /* hizli: geri çekilme kısa ve küçük; nabız 1,12 ölçekte ≤ 380 ms (anahtar kelime) ya da 200 ms (blok öğe) */
       if (el.classList.contains('geri')) {
-        oyna(el, [{ transform: 'none', opacity: 1 }, { transform: 'translateX(-' + HIZ.geriKayma + 'px)', opacity: .8, offset: .3 }, { transform: 'none', opacity: .7 }], { duration: HIZ.geriSure, delay: t });
+        oyna(el, [{ transform: 'none' }, { transform: 'translateX(-' + HIZ.geriKayma + 'px)', offset: .3 }, { transform: 'none' }], { duration: HIZ.geriSure, delay: t });   /* hareket dili: geri çekilir, sönmez */
         return;
       }
       var anahtarMi = el.classList.contains('k-anahtar'), hedefH = anahtarMi ? $$('.k', el) : [el];
@@ -4793,7 +4835,7 @@ window.ZK_AYAR = {
       return;
     }
     if (el.classList.contains('geri')) {
-      oyna(el, [{ transform: 'none', opacity: 1 }, { transform: 'translateX(-34px)', opacity: .8, offset: .3 }, { transform: 'none', opacity: .7 }], { duration: 560, delay: t });
+      oyna(el, [{ transform: 'none' }, { transform: 'translateX(-34px)', offset: .3 }, { transform: 'none' }], { duration: 560, delay: t, easing: E_SINEMA });
       return;
     }
     var hedef = el.classList.contains('k-anahtar') ? $$('.k', el) : [el];
