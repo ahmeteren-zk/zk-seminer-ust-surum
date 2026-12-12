@@ -1297,6 +1297,15 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 }
 @keyframes t14-yakin {from{transform:scale(1.046)}to{transform:scale(1)}}
 
+
+ 
+@media(prefers-reduced-motion:no-preference){
+  #sahne:not(.anlik) .slayt.etkin[data-kaynak="1"][data-bolum="acilis"] .kapak-metin>.logo {animation:ac15-imza .63s var(--e-sinema) both}
+  .slayt.etkin[data-kaynak="5"][data-bolum="acilis"] .ac-egitim-portre img {transform-origin:56% 32%;animation:ac15-odak 9s cubic-bezier(.22,.7,.29,1) both}
+}
+@keyframes ac15-imza {from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes ac15-odak {from{transform:scale(1)}to{transform:scale(1.037)}}
+
  
 
 
@@ -1567,6 +1576,14 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 .yuk31 .t14-contact {opacity:0;stroke:none;fill:var(--z-guclu);transition:opacity 200ms ease}
 .yuk31[data-sonuc] .t14-contact {opacity:.12;transition-delay:710ms}
 
+
+[data-kaynak="24+"][data-bolum="zihin-kodu"] .ifade .kalem-alti {color:var(--z-guclu);font-weight:750}
+[data-kaynak="26"][data-bolum="zihin-kodu"] .sema .s-kenar {stroke:var(--z-metin);stroke-width:3}
+[data-kaynak="26"][data-bolum="zihin-kodu"] .sema .s-ikon-kivilcim {stroke:var(--z-isaret)}
+[data-hareket="soru35"] .q35-title {top:104px}
+[data-hareket="soru35"] .q35-title .kalem-alti {font-weight:800}
+[data-hareket="dur32"] .d34-stop-copy[data-adim="4"] .d34-statement {color:var(--z-isaret)}
+
  
 
 
@@ -1638,6 +1655,13 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 .b03-konu .b03-k-cift > p:last-child { font-weight: 700; }
 .b03-konu .b03-k-cift > span { text-align: center; }
 .b03-konu .b03-k-cift.gecti { color: var(--z-ikincil); }
+
+
+ 
+.b03-konu .b03-k-bag.guncel {stroke:var(--z-isaret);stroke-width:3.5}
+.b03-konu .b03-k-cift.simdi>span {color:var(--z-isaret);font-weight:800}
+.b03-konu .b03-k-cift.simdi>p:last-child {color:var(--z-guclu)}
+.b03-konu .b03-k-cift.gecti > span {color:var(--z-ikincil)}
 
  
 
@@ -1897,6 +1921,28 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 @keyframes son14nokta {from{fill-opacity:0}to{fill-opacity:1}}
 @keyframes son14alf {from{color:var(--z-guclu)}to{color:var(--z-isaret)}}
 
+
+[data-hareket="yaprak15"] .b05-eksik-sayfalar > p {max-width:1115px}
+[data-hareket="yaprak15"] .b05-eksik-sayfalar > p.simdi {border-color:var(--z-isaret);font-weight:650}
+[data-hareket="yaprak15"] .b05-eksik-sayfalar > p.gecti {color:var(--z-metin)}
+[data-hareket="yaprak15"] .defter15 {right:102px;top:342px;width:535px;height:434px}
+.defter15 path {stroke-dasharray:1}
+.defter15 .satir15 {stroke-width:4;visibility:hidden}
+.defter15 .satir15.yazildi {visibility:visible}
+.defter15 .satir15.aktif15 {stroke:var(--z-isaret);stroke-width:6}
+[data-kaynak="88"][data-bolum="para-maliyet"] .ifade .kalem-alti {color:var(--z-guclu)}
+@media(prefers-reduced-motion:no-preference){
+  .etkin[data-kaynak="79"][data-bolum="para-maliyet"] .tam-gorsel img {animation:ic15-yakin 11s cubic-bezier(.24,.6,.35,1) both;transform-origin:56% 38%}
+}
+@keyframes ic15-yakin {from{transform:scale(1)}to{transform:scale(1.045)}}
+
+
+.slayt[data-bolum="para-maliyet"][data-kaynak="88"][data-adim-simdi="0"] .ifade {transform:translateY(292px)}
+@media(prefers-reduced-motion:no-preference) {
+ .slayt.etkin[data-bolum="para-maliyet"][data-kaynak="88"][data-adim-simdi="1"] .ifade {animation:ac15-topla .37s var(--e-sinema) both}
+}
+@keyframes ac15-topla {from {transform:translateY(292px)} to {transform:none}}
+
  
 
 
@@ -2096,6 +2142,21 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 .b06-hediyeler .b06-kitaplik figure figcaption,.b06-hediyeler .b06-kitaplik figure:nth-child(4) figcaption {position:relative;color:var(--kagit);font-size:44px;letter-spacing:-.035em;line-height:1.01;padding:20px 8px 0 21px;font-weight:650}
 
 .b06-hediyeler .b06-kitaplik figure:nth-child(4) figcaption {letter-spacing:-.055em;padding-right:4px;padding-left:15px}
+
+
+.b06-zaman .an-metin .kalem-alti {color:var(--z-guclu)}
+@media(prefers-reduced-motion:no-preference){
+  .etkin[data-hareket="b06-kapanis"] .kapanis-portre img {transform-origin:55% 32%;animation:veda15 12s cubic-bezier(.24,.61,.4,1) both}
+}
+@keyframes veda15 {from{transform:scale(1.045)}to{transform:scale(1)}}
+
+
+.slayt.b06-zaman .soru {transform-origin:left center}
+.slayt.b06-zaman[data-adim-simdi="0"] .soru {transform:translateY(190px) scale(1.4)}
+@media(prefers-reduced-motion:no-preference) {
+ .slayt.etkin.b06-zaman[data-adim-simdi="1"] .soru {animation:an15-yerles .36s var(--e-sinema) both}
+}
+@keyframes an15-yerles {from{transform:translateY(190px) scale(1.4)}to{transform:none}}
 
  
 
@@ -2361,7 +2422,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </style>
 
 
-<section data-no="1" class="slayt d-kapak" data-kaynak="1" data-bolum="acilis" data-zemin="gece" data-canli>
+<section data-no="1" data-kamera="sag-alt" class="slayt d-kapak" data-kaynak="1" data-bolum="acilis" data-zemin="gece" data-canli>
   <div class="kapak-metin">
     <img class="logo" src="medya/ortak/zk-logo-beyaz.svg" alt="Zihin Kodlama">
     <h1 class="kapak-baslik" data-kinetik="170"><span>Zihinsel</span><span><span class="zk-vurgu k-anahtar">Dönüşüm</span></span><span>Semineri</span></h1>
@@ -2432,12 +2493,12 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="6" class="slayt d-ifade" data-kaynak="5" data-bolum="acilis" data-zemin="gece" data-ag="sessiz">
+<section data-no="6" data-kamera="sag" data-gecis="akis" class="slayt d-ifade" data-kaynak="5" data-bolum="acilis" data-zemin="gece" data-ag="sessiz">
   <figure class="ac-egitim-portre"><img data-zk-src="medya/b01/s005-askeri-egitim.png" alt="Burak Hoca askerî eğitim üniformasıyla"></figure>
   <div class="ifade ac-s5">
     <h2 class="t-alt" data-acilis="yaz">Aldığım Eğitimlerin Tek Cümleyle Özeti:</h2>
     <p class="t-baslik" data-adim="1" data-kinetik="80">2 dakika sonra öleceğini bilsen o 2 dakika içerisinde düşünülecek bir şey var!</p>
-    <p class="t-baslik" data-adim="2" data-kinetik="150"><span class="k-anahtar">Düşün!</span> Yapılacak bir şey var, <b>bul ve yap!</b></p>
+    <p class="t-baslik" data-adim="2" data-kinetik="150"><span class="k-anahtar">Düşün!</span> Yapılacak bir şey var, <b class="kalem-alti">bul ve yap!</b></p>
   </div>
 </section>
 
@@ -2449,7 +2510,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="8" class="slayt d-sema" data-kaynak="7" data-bolum="acilis" data-zemin="kagit" data-ag="sessiz">
+<section data-no="8" data-kamera="sag" data-gecis="akis" class="slayt d-sema" data-kaynak="7" data-bolum="acilis" data-zemin="kagit" data-ag="sessiz">
   <figure class="ac-foto7" data-adim="3"><img data-zk-src="medya/foto/hastane-y14-sutun.jpg" alt="Burak Hoca hastane odasında yatakta uzanıyor: mavi hasta önlüğü, üstünde beyaz pike örtü"></figure>
   <h2 class="baslik t-baslik" data-kinetik>Hayatta kalmak, <span class="k-anahtar">sağlıklı olmak</span> demek değildir.</h2>
   <div class="sema-alan">
@@ -2490,7 +2551,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="10" class="slayt d-liste" data-kaynak="9" data-bolum="acilis" data-zemin="kagit" data-ag="sessiz">
+<section data-no="10" data-gecis="akis" class="slayt d-liste" data-kaynak="9" data-bolum="acilis" data-zemin="kagit" data-ag="sessiz">
   <h2 class="baslik t-baslik" data-kinetik>Neler Öğreneceksin?</h2>
   <ol class="liste liste--omurga ac-vaat">
     <li data-adim="1" data-acilis="sol"><span class="madde"><b>Kısır</b> döngüler</span></li>
@@ -2859,7 +2920,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </style>
 
 
-<section data-no="16" class="slayt d-ifade" data-kaynak="13" data-bolum="zihin-kodu" data-zemin="kagit" data-ag="sessiz">
+<section data-no="16" data-gecis="akis" class="slayt d-ifade" data-kaynak="13" data-bolum="zihin-kodu" data-zemin="kagit" data-ag="sessiz">
   <div class="mod-izgara">
     <div class="mod-hucre mod-sol" data-adim="1" data-acilis="yuksel"><figure class="foto"><img data-zk-src="medya/b02/s013-kus-uretim.jpg" alt="Gökte kanat açmış bir kırlangıç"></figure><p class="t-alt">Kuş</p></div>
     <span class="yon" data-adim="0" data-acilis="cizgi" aria-hidden="true"></span>
@@ -3048,18 +3109,18 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="22" class="slayt d-soz" data-kaynak="19" data-hareket="ag22" data-bolum="zihin-kodu" data-zemin="gece" data-ag="sessiz">
+<section data-no="22" data-kamera="sag-ust" class="slayt d-soz" data-kaynak="19" data-hareket="ag22" data-bolum="zihin-kodu" data-zemin="gece" data-ag="sessiz">
   <h2 class="baslik t-alt" data-kinetik>Zihninizdeki tek bir düşünce, hayatınızı yönetiyor olabilir mi?</h2>
-  <figure class="soz cerceve" data-adim="1">
+  <figure data-tasi="tek-ihtimal" class="soz cerceve" data-adim="1">
     <blockquote><span class="t-buyuk" data-kinetik="60">“Gelecekte başıma <b>kötü bir şey</b> gelebilir ve ben bunu <b>engelleyemeyebilirim.</b>”</span></blockquote>
   </figure>
   <p class="t-alt ag22-sonuc" data-adim="2"><span class="anlam">Bu tek düşünce, korku döngüsünü başlatan ve sizi tüketen o görünmez yazılımdır.</span></p>
   <svg class="hc-sahne" viewBox="0 0 400 260" width="400" height="260" style="left:1380px;top:110px;width:400px;height:260px" aria-hidden="true" focusable="false" data-ag-kacin><circle class="hc-d" cx="200.0" cy="130.0" r="14"/><path class="hc-c" pathLength="1" d="M205.7 108.7L223.3 43.1"/><circle class="hc-d" cx="226.9" cy="29.5" r="8"/><path class="hc-c" pathLength="1" d="M221.3 124.3L304.3 102.0"/><circle class="hc-d" cx="317.8" cy="98.4" r="8"/><path class="hc-c" pathLength="1" d="M218.0 142.6L278.6 185.1"/><circle class="hc-d" cx="290.1" cy="193.1" r="8"/><path class="hc-c" pathLength="1" d="M198.1 151.9L192.9 211.7"/><circle class="hc-d" cx="191.6" cy="225.6" r="8"/><path class="hc-c" pathLength="1" d="M180.9 141.0L109.9 182.0"/><circle class="hc-d" cx="97.8" cy="189.0" r="8"/><path class="hc-c" pathLength="1" d="M180.1 120.7L114.8 90.3"/><circle class="hc-d" cx="102.1" cy="84.4" r="8"/></svg>
 </section>
 
-<section data-no="23" class="slayt d-ifade yay23" data-sahne="Y1" data-kaynak="yeni" data-bolum="zihin-kodu" data-zemin="gece" data-ag="yok" data-hareket="dal23">
+<section data-no="23" data-kamera="sag-ust" class="slayt d-ifade yay23" data-sahne="Y1" data-kaynak="yeni" data-bolum="zihin-kodu" data-zemin="gece" data-ag="yok" data-hareket="dal23">
 <h2 class="t-alt">Zihnindeki tek bir düşünce hayatını yönetiyor olabilir mi?</h2>
-<p class="y23-kok">Gelecekte başıma kötü bir şey gelebilir ve ben bunu engelleyemeyebilirim.</p>
+<p data-tasi="tek-ihtimal" class="y23-kok">Gelecekte başıma kötü bir şey gelebilir ve ben bunu engelleyemeyebilirim.</p>
   <svg width="805" height="1080" aria-hidden="true">
     <path pathLength="1" data-adim="1" data-giris="ciz" d="M665 598 C737 598 698 262 777 262"/>
     <path pathLength="1" data-adim="2" data-giris="ciz" d="M665 598 C737 598 698 358 777 358"/>
@@ -3083,7 +3144,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="24" class="slayt d-iki" data-kaynak="20" data-hareket="kok23" data-bolum="zihin-kodu" data-zemin="kagit" data-ag="sessiz">
+<section data-no="24" data-gecis="akis" class="slayt d-iki" data-kaynak="20" data-hareket="kok23" data-bolum="zihin-kodu" data-zemin="kagit" data-ag="sessiz">
   <svg class="kf-sahne t23-kat" viewBox="0 0 1920 1080" width="1920" height="1080" aria-hidden="true" focusable="false" data-ag-kacin><path class="t23-dal t23-d1" pathLength="1" d="M960 330C960 378 162 350 162 408"/><path class="t23-dal t23-d2" pathLength="1" d="M960 330C960 378 804 350 804 408"/><path class="t23-dal t23-d3" pathLength="1" d="M960 330C960 378 1396 350 1396 408"/><circle class="t23-kok" cx="960" cy="330" r="13"/></svg>
   <h2 class="baslik t-baslik" data-kinetik>Bu tek düşünce, zihinde üç temel korkuyu besler.</h2>
   <div class="iki uclu">
@@ -3158,10 +3219,10 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="29" class="slayt d-ifade" data-kaynak="24+" data-bolum="zihin-kodu" data-zemin="gece" data-ag="kapali">
+<section data-no="29" class="slayt d-ifade" data-kaynak="24+" data-bolum="zihin-kodu" data-zemin="turuncu" data-ag="kapali">
   <div class="ifade">
     <p class="t-ekran" data-efekt="bam" data-bam-olcek="2">Geleceği kontrol edemezsin!</p>
-    <p class="t-alt" data-adim="1" data-kinetik>Ancak o an geldiğinde duygu ve düşüncelerini nasıl tercih edebileceğini <span class="k-anahtar">sen belirlersin.</span></p>
+    <p class="t-alt" data-adim="1" data-kinetik>Ancak o an geldiğinde duygu ve düşüncelerini nasıl tercih edebileceğini <span class="kalem-alti">sen belirlersin.</span></p>
   </div>
 </section>
 
@@ -3247,7 +3308,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="32" class="slayt d-sema" data-kaynak="26" data-bolum="zihin-kodu" data-zemin="kagit" data-ag="sessiz">
+<section data-no="32" data-kamera="orta" data-gecis="akis" class="slayt d-sema" data-kaynak="26" data-bolum="zihin-kodu" data-zemin="derin" data-ag="sessiz">
   <h2 class="baslik t-baslik" data-kinetik>Kontrol etmen gereken dünya değil, kendi yaşam alanın!</h2>
   <div class="sema-alan sema-alan--dikey">
     <p class="t-okuma" data-adim="1" data-kinetik>Gerçek şu ki, <b>kontrol edebileceğin tek şey kendinsin!</b></p>
@@ -3269,12 +3330,12 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
       <g data-adim="6" style="--gecikme:200ms"><path class="s-ikon" vector-effect="non-scaling-stroke" transform="translate(1023.2 281.0) scale(1.4)" d="M32 58 V34 M32 34 L12 12 M32 34 L52 12 M12 28 V12 H28 M36 12 H52 V28"/></g>
       <text class="s-etiket t-alt" data-adim="6" style="--gecikme:240ms" x="1116" y="348">Tercihlerin</text>
     </svg>
-    <p class="t-okuma t30-sonuc" data-adim="6">Yaşamını asıl şekillendiren bu dört alandır.</p>
+    <p class="t-okuma t30-sonuc" data-adim="6">Yaşamını asıl şekillendiren <span class="kalem-alti">bu dört alandır.</span></p>
   </div>
 </section>
 
 
-<section data-no="33" class="slayt d-sema" data-kaynak="27" data-hareket="kontrol31" data-bolum="zihin-kodu" data-zemin="gece" data-ag="sessiz">
+<section data-no="33" data-kamera="sol" class="slayt d-sema" data-kaynak="27" data-hareket="kontrol31" data-bolum="zihin-kodu" data-zemin="gece" data-ag="sessiz">
   <h2 class="baslik t-baslik" data-kinetik>Kontrol İllüzyonu</h2>
   <div class="sema-alan sema-alan--dikey">
     <svg class="sema" viewBox="0 0 1728 560" width="1728" height="560" role="img" aria-label="İç içe iki çember: dışta kontrol edemeyeceklerin, içte gerçek kontrol alanın">
@@ -3301,7 +3362,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="34" class="slayt d-ifade dur34" data-kaynak="28" data-bolum="zihin-kodu" data-zemin="gece" data-ag="sessiz" data-hareket="dur32">
+<section data-no="34" data-gecis="kesme" class="slayt d-ifade dur34" data-kaynak="28" data-bolum="zihin-kodu" data-zemin="gece" data-ag="sessiz" data-hareket="dur32">
 <svg class="kf-sahne t32-kat" viewBox="0 0 1920 1080" width="1920" height="1080" aria-hidden="true" focusable="false" data-ag-kacin><path class="kf-c kf-ince t32-iz" d="M1600 974H1360"/><g class="kf t32-f" style="transform-origin:1590px 960px"><g class="kf-bacak b-s" style="transform-origin:1566.8px 739.2px"><path class="kf-c" d="M1566.8 739.2L1564.2 849.6L1563.2 960l-20.7 0"/></g><g class="kf-bacak b-d" style="transform-origin:1613.2px 739.2px"><path class="kf-c" d="M1613.2 739.2L1615.8 849.6L1616.8 960l20.7 0"/></g><g class="kf-ust" style="transform-origin:1590px 739.2px"><g class="kf-govde"><path class="kf-c kf-d" d="M1543.1 598.9C1543.1 631.1 1548.6 649.5 1553.2 686.3C1553.2 709.3 1538.5 713.9 1538.5 741.5Q1590 753 1641.5 741.5C1641.5 713.9 1626.8 709.3 1626.8 686.3C1631.4 649.5 1636.9 631.1 1636.9 598.9C1636.9 585.1 1623.8 576.8 1604.1 575.9Q1590 572.2 1575.9 575.9C1556.2 576.8 1543.1 585.1 1543.1 598.9Z"/><path class="kf-c" d="M1590 563.6V575"/></g><g class="kf-kol k-s" style="transform-origin:1550px 596.6px"><path class="kf-c" d="M1550 596.6L1527 684"/><g class="kf-onkol o-s" style="transform-origin:1527px 684px"><path class="kf-c" d="M1527 684L1522.4 753"/></g></g><g class="kf-kol k-d" style="transform-origin:1630px 596.6px"><path class="kf-c" d="M1630 596.6L1653 684"/><g class="kf-onkol o-d" style="transform-origin:1653px 684px"><path class="kf-c" d="M1653 684L1657.6 753"/></g></g><g class="kf-bas" style="transform-origin:1590px 575px"><path class="kf-c kf-d" d="M1551.8 565.1C1545.6 538.5 1545.6 491.6 1590 493.5C1634.4 491.6 1634.4 538.5 1628.2 565.1"/><path class="kf-c kf-d" d="M1590 501a31.3 31.3 0 1 1 0 62.6a31.3 31.3 0 1 1 0 -62.6"/></g></g></g></svg>
 <div class="d34-stop">DUR</div>
 <h2 class="d34-stop-title" data-adim="1">Eski kodun çözümsüzlüğünden çıkış: Yeni Zihin Kodunun İlk Adımı</h2>
@@ -3316,8 +3377,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="35" class="slayt d-ifade sorgu35" data-kaynak="29" data-bolum="zihin-kodu" data-zemin="kagit" data-ag="sessiz" data-hareket="soru35">
-<h2 class="q35-title">Döngüyü kırdıktan sonra, zihne gerçekliği göster: SORU SOR!</h2>
+<section data-no="35" data-gecis="akis" class="slayt d-ifade sorgu35" data-kaynak="29" data-bolum="zihin-kodu" data-zemin="kagit" data-ag="sessiz" data-hareket="soru35">
+<h2 class="q35-title">Döngüyü kırdıktan sonra, zihne gerçekliği göster: <span class="kalem-alti">SORU SOR!</span></h2>
 <p class="q35-intro">Korkuyu Gerçeklikten Ayıran Sorular</p>
 <div class="q35-time" data-adim="1"><p class="q35-time-end">ŞU AN</p>
 <p class="q35-time-end">GELECEK</p>
@@ -3336,7 +3397,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="37" class="slayt d-iki d-iki--kod" data-kaynak="30+" data-hareket="kod35" data-bolum="zihin-kodu" data-zemin="gece" data-ag="yok" data-baslik="Eski kod, yeni kod">
+<section data-no="37" data-gecis="kesme" class="slayt d-iki d-iki--kod" data-kaynak="30+" data-hareket="kod35" data-bolum="zihin-kodu" data-zemin="gece" data-ag="yok" data-baslik="Eski kod, yeni kod">
   <div class="kod-sol geri" data-isaret="4">
     <svg class="hareket-kat k35-kat" viewBox="0 0 1920 1080" width="1920" height="1080" aria-hidden="true" focusable="false"><path class="k35-dongu" pathLength="1" d="M109 878V904Q109 944 149 944H860Q900 944 900 904V218Q900 178 860 178H338"/><path class="k35-dongu k35-ok" d="M354 166L338 178L354 190"/><g class="k35-kesik"><rect class="k35-maske" x="886" y="549" width="28" height="24"/><path class="k35-kc" d="M885 549H915"/><path class="k35-kc" d="M885 573H915"/></g><g class="k35-mini"><g class="kf k35-f k35-f1" style="transform-origin:692px 648px"><g class="kf-bacak b-s" style="transform-origin:688.3px 614.3px"><path class="kf-c" d="M688.3 614.3L687.9 631.2L687.7 648l-3.2 0"/></g><g class="kf-bacak b-d" style="transform-origin:695.7px 614.3px"><path class="kf-c" d="M695.7 614.3L696.1 631.2L696.3 648l3.2 0"/></g><g class="kf-ust" style="transform-origin:692px 614.3px"><g class="kf-govde"><path class="kf-c kf-d" d="M682.7 592.9C682.7 597.8 682.3 600.6 683 606.3C683 609.8 683.7 610.5 683.7 614.7Q692 616.4 700.3 614.7C700.3 610.5 701 609.8 701 606.3C701.7 600.6 701.3 597.8 701.3 592.9C701.3 590.8 698.7 589.6 694.8 589.4Q692 588.9 689.2 589.4C685.3 589.6 682.7 590.8 682.7 592.9Z"/><path class="kf-c" d="M692 587.5V589.3"/></g><g class="kf-kol k-s" style="transform-origin:683.8px 592.6px"><path class="kf-c" d="M683.8 592.6L680.3 605.9"/><g class="kf-onkol o-s" style="transform-origin:680.3px 605.9px"><path class="kf-c" d="M680.3 605.9L679.6 616.4"/></g></g><g class="kf-kol k-d" style="transform-origin:700.2px 592.6px"><path class="kf-c" d="M700.2 592.6L703.7 605.9"/><g class="kf-onkol o-d" style="transform-origin:703.7px 605.9px"><path class="kf-c" d="M703.7 605.9L704.4 616.4"/></g></g><g class="kf-bas" style="transform-origin:692px 589.3px"><path class="kf-c kf-d" d="M692 578a4.8 4.8 0 1 1 0 9.5a4.8 4.8 0 1 1 0 -9.5"/><g class="kf-sac"><path class="kf-c kf-d" d="M687.1 582.5C686.8 576.6 697.2 576.3 697 582.2C694.6 579.8 690.1 579.4 687.1 582.5Z"/></g></g></g></g><g class="kf k35-f k35-f2" style="transform-origin:720px 648px"><g class="kf-bacak b-s" style="transform-origin:716.5px 614.3px"><path class="kf-c" d="M716.5 614.3L716.1 631.2L715.9 648l-3.2 0"/></g><g class="kf-bacak b-d" style="transform-origin:723.5px 614.3px"><path class="kf-c" d="M723.5 614.3L723.9 631.2L724.1 648l3.2 0"/></g><g class="kf-ust" style="transform-origin:720px 614.3px"><g class="kf-govde"><path class="kf-c kf-d" d="M712.8 592.9C712.8 597.8 713.7 600.6 714.4 606.3C714.4 609.8 712.1 610.5 712.1 614.7Q720 616.4 727.9 614.7C727.9 610.5 725.6 609.8 725.6 606.3C726.3 600.6 727.2 597.8 727.2 592.9C727.2 590.8 725.2 589.6 722.2 589.4Q720 588.9 717.8 589.4C714.8 589.6 712.8 590.8 712.8 592.9Z"/><path class="kf-c" d="M720 587.5V589.3"/></g><g class="kf-kol k-s" style="transform-origin:713.9px 592.6px"><path class="kf-c" d="M713.9 592.6L710.4 605.9"/><g class="kf-onkol o-s" style="transform-origin:710.4px 605.9px"><path class="kf-c" d="M710.4 605.9L709.7 616.4"/></g></g><g class="kf-kol k-d" style="transform-origin:726.1px 592.6px"><path class="kf-c" d="M726.1 592.6L729.6 605.9"/><g class="kf-onkol o-d" style="transform-origin:729.6px 605.9px"><path class="kf-c" d="M729.6 605.9L730.3 616.4"/></g></g><g class="kf-bas" style="transform-origin:720px 589.3px"><path class="kf-c kf-d" d="M720 574a2 2 0 1 1 0 4a2 2 0 1 1 0 -4"/><path class="kf-c kf-d" d="M720 578a4.8 4.8 0 1 1 0 9.5a4.8 4.8 0 1 1 0 -9.5"/></g></g></g><g class="kf k35-f k35-f3" style="transform-origin:784px 648px"><g class="kf-bacak b-s" style="transform-origin:780.3px 614.3px"><path class="kf-c" d="M780.3 614.3L779.9 631.2L779.7 648l-3.2 0"/></g><g class="kf-bacak b-d" style="transform-origin:787.7px 614.3px"><path class="kf-c" d="M787.7 614.3L788.1 631.2L788.3 648l3.2 0"/></g><g class="kf-ust" style="transform-origin:784px 614.3px"><g class="kf-govde"><path class="kf-c kf-d" d="M774.7 592.9C774.7 597.8 774.3 600.6 775 606.3C775 609.8 775.7 610.5 775.7 614.7Q784 616.4 792.3 614.7C792.3 610.5 793 609.8 793 606.3C793.7 600.6 793.3 597.8 793.3 592.9C793.3 590.8 790.7 589.6 786.8 589.4Q784 588.9 781.2 589.4C777.3 589.6 774.7 590.8 774.7 592.9Z"/><path class="kf-c" d="M784 587.5V589.3"/></g><g class="kf-kol k-s" style="transform-origin:775.8px 592.6px"><path class="kf-c" d="M775.8 592.6L772.3 605.9"/><g class="kf-onkol o-s" style="transform-origin:772.3px 605.9px"><path class="kf-c" d="M772.3 605.9L771.6 616.4"/></g></g><g class="kf-kol k-d" style="transform-origin:792.2px 592.6px"><path class="kf-c" d="M792.2 592.6L795.7 605.9"/><g class="kf-onkol o-d" style="transform-origin:795.7px 605.9px"><path class="kf-c" d="M795.7 605.9L796.4 616.4"/></g></g><g class="kf-bas" style="transform-origin:784px 589.3px"><path class="kf-c kf-d" d="M784 578a4.8 4.8 0 1 1 0 9.5a4.8 4.8 0 1 1 0 -9.5"/><g class="kf-sac"><path class="kf-c kf-d" d="M779.2 581.5C779.4 576.9 788.3 576.6 789 580.9C786.1 579.1 782.5 580 779.2 581.5Z"/></g></g></g></g></g></svg>
     <p class="kod-etiket t-alt" data-acilis="yuksel">Eski kod</p>
@@ -3455,7 +3516,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 
 
 
-<section data-no="38" class="slayt d-video d-video--yan" data-kaynak="31" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Tanıklık videosu: uçak korkusu" data-hareket="s36">
+<section data-no="38" data-gecis="akis" class="slayt d-video d-video--yan" data-kaynak="31" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Tanıklık videosu: uçak korkusu" data-hareket="s36">
   <div class="video-kap video-kap--dikey cerceve">
     <video src="medya/video/s031-ucak-korkusu.mp4" data-zk-poster="medya/b03/s031-poster.jpg" preload="none" data-zk-preload="metadata" playsinline data-adim-oynat="1"></video>
     <span class="oynat" aria-hidden="true"></span>
@@ -4581,7 +4642,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="118" class="slayt d-liste b05-mer" data-kaynak="77+" data-bolum="para-maliyet" data-zemin="gece" data-ag="sessiz" data-hareket="s106-beden">
+<section data-no="118" data-gecis="akis" class="slayt d-liste b05-mer" data-kaynak="77+" data-bolum="para-maliyet" data-zemin="gece" data-ag="sessiz" data-hareket="s106-beden">
   <h2 class="baslik t-baslik b05-genis" style="margin-bottom: 32px" data-kinetik>Mesela öfkelendiğin zaman, bir süre sonra midenin ağrıdığını fark ettin mi?</h2>
   <div class="b05-yer b05-yer-orta" style="min-height: 620px">
     <div class="b05-g2" data-cik="3" style="gap: 24px">
@@ -4623,7 +4684,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="120" class="slayt d-soru" data-kaynak="79" data-bolum="para-maliyet" data-zemin="gece" data-ag="sessiz">
+<section data-no="120" data-kamera="sag" data-gecis="akis" class="slayt d-soru" data-kaynak="79" data-bolum="para-maliyet" data-zemin="gece" data-ag="sessiz">
   <figure class="tam-gorsel tam-gorsel--sag tam-gorsel--kesim"><img data-zk-src="medya/b05/s079-kadin-temiz.png" alt="Elini alnına koymuş, düşünceli bir kadın"></figure>
   <div class="soru" style="gap: 28px; max-width: 900px">
     <h2 class="t-baslik" data-kinetik>Saçma olduğunu biliyorum…</h2>
@@ -4651,7 +4712,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
       <p class="t-baslik" data-adim="1" data-efekt="bam halka" data-bam-olcek="2.2" data-bam-sessiz>Kalıcı çözüm yok!</p>
       <div class="b05-yer" style="min-height: 190px">
         <p class="t-alt" data-adim="2" data-cik="3" data-acilis="yuksel">Bugüne kadar sonucu değiştirmeyle ilgilendin.</p>
-        <p class="t-alt" data-adim="3" data-acilis="yuksel"><b>Neden durduğu sürece sonuç kalıcı olarak değişmez!</b></p>
+        <p class="t-alt" data-adim="3" data-acilis="yuksel"><b><span class="kalem-alti">Neden durduğu sürece</span> sonuç kalıcı olarak değişmez!</b></p>
       </div>
     </div>
   </div>
@@ -4811,7 +4872,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="130" class="slayt d-soru d-soru--genis" data-kaynak="83" data-bolum="para-maliyet" data-zemin="gece">
+<section data-no="130" data-kamera="sol" data-gecis="akis" class="slayt d-soru d-soru--genis" data-kaynak="83" data-bolum="para-maliyet" data-zemin="gece">
   <div data-sahne="sis" data-adim="1" data-cik="2"></div>
   <div class="b05-nasil-oku">
     <h2 class="t-rakam">Nasıl<span class="anlam">?</span></h2>
@@ -4856,7 +4917,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="133" class="slayt d-liste b05-mer" data-kaynak="85" data-bolum="para-maliyet" data-zemin="kagit">
+<section data-no="133" data-hareket="yaprak15" data-kamera="sag" class="slayt d-liste b05-mer" data-kaynak="85" data-bolum="para-maliyet" data-zemin="kagit">
   <h2 class="baslik t-baslik" data-kinetik style="margin-bottom: 32px">Zihinsel Kullanım Kılavuzunuzdaki Eksik Sayfalar</h2>
   <div class="b05-eksik-sayfalar t-alt">
     <p data-adim="1" data-acilis="sol">Zihnin direksiyonuna geçme</p>
@@ -4866,22 +4927,26 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
     <p data-adim="5" data-acilis="sol">Kaygı, endişe ve korkularından nasıl kurtulacağın</p>
     <p data-adim="6" data-acilis="sol">Zihin yazılımını güncelleme</p>
   </div>
+  <svg class="kilavuz-cizimi defter15" viewBox="0 0 420 340" data-tasi="acik-kitap" aria-hidden="true" focusable="false" data-ag-kacin>
+   <path class="kilavuz-yaprak" pathLength="1" d="M210 73Q135 24 32 43V264Q139 245 210 297Q288 245 388 264V43Q289 25 210 73ZM210 73V297"/>
+   <path class="kilavuz-kenar" pathLength="1" d="M19 58V276Q129 257 205 311H215Q294 258 401 276V58"/>
+  <path class="satir15" pathLength="1" d="M62 94Q128 88 178 116"/><path class="satir15" pathLength="1" d="M62 126Q127 119 178 147"/><path class="satir15" pathLength="1" d="M62 158Q129 153 166 176"/><path class="satir15" pathLength="1" d="M243 116Q291 88 349 94"/><path class="satir15" pathLength="1" d="M243 147Q291 121 349 126"/><path class="satir15" pathLength="1" d="M243 176Q283 155 320 156"/></svg>
 </section>
 
 
-<section data-no="134" class="slayt d-ifade" data-kaynak="85+" data-bolum="para-maliyet" data-zemin="gece" data-hareket="s121-kilavuz">
+<section data-no="134" data-kamera="sag" class="slayt d-ifade" data-kaynak="85+" data-bolum="para-maliyet" data-zemin="gece" data-hareket="s121-kilavuz">
   <div class="ifade">
     <h2 class="t-buyuk" data-kinetik="140">Sorun sende değil!</h2>
     <p class="t-alt" data-acilis="yaz" style="--gecikme:240ms">Sadece sana bu kılavuz bugüne kadar hiç verilmedi.</p>
   </div>
-  <svg class="kilavuz-cizimi" viewBox="0 0 420 340" aria-hidden="true" focusable="false" data-ag-kacin>
+  <svg data-tasi="acik-kitap" class="kilavuz-cizimi" viewBox="0 0 420 340" aria-hidden="true" focusable="false" data-ag-kacin>
     <path class="kilavuz-yaprak" pathLength="1" d="M210 73Q135 24 32 43V264Q139 245 210 297Q288 245 388 264V43Q289 25 210 73ZM210 73V297"/>
     <path class="kilavuz-kenar" pathLength="1" d="M19 58V276Q129 257 205 311H215Q294 258 401 276V58M62 94Q128 88 178 116M62 126Q127 119 178 147M62 158Q129 153 166 176M243 116Q291 88 349 94M243 147Q291 121 349 126M243 176Q283 155 320 156"/>
   </svg>
 </section>
 
 
-<section data-no="135" class="slayt d-liste b05-mer" data-kaynak="86" data-bolum="para-maliyet" data-zemin="kagit">
+<section data-no="135" data-kamera="sag-ust" class="slayt d-liste b05-mer" data-kaynak="86" data-bolum="para-maliyet" data-zemin="kagit">
   <h2 class="baslik t-baslik" data-kinetik>Öğrenmenin ve Uygulamanın Alanı: Zihin Kodlama Sistemi</h2>
   <svg class="zag zag-86" viewBox="0 0 260 180" width="260" height="180" aria-hidden="true" data-acilis="solma" style="--gecikme:700ms"><line class="zag-k" x1="20" y1="140" x2="70" y2="70"/><line class="zag-k" x1="20" y1="140" x2="122" y2="148"/><line class="zag-k" x1="70" y1="70" x2="122" y2="148"/><line class="zag-k" x1="70" y1="70" x2="150" y2="36"/><line class="zag-k" x1="70" y1="70" x2="192" y2="104"/><line class="zag-k" x1="122" y1="148" x2="192" y2="104"/><line class="zag-k" x1="150" y1="36" x2="240" y2="58"/><line class="zag-k" x1="192" y1="104" x2="240" y2="58"/><line class="zag-k" x1="192" y1="104" x2="232" y2="160"/><circle class="zag-d" cx="20" cy="140" r="6"/><circle class="zag-d" cx="70" cy="70" r="6"/><circle class="zag-d" cx="122" cy="148" r="6"/><circle class="zag-t" cx="150" cy="36" r="9"/><circle class="zag-d" cx="192" cy="104" r="6"/><circle class="zag-d" cx="240" cy="58" r="6"/><circle class="zag-d" cx="232" cy="160" r="6"/></svg>
   <div class="b05-sistem">
@@ -4907,11 +4972,11 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="137" class="slayt d-ifade d-ifade--ust" data-kaynak="88" data-bolum="para-maliyet" data-zemin="gece">
+<section data-no="137" data-kamera="ust" class="slayt d-ifade d-ifade--ust" data-kaynak="88" data-bolum="para-maliyet" data-zemin="turuncu">
   <div class="ifade b05-genis">
-    <h2 class="t-buyuk" data-kinetik>Anlam Değişirse, Gerçekliğin, Yani Hayatın, Değişir!</h2>
+    <h2 class="t-buyuk" data-kinetik><span class="kalem-alti">Anlam Değişirse,</span> Gerçekliğin, Yani Hayatın, Değişir!</h2>
   </div>
-  <div class="blok blok--alt" data-zemin="turuncu" data-adim="1" data-efekt="blok">
+  <div class="blok blok--alt" data-zemin="lacivert" data-adim="1" data-efekt="blok">
     <p class="t-buyuk" data-kinetik="60">Bu Nedenle Tüm Konularının Çözümü Senin Zihnini Güncellemenden Geçer!</p>
   </div>
 </section>
@@ -5109,7 +5174,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </style>
 
 
-<section data-no="140" class="slayt b06-zihin d-liste" data-kaynak="90" data-bolum="teklif" data-zemin="kagit" data-ag="kapali">
+<section data-no="140" data-gecis="akis" class="slayt b06-zihin d-liste" data-kaynak="90" data-bolum="teklif" data-zemin="kagit" data-ag="kapali">
   <h2 class="baslik t-baslik" data-kinetik>Zihin Kodlama Sistemi</h2>
 <p class="t-okuma b06-alt">İnsan Zihninin Çalışma Prensipleri ve Kökten Dönüşüm Stratejisi</p>
 <div class="b06-yedi"><p data-adim="1" data-acilis="solma">Zihin yazılımını güncelleyecek sistemdir.</p>
@@ -5173,7 +5238,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="146" class="slayt b06-sayilar d-deger d-deger--izgara" data-kaynak="93" data-bolum="teklif" data-zemin="kagit" data-ag="kapali">
+<section data-no="146" data-gecis="akis" class="slayt b06-sayilar d-deger d-deger--izgara" data-kaynak="93" data-bolum="teklif" data-zemin="kagit" data-ag="kapali">
   <h2 class="baslik t-baslik" data-kinetik>Zihin Kodlama Sisteminin İçeriği</h2>
   <div class="rakam-izgara">
     <div class="rakam-hucre rakam-ana" data-zemin="lacivert" data-acilis="yuksel" style="--sira:2"><p class="rakam-dev" data-efekt="sayac">30</p><p class="rakam-ne">günlük eğitim</p></div>
@@ -5187,8 +5252,8 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="147" class="slayt b06-fiyat d-fiyat d-fiyat--sahne" data-kaynak="93+" data-bolum="teklif" data-zemin="gece" data-ag="kapali" data-hareket="b06-fiyat-ani" data-baslik="Seminere özel fiyat">
-  <div class="b06-eski"><p class="t-okuma">Toplam değer</p><p class="b06-tutar" data-isaret="1"><span data-ayar="egitim_toplam_deger"></span><i class="zk13-kalem" aria-hidden="true"></i></p></div>
+<section data-no="147" data-kamera="sag-alt" data-gecis="akis" class="slayt b06-fiyat d-fiyat d-fiyat--sahne" data-kaynak="93+" data-bolum="teklif" data-zemin="lacivert" data-ag="kapali" data-hareket="b06-fiyat-ani" data-baslik="Seminere özel fiyat">
+  <div class="b06-eski"><p class="t-okuma" data-acilis="solma">Toplam değer</p><p class="b06-tutar" data-isaret="1"><span data-ayar="egitim_toplam_deger"></span><i class="zk13-kalem" aria-hidden="true"></i></p></div>
   <div class="b06-yeni" data-adim="2" data-zemin="turuncu"><span data-ayar="fiyat_seminer"></span></div>
   <p class="b06-taksit t-baslik" data-adim="3">Peşin fiyatına <span data-ayar="taksit_sayisi"></span> taksit<i class="zk13-kalem" aria-hidden="true"></i></p>
 </section>
@@ -5197,7 +5262,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 <section data-no="148" class="slayt d-eski" data-gizli data-kaynak="94" data-bolum="teklif" data-zemin="gece"><img data-zk-src="medya/eski/s094.jpg" alt="v5 slayt 94 (gizli)"></section>
 
 
-<section data-no="149" class="slayt b06-zaman d-soru" data-kaynak="95" data-bolum="teklif" data-zemin="gece" data-ag="kapali">
+<section data-no="149" data-kamera="sag-alt" class="slayt b06-zaman d-soru" data-kaynak="95" data-bolum="teklif" data-zemin="gece" data-ag="kapali">
   <div class="soru">
     <h2 class="t-baslik" data-kinetik>Ömrünün Maliyeti Nedir?</h2>
   </div>
@@ -5209,14 +5274,14 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
       <p class="t-alt">Şimdi başla</p>
     </div>
     <div class="an-metin">
-      <p class="t-baslik" data-adim="2" data-kinetik>En Önemli An: <span class="k-anahtar">Şimdi</span></p>
+      <p class="t-baslik" data-adim="2" data-kinetik>En Önemli An: <span class="k-anahtar kalem-alti">Şimdi</span></p>
       <p class="t-alt" data-adim="3" data-acilis="yuksel">Uyuyup ‘yarın yaparım’ demek yerine, hayatınızın sorumluluğunu bugün alın.</p>
     </div>
   </div>
 </section>
 
 
-<section data-no="150" class="slayt d-ayrac" data-kaynak="96" data-bolum="teklif" data-zemin="gece" data-ag="kapali" data-hareket="b06-yol">
+<section data-no="150" data-kamera="sag-alt" class="slayt d-ayrac" data-kaynak="96" data-bolum="teklif" data-zemin="gece" data-ag="kapali" data-hareket="b06-yol">
   <figure class="tam-gorsel"><img data-zk-src="medya/foto/burak-y28b-tam.jpg" alt="Burak Hoca açık havada, taş kuleli eski demir köprünün önünde gülümsüyor" data-goruntu="kenburns" data-kenburns-olcek="1.04" data-kenburns-sure="14000" data-odak="43% 80%"></figure>
   <div class="b06-serit" aria-hidden="true"></div>
   <div class="ayrac">
@@ -5245,7 +5310,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="153" class="slayt b06-secenek d-liste" data-kaynak="99" data-bolum="teklif" data-zemin="kagit" data-ag="kapali" data-hareket="b06-kimler">
+<section data-no="153" data-gecis="akis" class="slayt b06-secenek d-liste" data-kaynak="99" data-bolum="teklif" data-zemin="kagit" data-ag="kapali" data-hareket="b06-kimler">
   <h2 class="baslik t-baslik" data-kinetik>Kimler Bu Eğitime Katılmalı?</h2>
   <div class="b06-secimler"><p data-adim="1" data-acilis="solma">Hayatındaki kısır döngülerden çıkmak isteyenler,</p>
 <p data-adim="2" data-acilis="solma">Tüm sorunlarının çözümünü bulmak isteyenler,</p>
@@ -5373,14 +5438,14 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="159" class="slayt d-foto" data-kaynak="105" data-bolum="teklif" data-zemin="gece" data-ag="sessiz">
+<section data-no="159" data-gecis="akis" class="slayt d-foto" data-kaynak="105" data-bolum="teklif" data-zemin="gece" data-ag="sessiz">
   <figure class="ekip-sahne">
     <img class="ekip-kat" data-zk-src="medya/b06/s105-ekip-dogal.png" alt="Zihin Kodlama ekibi" data-adim="1" data-acilis="olcek">
     <img class="ekip-burak" data-zk-src="medya/b06/s105-burak-dogal.png" alt="Burak Hoca" data-acilis="olcek" style="--gecikme:300ms">
   </figure>
   <div class="foto-metin foto-metin--sik">
     <h2 class="t-alt" data-acilis="yuksel">Ekranda şu an sadece beni görüyorsunuz…</h2>
-    <p class="t-alt" data-adim="1" data-acilis="yuksel">…büyük bir Zihin Kodlama ekibi var.</p>
+    <p class="t-alt" data-adim="1" data-acilis="yuksel">…büyük bir <span class="kalem-alti">Zihin Kodlama ekibi</span> var.</p>
     <p class="t-alt" data-adim="2" data-acilis="yuksel">…<span class="anlam">bizim için bir onurdur.</span></p>
   </div>
 </section>
@@ -5468,7 +5533,7 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
 </section>
 
 
-<section data-no="167" class="slayt d-kapanis" data-kaynak="110" data-bolum="teklif" data-zemin="gece" data-ag="kapali" data-hareket="b06-kapanis">
+<section data-no="167" data-kamera="sol" data-gecis="akis" class="slayt d-kapanis" data-kaynak="110" data-bolum="teklif" data-zemin="gece" data-ag="kapali" data-hareket="b06-kapanis">
   <div class="kapanis-yan">
     <div class="kapanis-metin">
       <img class="logo" data-zk-src="medya/ortak/zk-logo-beyaz.svg" alt="Zihin Kodlama" data-acilis="solma">
@@ -7543,6 +7608,8 @@ window.ZK_AYAR = {
       }
       if (a === 1) H.oyna(H.sec('.yorunge', s),
         [{ transform: 'translateX(0)' }, { transform: 'translateX(-526px)' }], { duration: 230, easing: H.E.GUCLU });
+      var arrow=H.hepsi('.b03-k-cift > span',s)[a-1];
+      if(arrow)H.oyna(arrow,[{opacity:.18,transform:'translateX(-12px)'},{opacity:1,transform:'none'}],{duration:280,delay:155,easing:H.E.KALEM});
       var bag = H.hepsi('.b03-k-bag', s)[a - 1];
       if (bag) H.oyna(bag, [{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }],
         { duration: 440, delay: 80, easing: H.E.KALEM });
@@ -8082,6 +8149,7 @@ hareketKaydet('s121-kilavuz', {
   cizim: true,
   adim: function (s, a, t, hizli, H) {
     if (hizli) return;
+    if (s.getAttribute('data-hareket')==='s121-kilavuz' && s.closest('[data-gecis="tasi"]')) return;
     H.hepsi('.kilavuz-cizimi path', s).forEach(function (p, i) {
       b05Ciz(H, p, 60 * i, H.SURE.yavas);
     });
@@ -8142,6 +8210,21 @@ hareketKaydet('s125-kum-foto', {
       prev=n;
     }
   },12500,27000,42);
+ }
+});
+
+
+hareketKaydet('yaprak15',{
+ cizim:true,
+ son:function(s,a,H){
+  H.hepsi('.satir15',s).forEach(function(line,i){
+    line.classList.toggle('yazildi',i<a);line.classList.toggle('aktif15',i===a-1);
+  });
+ },
+ adim:function(s,a,t,hizli,H){
+   if(hizli)return;
+   var paths=a===0?H.hepsi('.defter15 path',s).slice(0,2):[H.hepsi('.satir15',s)[a-1]];
+   paths.forEach(function(line,i){if(line)H.oyna(line,[{strokeDashoffset:1},{strokeDashoffset:0}],{duration:a?410:670,delay:i*125+65,easing:H.E.KALEM});});
  }
 });
   })();
