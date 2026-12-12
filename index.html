@@ -1396,7 +1396,7 @@ html:not(.yakala) #sahne:not(.anlik) .slayt.etkin .gorunur .v16-koyu{animation:v
 .tepki25 .t24-ornek { display:grid; gap:21px; }
 .tepki25 .t24-ornek p { position:relative; font-size:40px; padding-left:42px; font-weight:500; color:var(--z-metin); }
 .tepki25 .t24-ornek p::before { content:""; position:absolute; left:0; top:.6em; width:21px; height:4px; background:var(--z-isaret); }
-.tepki25 :is(.t25-adlar li,.t24-aciklama > div):not(.gorunur) { visibility:hidden; }
+.tepki25 :is(.t25-adlar li,.t24-aciklama p):not(.gorunur) { visibility:hidden; }
 .tepki25 .t24-sahne { left:1184px; top:278px; width:640px; height:580px; fill:none; stroke-linecap:round; stroke-linejoin:round; }
 .tepki25 .t24-sahne:not([data-tepki]),.tepki25 .t25-kare:not(.aktif) { display:none; }
 .tepki25 .t25-yer { fill:var(--z-guclu); opacity:.1; }
@@ -2789,196 +2789,64 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 .r23-terazi .r23-kalp, .r23-terazi .r23-catlak {translate:0 27px}
 
 
- 
-.slayt.r23-iliski { font-family: Urbanist, sans-serif; padding:96px; color:var(--z-metin); }
-.r23-iliski p,.r23-iliski h2,.r23-iliski figure { margin:0; }
-.r23-iliski .r23-baslik { position:absolute; left:96px; top:96px; right:96px; font-size:76px; line-height:1.06; letter-spacing:-.035em; font-weight:800; }
-.r23-iliski em { font-style:normal; color:var(--z-isaret); }
-.r23-iliski strong { font-weight:700; }
-.r23-terazi-alan { position:absolute; left:96px; top:310px; width:800px; height:555px; }
-.r23-kefe-ad { position:absolute; left:0; right:0; top:0; display:flex; justify-content:space-between; }
-.r23-kefe-ad p { width:350px; font-size:44px; line-height:1.1; text-align:center; }
-.r23-kefe-ad strong { color:var(--z-isaret); }
-.r23-terazi { position:absolute; left:0; top:64px; width:800px; height:570px; overflow:visible; }
-.r23-metal { fill:none; stroke:var(--z-ikincil); stroke-width:9; stroke-linecap:round; }
-.r23-ayak { fill:var(--z-cizgi); stroke:var(--z-cizgi-guclu); stroke-width:3; }
-.r23-kase { fill:var(--z-cizgi-guclu); stroke:var(--z-ikincil); stroke-width:3; }
-.r23-kalp { fill:var(--z-isaret); }
-.r23-catlak { fill:none; stroke:var(--z-zemin); stroke-width:9; stroke-linejoin:round; }
-.r23-eksen { fill:var(--z-zemin); stroke:var(--z-ikincil); stroke-width:4; }
-.r23-kol { transform-origin:410px 460px; }
-.r23-taslar rect { fill:var(--z-metin); }
-.r23-taslar text { fill:var(--z-zemin); font-size:44px; font-weight:700; text-anchor:middle; }
-.r23-ic-sesler { position:absolute; left:1000px; right:96px; top:305px; display:grid; gap:24px; }
-.r23-ic-sesler p { font-size:44px; line-height:1.14; padding-bottom:20px; border-bottom:1px solid var(--z-cizgi-guclu); }
-.r23-iliski .r23-sonuc { position:absolute; left:1000px; right:96px; top:904px; display:flex; align-items:center; gap:20px; font-size:44px; font-weight:700; line-height:1.1; color:var(--z-isaret); }
-.r23-sonuc span { display:inline-block; font-size:44px; }
-.r23-r2 .r23-baslik { font-size:72px; }
-.r23-puzzle { position:absolute; left:96px; top:370px; width:760px; height:430px; overflow:hidden; }
-.r23-puzzle img { width:100%; height:100%; object-fit:cover; object-position:50% 55%; }
-.r23-puzzle-cizim { position:absolute; inset:0; width:100%; height:100%; }
-.r23-bosluk { fill:var(--z-zemin); stroke:var(--z-isaret); stroke-width:2; }
-.r23-ayri-parca { fill:var(--z-isaret); stroke:var(--z-isaret); stroke-width:2; }
-.r23-kopma-izi { fill:none; stroke:var(--z-isaret); stroke-width:2; stroke-dasharray:.025 .04; opacity:.6; }
-.r23-ihtiyaclar { position:absolute; left:96px; top:830px; width:760px; display:grid; grid-template-columns:1fr 1fr; gap:20px 48px; }
-.r23-ihtiyaclar span { font-size:44px; font-weight:500; border-left:3px solid var(--z-isaret); padding-left:22px; }
-.r23-nedenler { position:absolute; left:956px; right:96px; top:378px; display:grid; gap:26px; }
-.r23-neden { border-bottom:1px solid var(--z-cizgi-guclu); padding-bottom:24px; }
-.r23-neden p { font-size:44px; line-height:1.1; }
-.r23-neden p+p { display:flex; align-items:center; gap:24px; margin-top:16px; }
-.r23-neden strong { color:var(--z-isaret); }
-.r23-iliski .r23-ok { color:var(--z-isaret); font-size:52px; font-weight:500; }
-.r23-donusumler { position:absolute; left:96px; right:96px; top:305px; }
-.r23-donusum { display:grid; grid-template-columns:700px 160px 1fr; align-items:center; min-height:125px; border-bottom:1px solid var(--z-cizgi-guclu); }
-.r23-donusum p { font-size:48px; line-height:1.08; font-weight:500; }
-.r23-donusum p:first-child { color:var(--z-ikincil); }
-.r23-donusum p:last-child { font-weight:700; }
-.r23-iliski .r23-final { position:absolute; left:96px; right:96px; top:857px; font-size:52px; line-height:1.1; letter-spacing:-.02em; }
-.r23-final strong { color:var(--z-isaret); }
 
-
- 
-.bp-scene .bp-fill-sky { fill:var(--z-kart); }
-.bp-scene .bp-stroke-ice { stroke:color-mix(in srgb, var(--z-ikincil) 86%, var(--z-kart)); }
-.bp-scene .bp-fill-ridge { fill:color-mix(in srgb, var(--z-ikincil) 21%, var(--z-zemin)); }
-.bp-scene .bp-fill-mid { fill:color-mix(in srgb, var(--z-ikincil) 47%, var(--z-kart)); }
-.bp-scene .bp-fill-strata { fill:color-mix(in srgb, var(--z-ikincil) 28%, var(--z-kart)); }
-.bp-scene .bp-fill-rock { fill:color-mix(in srgb, var(--z-ikincil) 67%, var(--z-kart)); }
-.bp-scene .bp-fill-shade { fill:color-mix(in srgb, var(--z-ikincil) 12%, var(--z-zemin)); }
-.bp-scene .bp-fill-snow { fill:var(--z-metin); }
-.bp-scene .bp-fill-ice { fill:color-mix(in srgb, var(--z-ikincil) 86%, var(--z-kart)); }
-.bp-scene .bp-stroke-mid { stroke:color-mix(in srgb, var(--z-ikincil) 47%, var(--z-kart)); }
-.bp-scene .bp-fill-step { fill:color-mix(in srgb, var(--z-ikincil) 29%, var(--z-kart)); }
-.bp-scene .bp-stroke-ridge { stroke:color-mix(in srgb, var(--z-ikincil) 21%, var(--z-zemin)); }
-.bp-scene .bp-stroke-snow { stroke:var(--z-metin); }
-.bp-scene .bp-fill-riser { fill:var(--z-ikincil); }
-.bp-scene .bp-fill-note-0 { fill:var(--z-kart); }
-.bp-scene .bp-stroke-mint { stroke:var(--z-metin); }
-.bp-scene .bp-fill-note-1 { fill:color-mix(in srgb, var(--z-kart) 66%, var(--z-ikincil)); }
-.bp-scene .bp-fill-mint { fill:var(--z-metin); }
-.bp-scene .bp-stroke-note-0 { stroke:var(--z-kart); }
-.bp-scene .bp-fill-note-2 { fill:color-mix(in srgb, var(--z-kart) 49%, var(--z-ikincil)); }
-.bp-scene .bp-fill-horizon { fill:color-mix(in srgb, var(--z-ikincil) 25%, var(--z-kart)); }
-.bp-country .bp-round { clip-path:circle(375px at 430px 415px); }
-.bp-scene .bp-title { font-size:80px; line-height:1.055; letter-spacing:-.032em; text-wrap:initial; }
-.bp-scene .bp-title span, .bp-h1 .bp-pair strong, .bp-p2 .bp-speech strong { color:var(--z-anlam); }
-.bp-art { position:absolute; pointer-events:none; }
-.bp-fine, .bp-pair svg, .bp-fork, .bp-meanings svg { fill:none; stroke-width:2; stroke-linejoin:round; stroke-linecap:round; }
-.bp-pair svg, .bp-fork, .bp-meanings svg { stroke:var(--z-anlam); stroke-width:4; }
-.bp-h .bp-title { position:absolute; left:96px; top:102px; font-size:76px; }
-.bp-h[data-adim-simdi="0"] .bp-title { top:444px; }
-.bp-h .bp-list { position:absolute; left:96px; width:973px; top:314px; }
-.bp-h .bp-pair { display:grid; grid-template-columns:388px 58px 1fr; column-gap:34px; align-items:center; min-height:165px; font-size:46px; letter-spacing:-.02em; line-height:1.12; color:var(--z-metin); }
-.bp-pair + .bp-pair { border-top:2px solid var(--z-cizgi); }
-.bp-pair svg { display:block; width:54px; }
-.bp-h .bp-art { width:734px; height:734px; right:96px; top:177px; }
-.bp-h .bp-stairs { top:191px; }
-.bp-h .bp-lock,.bp-h .bp-target,.bp-h .bp-lit,.bp-p1 .bp-bill,.bp-p2 .bp-lens,.bp-p2 .bp-turn,.bp-p2 .bp-home { transform-box:fill-box; transform-origin:center; }
-.bp-h .bp-lit { transform-origin:left center; }
-.bp-h .bp-scarf { transform-origin:10px -158px; }
-.bp-h .bp-front-arm,.bp-h .bp-back-arm { transform-origin:14px -151px; }
-.bp-h2[data-adim-simdi="1"] .bp-walker { transform:translate(120px,-84px); }
-.bp-h2[data-adim-simdi="2"] .bp-walker { transform:translate(240px,-168px); }
-.bp-h2[data-adim-simdi="3"] .bp-walker { transform:translate(360px,-252px); }
-.bp-h2[data-adim-simdi="4"] .bp-walker { transform:translate(480px,-336px); }
-.bp-p1 { text-align:center; }
-.bp-p1 .bp-title { font-size:72px; line-height:1.06; }
-.bp-p1 .bp-voices { position:absolute; top:287px; left:96px; width:1728px; display:grid; grid-template-columns:repeat(3,1fr); color:var(--z-metin); }
-.bp-p1 blockquote { font-size:44px; line-height:1.15; letter-spacing:-.018em; }
-.bp-p1 blockquote + blockquote { border-left:2px solid var(--z-cizgi); }
-.bp-p1[data-adim-simdi="0"] .bp-title { transform:translateY(192px); }
-.bp-p1[data-adim-simdi="0"] .bp-voices { top:542px; }
-.bp-cash { position:absolute; left:680px; top:403px; width:560px; line-height:1.05; font-size:56px; letter-spacing:-.022em; }
-.bp-cash svg { width:350px; height:182px; display:block; margin:0 auto 3px; }
-.bp-p1 .bp-fork { position:absolute; left:96px; top:663px; width:1728px; height:96px; overflow:visible; }
-.bp-p1 .bp-meanings { display:grid; grid-template-columns:repeat(4,1fr); position:absolute; left:96px; width:1728px; top:764px; }
-.bp-meanings strong { display:block; font-size:49px; letter-spacing:-.015em; line-height:1.06; }
-.bp-meanings svg { display:block; width:36px; height:38px; margin:8px auto 10px; }
-.bp-meanings p { font-size:44px; line-height:1.1; font-weight:600; letter-spacing:-.025em; color:var(--z-anlam); }
-.bp-meanings > div:last-child p { width:460px; margin-left:-14px; transform:scaleX(.93); }
-.bp-p2 .bp-country { width:876px; height:876px; right:96px; top:96px; }
-.bp-p2 .bp-title { position:absolute; top:217px; left:96px; }
-.bp-p2 .bp-speech { position:absolute; top:486px; left:96px; width:850px; }
-.bp-p2 .bp-speech::before { content:""; position:absolute; top:-49px; width:112px; height:5px; background:var(--z-anlam); }
-.bp-p2 .bp-speech p { position:absolute; inset:0 0 auto 0; font-size:69px; line-height:1.14; letter-spacing:-.025em; font-weight:550; }
-.bp-p2 .bp-home { transform-origin:center bottom; }
-.bp-p2 .bp-turn { transform-origin:center bottom; }
-
-
- 
-.slayt.mb23 {
-  font-size:var(--t-taban);
-  font-weight:500;
-  line-height:1.12;
-  letter-spacing:-.016em;
-  text-align:center;
-  --adim-sure:185ms;
+.k24 .k24-plot,.k24 .k24-pairs,.k24 .k24-point,.k24 .k24-plot svg,.k24-center,.k24-name,.k24-point b{position:absolute}
+.k24 .k24-plot {left:960px;top:540px;width:0;height:0;--hot:var(--z-isaret)}
+.k24 .k24-plot svg{display:block;overflow:visible;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.k24-web{left:-430px;top:-392px;stroke:var(--z-ikincil);stroke-width:3px}
+.k24-loop{stroke:var(--z-cizgi-guclu);opacity:.56;stroke-width:2.4}
+.k24-arm.future,.k24[data-adim-simdi="0"] .is.k24-arm{opacity:.78}
+.k24 .k24-point{left:var(--x);top:var(--y);width:0;height:0}
+.k24-point b{width:20px;height:20px;left:-10px;top:-10px;border-radius:50%;background:var(--z-ikincil)}
+.k24-point.was b{background:var(--z-guclu)}
+.k24 .k24-core{left:-196px;top:-196px;stroke:var(--hot);stroke-width:8}
+.k24 .k24-core g circle{fill:var(--hot);stroke-width:2}
+.k24-center{left:-135px;top:-135px;width:270px;height:270px;display:grid;align-content:center;text-align:center;color:var(--z-isaret);font-size:55px;font-weight:780;line-height:1.02;letter-spacing:-.025em}
+.k24 .k24-name{white-space:nowrap;line-height:1.06;font-weight:630;font-size:50px;letter-spacing:-.024em;color:var(--z-ikincil);translate:-50% 0}
+.k24-point.up .k24-name{bottom:28px}
+.k24-point.down .k24-name{top:28px}
+.k24 .k24-point.is .k24-name{color:var(--hot);font-size:66px;font-weight:830;letter-spacing:-.032em}
+.k24 .k24-point.is.up .k24-name{bottom:57px}
+.k24 .k24-point.is.down .k24-name{top:57px}
+.k24 .k24-icon{left:-44px;top:-44px;opacity:0;stroke:var(--hot);stroke-width:4}
+.k24 .k24-icon circle{fill:var(--z-zemin);stroke-width:3}
+.k24 .k24-icon path{stroke-width:4.5}
+.k24 .narrow{opacity:0}
+.k24:not([data-adim-simdi="0"]) .k24-plot{left:440px}
+.k24:not([data-adim-simdi="0"]) .k24-point{left:var(--u);top:var(--v)}
+.k24:not([data-adim-simdi="0"]) .k24-icon,.k24:not([data-adim-simdi="0"]) .narrow{opacity:1}
+.k24:not([data-adim-simdi="0"]) .wide{opacity:0}
+.k24:not([data-adim-simdi="0"]) .k24-arm.is {stroke:var(--hot);stroke-width:6}
+.k24:not([data-adim-simdi="0"]) .was .k24-name {font-size:46px}
+.k24 .k24-pairs{top:110px;height:860px;left:845px;right:98px;display:flex;flex-direction:column;justify-content:center}
+.k24-row{position:relative;display:flex;flex-direction:column;justify-content:center;gap:14px;min-height:196px;padding:14px 0}
+.k24 .c3 .k24-row{min-height:226px}
+.k24-row+.k24-row:before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:var(--z-cizgi-guclu);opacity:.52;transform-origin:0 50%}
+.k24[data-adim-simdi="0"] .k24-row:before{opacity:0}
+.k24 .k24-pairs p{margin:0;font-size:52px;line-height:1.09;letter-spacing:-.019em;font-weight:635;text-wrap:pretty}
+.k24 .k24-pairs .k24-fear{display:flex;align-items:center;gap:20px;color:var(--z-isaret);font-size:49px;font-weight:710}
+.k24 .k24-pairs .slim p{font-size:47px}
+.k24 .k24-pairs .k24-fear svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:5;flex:none}
+.k24[data-sahne="K5"] .k24-row{min-height:156px;gap:8px}
+.k24 .k24-pairs .k24-end{margin-top:40px;font-size:53px;line-height:1.1;font-weight:790;color:var(--z-guclu);text-decoration:underline;text-decoration-color:var(--z-isaret);text-underline-offset:.15em;text-decoration-thickness:.065em}
+.k24 .k24-pairs .k24-cause {transition:translate .38s var(--e-sinema)}
+.k24[data-adim-simdi="1"] .k24-pairs .k24-cause {translate:0 34px}
+@media(prefers-reduced-motion:no-preference){
+ html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .k24-row:before{animation:k24-line .4s var(--e-sinema) both}
+ html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="2"] .k24-fear svg path{animation:z23-draw .32s var(--e-sinema) both}
+ html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .k24-icon path{animation:z23-draw .45s var(--e-sinema) both}
 }
-.mb23 .mb23-baslik {
-  padding-top:6px;
-  font-size:72px;
-  color:var(--z-guclu);
-  font-weight:800;
-  line-height:1.08;
-  letter-spacing:-.043em;
-  white-space:nowrap;
+@keyframes k24-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.k24 .k24-name{paint-order:stroke fill;-webkit-text-stroke:13px var(--z-zemin)}
+.k24[data-sahne="K5"] .k24-point.is .k24-name{font-size:51px;margin-left:7px}
+.k24 .k24-point.was.up .k24-name{bottom:35px}
+.k24 .k24-point.was.down .k24-name{top:35px}
+.k24:not([data-adim-simdi="0"]) .k24-core{transform:scale(.88);transform-origin:center}
+.k24:not([data-adim-simdi="0"]) .k24-center{font-size:49px}
+.k24 .narrow .k24-arm.is .k24-arr{display:none}
+@media(prefers-reduced-motion:no-preference){
+ html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .narrow .k24-arm.is .k24-line{animation:z23-draw 415ms var(--e-sinema) both}
 }
-.mb23 .mb23-baslik span, .mb23 .mb23-vurgu, .mb23 .mb23-duygu {color:var(--z-anlam)}
-.mb23 .mb23-duygu {font-weight:700}
-.mb23 .mb23-ok, .mb23 .mb23-uc {fill:none; stroke:var(--z-anlam); stroke-width:5; stroke-linecap:round; stroke-linejoin:round}
-.mb23 .mb23-kapanis {
-  position:absolute;
-  inset:auto var(--kenar) calc(var(--kenar) + 4px);
-  border-top:2px solid var(--z-cizgi);
-  padding-top:27px;
-  display:grid;
-  gap:20px;
-  color:var(--z-guclu);
-}
-.mb23 .mb23-vurgu {font-size:var(--t-okuma); font-weight:800; line-height:1.08; letter-spacing:-.021em}
-.mb23 .mb23-manzara {position:absolute; top:197px; left:var(--kenar); width:780px; transform-origin:390px 216px; --mb23-ilk:translate(474px,162px) scale(1.46)}
-.mb23[data-adim-simdi="0"] .mb23-manzara, .mb23[data-adim-simdi="0"] .mb23-dortlu {transform:var(--mb23-ilk)}
-.mb23 .mb23-aksam {display:block}
-.mb23 .mb23-ses {position:absolute; top:18px; left:10px; width:536px; line-height:1.06; color:var(--z-guclu)}
-.mb23[data-adim-simdi="1"] .mb23-ses {top:65px}
-.mb23[data-adim-simdi="2"] .mb23-ses {top:41.5px}
-.mb23 .mb23-ses p:last-child {color:var(--z-anlam)}
-.mb23 .mb23-manzara figcaption {margin-top:8px; line-height:1.08; text-wrap:balance}
-.mb23 .mb23-manzara figcaption b {color:var(--z-guclu)}
-.mb23 .mb23-kaygilar {position:absolute; inset:200px var(--kenar) 288px 918px; display:grid; grid-template-rows:repeat(3,1fr)}
-.mb23 .mb23-neden {display:grid; justify-items:center; align-content:center; gap:6px}
-.mb23 .mb23-neden + .mb23-neden {border-top:2px solid var(--z-cizgi)}
-.mb23 .mb23-neden svg {width:39px; height:39px; overflow:visible}
-.mb23 .mb23-dortlu {position:absolute; left:var(--kenar); right:var(--kenar); top:201px; height:514px; --mb23-ilk:translateY(119px)}
-.mb23 .mb23-omuz {position:absolute; inset:0}
-.mb23 .mb23-bosluk {position:absolute; left:0; right:0; top:426px; color:var(--z-guclu); font-weight:700}
-.mb23 .mb23-ornek {position:absolute; display:flex; align-items:center; justify-content:flex-start; gap:26px; text-align:left}
-.mb23 .mb23-ornek svg {width:156px; height:156px; overflow:visible}
-.mb23 .mb23-ornek p {display:grid; gap:9px; white-space:nowrap; color:var(--z-guclu)}
-.mb23 .mb23-yemek, .mb23 .mb23-sigara {left:0}
-.mb23 .mb23-alisveris, .mb23 .mb23-sosyal {right:0; flex-direction:row-reverse; text-align:right}
-.mb23 .mb23-yemek, .mb23 .mb23-alisveris {top:35px}
-.mb23 .mb23-sigara, .mb23 .mb23-sosyal {top:297px}
-.mb23 .mb23-ihtiyac {position:absolute; left:var(--kenar); right:var(--kenar); top:733px}
-.mb23 .mb23-eksik, .mb23 .mb23-kalp, .mb23 .mb23-dusunce, .mb23 .mb23-ornek svg {transform-box:fill-box; transform-origin:center}
-
-.mb23 .mb23-ufuk {clip-path:path("M0 424V165Q0 12 144 12H585Q776 12 776 212V424Z")}
-.mb23 .mb23-ton24 {opacity:.24}
-.mb23 .mb23-ton26 {opacity:.26}
-.mb23 .mb23-ton18 {opacity:.18}
-.mb23 .mb23-ton32 {opacity:.32}
-.mb23 .mb23-ton14 {opacity:.14}
-.mb23 .mb23-ton48 {opacity:.48}
-.mb23 .mb23-ton45 {opacity:.45}
-.mb23 .mb23-ton76 {opacity:.76}
-.mb23 .mb23-ton84 {opacity:.84}
-.mb23 .mb23-ton54 {opacity:.54}
-.mb23 .mb23-ton7 {opacity:.7}
-.mb23 .mb23-ton75 {opacity:.75}
-.mb23 .mb23-ton77 {opacity:.77}
-.mb23 .mb23-ton67 {opacity:.67}
-.mb23 .mb23-ton36 {opacity:.36}
-.mb23 .mb23-ton34 {opacity:.34}
 </style>
 </head>
 <body class="zk yukleniyor">
@@ -3559,12 +3427,10 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 [data-bolum="zihin-kodu"] .neden-foto { height: 888px; }
  
 [data-bolum="zihin-kodu"][data-kaynak="15"] .soru.genis { max-width: 1728px; }
-
  
 [data-bolum="zihin-kodu"][data-kaynak="15"] .k18-soru { transition: opacity 1200ms cubic-bezier(.3, 0, .2, 1); }
 [data-bolum="zihin-kodu"][data-kaynak="15"]:is([data-adim-simdi="2"], [data-adim-simdi="3"]) .k18-soru { opacity: .22; }
 [data-bolum="zihin-kodu"][data-kaynak="15"][data-adim-simdi="4"] .k18-soru { opacity: 1; transition-duration: 330ms; }
-
  
 [data-bolum="zihin-kodu"][data-kaynak="15"] > .sahne-efekt[data-sahne="sis"] { --se-sis: color-mix(in srgb, var(--gece-ikincil) 12%, transparent); --se-sis-ust: color-mix(in srgb, var(--v2-sahne) 55%, transparent); --se-sis-alt: color-mix(in srgb, var(--v2-sahne) 35%, transparent); }
 [data-bolum="zihin-kodu"][data-kaynak="15"] > .sahne-efekt[data-sahne="sis"] { --se-k0: color-mix(in srgb, var(--v2-sahne) 72%, transparent); --se-k1: color-mix(in srgb, var(--v2-sahne) 90%, transparent); --se-k2: color-mix(in srgb, var(--v2-sahne) 96%, transparent); }
@@ -3573,7 +3439,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
  
 [data-bolum="zihin-kodu"][data-kaynak="15"] .k18-komut { position: absolute; right: var(--kenar); top: 96px; width: 1240px; display: grid; text-align: center; }
 [data-bolum="zihin-kodu"][data-kaynak="15"] .k18-komut > p { grid-area: 1 / 1; margin: 0; line-height: .92; }
-[data-bolum="zihin-kodu"][data-kaynak="15"] .k18-komut > p[data-adim="2"] { --adim-sure: 900ms; transition-delay: 500ms; }
+[data-bolum="zihin-kodu"][data-kaynak="15"] .k18-komut > p[data-adim].gorunur { --adim-sure: 560ms; transition-delay: 230ms; }
 [data-bolum="zihin-kodu"][data-kaynak="15"] .k18-komut > p.cikti { transition-delay: 0ms; }
 [data-bolum="zihin-kodu"][data-kaynak="15"] > .sahne-efekt[data-sahne="isik"] { --isik-x: 68%; --isik-y: 23%; transition: opacity 1100ms var(--egri-yerles); }
  
@@ -3674,6 +3540,20 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
  
 [data-bolum="zihin-kodu"] .soru-satir .t-okuma b { font-weight: 500; color: var(--z-metin); }
 [data-bolum="zihin-kodu"] .soru-satir .anlam { font-weight: 700; }
+
+ 
+[data-bolum="zihin-kodu"][data-kaynak="14"] .sema text[data-adim="8"] { fill: var(--turuncu-metin); }
+[data-bolum="zihin-kodu"][data-kaynak="14"] .k17-sonuc span { color: var(--turuncu-metin); font-weight: 800; }
+ 
+[data-bolum="zihin-kodu"][data-kaynak="15"] .sahne-efekt[data-sahne="isik"][data-adim="2"].gorunur { opacity: .46; }
+[data-bolum="zihin-kodu"][data-kaynak="15"] .sahne-efekt[data-sahne="isik"].cikti { transition-duration: 320ms; }
+[data-bolum="zihin-kodu"][data-kaynak="15"] .k18-komut > p.cikti { transition-duration: 180ms; }
+ 
+[data-bolum="zihin-kodu"][data-kaynak="15"][data-k18-durgun] .sahne-efekt.gorunur .se-kat { opacity: 1 !important; transform: none !important; }
+[data-bolum="zihin-kodu"][data-kaynak="15"][data-k18-durgun] .sahne-efekt.gorunur .se-s2 { transform: scaleX(-1) !important; }
+[data-bolum="zihin-kodu"][data-kaynak="15"][data-k18-durgun] .sahne-efekt.gorunur .se-ii-isin { transform: rotate(3deg) !important; }
+[data-bolum="zihin-kodu"][data-kaynak="15"][data-k18-durgun][data-adim-simdi="2"] .sahne-efekt.gorunur .se-ii-pus { opacity: .3 !important; }
+[data-bolum="zihin-kodu"][data-kaynak="15"][data-k18-durgun][data-adim-simdi="4"] .sahne-efekt.gorunur .se-ii-pus { opacity: 0 !important; }
 </style>
 
 
@@ -3701,41 +3581,43 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 <section data-no="17" class="slayt d-sema" data-kaynak="14" data-bolum="zihin-kodu" data-zemin="kagit" data-ag="sessiz">
   <h2 class="baslik t-baslik" data-kinetik>Hayatındaki Bu Konuların Çözümü Nerede?</h2>
   <div class="sema-alan sema-alan--dikey">
-    <svg class="sema" viewBox="0 0 1728 540" width="1728" height="540" role="img" aria-label="Zihin, yazılımın, algılama aracın. Nasıl düşüneceğini, nasıl hissedeceğini, nasıl davranacağını belirleyen kodlar bütünü.">
-      <text class="s-etiket s-vurgu t-alt" data-adim="1" x="0" y="70">Zihin</text>
-      <line class="s-kenar" pathLength="1" data-adim="2" data-giris="ciz" x1="250" y1="50" x2="300" y2="50"/>
-      <line class="s-kenar" pathLength="1" data-adim="2" data-giris="ciz" style="--gecikme:80ms" x1="250" y1="68" x2="300" y2="68"/>
-      <text class="s-etiket s-vurgu t-alt" data-adim="2" style="--gecikme:200ms" x="360" y="70">Yazılımın</text>
-      <line class="s-kenar" pathLength="1" data-adim="3" data-giris="ciz" x1="740" y1="50" x2="790" y2="50"/>
-      <line class="s-kenar" pathLength="1" data-adim="3" data-giris="ciz" style="--gecikme:80ms" x1="740" y1="68" x2="790" y2="68"/>
-      <text class="s-etiket s-vurgu t-alt" data-adim="3" style="--gecikme:200ms" x="850" y="70">Algılama aracın</text>
+    <svg class="sema" viewBox="0 0 1728 540" width="1728" height="540" role="img" aria-label="Zihin, yazılımın, algılama aracın. Nasıl düşüneceğini, Nasıl hissedeceğini, Nasıl davranacağını belirleyen kodlar bütünü.">
+      <rect class="s-merkez" data-adim="1" x="2" y="3" width="1364" height="130" rx="22"/>
+      <text class="s-etiket s-vurgu t-alt" data-adim="1" x="66" y="89">Zihin</text>
+      <line class="s-kenar" pathLength="1" data-adim="2" data-giris="ciz" x1="274" y1="58" x2="324" y2="58"/>
+      <line class="s-kenar" pathLength="1" data-adim="2" data-giris="ciz" style="--gecikme:80ms" x1="274" y1="76" x2="324" y2="76"/>
+      <text class="s-etiket s-vurgu t-alt" data-adim="2" style="--gecikme:200ms" x="388" y="89">Yazılımın</text>
+      <line class="s-kenar" pathLength="1" data-adim="3" data-giris="ciz" x1="722" y1="58" x2="772" y2="58"/>
+      <line class="s-kenar" pathLength="1" data-adim="3" data-giris="ciz" style="--gecikme:80ms" x1="722" y1="76" x2="772" y2="76"/>
+      <text class="s-etiket s-vurgu t-alt" data-adim="3" style="--gecikme:200ms" x="836" y="89">Algılama aracın</text>
       <text class="s-etiket t-okuma" data-adim="4" x="0" y="240">Zihnin</text>
       <circle class="s-dugum" data-adim="5" data-giris="olcek" cx="14" cy="322" r="14"/>
       <text class="t-okuma" data-adim="5" style="--gecikme:60ms" x="56" y="340">Nasıl düşüneceğini,</text>
       <circle class="s-dugum" data-adim="6" data-giris="olcek" cx="14" cy="402" r="14"/>
-      <text class="t-okuma" data-adim="6" style="--gecikme:60ms" x="56" y="420">nasıl hissedeceğini,</text>
+      <text class="t-okuma" data-adim="6" style="--gecikme:60ms" x="56" y="420">Nasıl hissedeceğini,</text>
       <circle class="s-dugum" data-adim="7" data-giris="olcek" cx="14" cy="482" r="14"/>
-      <text class="t-okuma" data-adim="7" style="--gecikme:60ms" x="56" y="500">nasıl davranacağını belirleyen</text>
-      <path class="s-kenar" pathLength="1" data-adim="8" data-giris="ciz" d="M1030 305 q30 0 30 30 v50 q0 25 30 25 q-30 0 -30 25 v50 q0 30 -30 30"/>
-      <text class="s-etiket s-vurgu t-alt" data-adim="8" style="--gecikme:240ms" x="1120" y="432">Kodlar bütünüdür.</text>
+      <text class="t-okuma" data-adim="7" style="--gecikme:60ms" x="56" y="500">Nasıl davranacağını belirleyen</text>
+      <path class="s-kenar" pathLength="1" data-adim="8" data-giris="ciz" d="M888 305 q30 0 30 30 v50 q0 25 30 25 q-30 0 -30 25 v50 q0 30 -30 30"/>
+      <text class="s-etiket s-vurgu t-alt" data-adim="8" style="--gecikme:240ms" x="1008" y="432">KODLAR BÜTÜNÜDÜR.</text>
     </svg>
-    <p class="t-alt" data-adim="1" data-acilis="yuksel"><b class="kalem-alti">Zihni Fark Etmek Dönüşümün İlk Adımıdır.</b></p>
+    <p class="t-alt k17-sonuc" data-adim="9" data-acilis="yuksel"><b class="kalem-alti">Zihni Fark Etmek <span>DÖNÜŞÜMÜN İLK ADIMIDIR.</span></b></p>
   </div>
 </section>
 
 
 <section data-no="18" class="slayt d-soru" data-kaynak="15" data-hareket="limon18" data-bolum="zihin-kodu" data-zemin="gece" data-ag="tam">
   <div data-sahne="su" data-sahne-sure="6000" data-cik="1"></div>
-  <div data-sahne="sis" data-sis="karanlik" data-adim="2" data-cik="3"></div>
-  <div data-sahne="isik" data-adim="3"></div>
+  <div data-sahne="isik" data-adim="2" data-cik="3"></div>
+  <div data-sahne="sis" data-sis="karanlik" data-adim="3" data-cik="4"></div>
+  <div data-sahne="isik" data-adim="4"></div>
   <div class="soru genis k18-soru">
     <span class="soru-imi" data-acilis="olcek" aria-hidden="true">?</span>
     <h2 class="t-ekran" data-kinetik>Zihnin Yaşadığın <span class="k-anahtar">Dünyayı</span> Nasıl Oluşturuyor?</h2>
     <p class="t-alt anlam" data-adim="1" data-giris="yaz">Gerçekliği var etme uygulaması</p>
   </div>
   <div class="k18-komut">
-    <p class="t-ekran k-parilti--soguk" data-adim="2" data-cik="3" data-acilis="solma">En korku dolu ana git!</p>
-    <p class="t-ekran k-parilti--sicak" data-adim="3" data-cik="4" data-acilis="solma">En mutlu olduğun ana git!</p>
+    <p class="t-ekran k-parilti--sicak" data-adim="2" data-cik="3" data-acilis="solma">En mutlu olduğun ana git!</p>
+    <p class="t-ekran k-parilti--soguk" data-adim="3" data-cik="4" data-acilis="solma">En korku dolu ana git!</p>
   </div>
   <div class="k18-limon" data-adim="4" data-acilis="olcek">
     <svg class="k18-limon-svg" viewBox="0 0 400 340" role="img" aria-label="Kesilmiş limon: sulu kesit, kabuk dokusu ve tek damla" focusable="false">
@@ -3986,14 +3868,14 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
     </g>
   </svg>
   <div class="t24-aciklama">
-    <div data-adim="2" data-cik="3" data-acilis="yuksel"><p class="t-okuma t24-tanim">Potansiyel risk ve acı içeren durumlardan, olaylardan ve düşüncelerden uzak durmak.</p><div class="t24-ornek"><p class="t-taban">Yapman gereken işleri sürekli ertelemek</p><p class="t-taban">Zor konuşmalardan kaçınmak</p><p class="t-taban">Yaşadığın problemleri görmezden gelmek</p></div></div>
-    <div data-adim="4" data-cik="5" data-acilis="yuksel"><p class="t-okuma t24-tanim">Her şeyi ve herkesi kontrol ederek olası kötü senaryoları engellemeye çalışmak.</p><div class="t24-ornek"><p class="t-taban">Her şeyi mükemmel yapmaya çalışmak</p><p class="t-taban">Her şeyi kontrol etmeye çalışmak</p><p class="t-taban">Sürekli öfkelenmek ve çatışmak</p></div></div>
-    <div data-adim="6" data-acilis="yuksel"><p class="t-okuma t24-tanim">Panik ve çaresizlik hissiyle kilitlenip kalmak, harekete geçememek.</p><div class="t24-ornek"><p class="t-taban">Kötü bir haber alınca donup kalmak</p><p class="t-taban">Tartışma sırasında kilitlenip kalmak</p><p class="t-taban">Topluluk önünde konuşurken zihninin bir anda boşalması</p></div></div>
+    <div><p class="t-okuma t24-tanim" data-adim="2" data-cik="6" data-acilis="yuksel">Potansiyel risk ve acı içeren durumlardan, olaylardan ve düşüncelerden uzak durmak.</p><div class="t24-ornek"><p class="t-taban" data-adim="3" data-cik="6" data-acilis="yuksel">Yapman gereken işleri sürekli ertelemek</p><p class="t-taban" data-adim="4" data-cik="6" data-acilis="yuksel">Zor konuşmalardan kaçınmak</p><p class="t-taban" data-adim="5" data-cik="6" data-acilis="yuksel">Yaşadığın problemleri görmezden gelmek</p></div></div>
+    <div><p class="t-okuma t24-tanim" data-adim="7" data-cik="11" data-acilis="yuksel">Her şeyi ve herkesi kontrol ederek olası kötü senaryoları engellemeye çalışmak.</p><div class="t24-ornek"><p class="t-taban" data-adim="8" data-cik="11" data-acilis="yuksel">Her şeyi mükemmel yapmaya çalışmak</p><p class="t-taban" data-adim="9" data-cik="11" data-acilis="yuksel">Her şeyi kontrol etmeye çalışmak</p><p class="t-taban" data-adim="10" data-cik="11" data-acilis="yuksel">Sürekli öfkelenmek ve çatışmak</p></div></div>
+    <div><p class="t-okuma t24-tanim" data-adim="12" data-acilis="yuksel">Panik ve çaresizlik hissiyle kilitlenip kalmak, harekete geçememek.</p><div class="t24-ornek"><p class="t-taban" data-adim="13" data-acilis="yuksel">Kötü bir haber alınca donup kalmak</p><p class="t-taban" data-adim="14" data-acilis="yuksel">Tartışma sırasında kilitlenip kalmak</p><p class="t-taban" data-adim="15" data-acilis="yuksel">Topluluk önünde konuşurken zihninin bir anda boşalması</p></div></div>
   </div>
   <ol class="t25-adlar">
-    <li data-adim="1" data-cik="3" data-acilis="sol"><div class="madde"><p class="t-baslik"><b>Kaçınma</b></p></div></li>
-    <li data-adim="3" data-cik="5" data-acilis="sol"><div class="madde"><p class="t-baslik"><b>Savaşma</b></p></div></li>
-    <li data-adim="5" data-acilis="sol"><div class="madde"><p class="t-baslik"><b>Donma</b></p></div></li>
+    <li data-adim="1" data-cik="6" data-acilis="sol"><div class="madde"><p class="t-baslik"><b>Kaçınma</b></p></div></li>
+    <li data-adim="6" data-cik="11" data-acilis="sol"><div class="madde"><p class="t-baslik"><b>Savaşma</b></p></div></li>
+    <li data-adim="11" data-acilis="sol"><div class="madde"><p class="t-baslik"><b>Donma</b></p></div></li>
   </ol>
 </section>
 
@@ -4346,555 +4228,225 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
   <svg class="hc-sahne b03-ucus" data-ag-kacin viewBox="0 0 1040 200" width="1040" height="200" style="left:740px;top:780px;width:1040px;height:200px" aria-hidden="true" focusable="false"><g data-adim="1"><path class="hc-c" pathLength="1" data-acilis="ciz" d="M12 180C380 180 700 150 1020 20"/><circle class="hc-d b03-kalkis" cx="12" cy="180" r="7"/><circle class="hc-d b03-kalkis" cx="1020" cy="20" r="9"/></g></svg>
 </section>
 
-<section data-no="39" class="slayt d-ifade z23-hub" data-sahne="K1" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="İlişkiler"><div class="z23-center"><div class="z23-map"><svg width="1920" height="1080" viewBox="-960 -540 1920 1080" aria-hidden="true"><path class="z23-circuit" pathLength="1" d="M-370 148 L-370 -148 L0 -300 L370 -148 L370 148 L0 300 Z"/><g transform="rotate(158.199)" class="z23-arm on"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(21.801)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(90.000)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g transform="rotate(-21.801)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-158.199)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-90.000)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g class="z23-crown"><circle r="121" class="z23-core"/><g transform="rotate(0)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(30)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(60)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(90)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(120)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(150)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(180)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(210)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(240)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(270)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(300)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(330)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g></g></svg><span class="z23-label" data-birles-merkez>Ana<br>Virüs</span><span class="z23-name l on" data-adim="1" style="left:590px;top:688px"><span>İlişkiler</span></span></div></div></section>
-
-<section data-no="40" class="slayt d-ifade r23-iliski r23-r1" data-kaynak="yeni" data-zemin="gece" data-bolum="korku-iliski" data-sahne="R1" data-ag="yok" data-hareket="r23-terazi" data-baslik="Bir ilişki bittiğinde seni ne acıtıyor?">
-  <h2 class="r23-baslik">Bir ilişki bittiğinde<br>seni <em>ne acıtıyor?</em></h2>
-  <div class="r23-terazi-alan">
-    <div class="r23-kefe-ad"><p>İlişkinin<br>bitmesi mi?</p><p data-adim="1" data-acilis="solma">O kişiye kattığın<br><strong>anlamlar mı?</strong></p></div>
-    <svg class="r23-terazi" viewBox="0 0 800 570" role="img" aria-label="Çatlak kalp ile altı anlamı tartan, anlamlar geldiğinde sağa eğilen terazi">
-      <path class="r23-ayak" d="M410 465L346 554H474Z"/>
-      <g class="r23-kol"><path class="r23-metal" d="M72 460H748"/></g>
-      <g class="r23-sol-kefe"><path class="r23-kalp" d="M190 406C168 385 102 337 116 294C128 259 168 261 190 289C211 261 252 259 264 294C279 337 212 385 190 406Z"/><path class="r23-catlak" d="M193 279L176 315L203 335L181 367L190 405"/><path class="r23-kase" d="M80 435Q190 486 300 435Z"/></g>
-      <g class="r23-sag-kefe"><path class="r23-kase" d="M520 435Q630 486 740 435Z"/>
-        <g class="r23-taslar" data-adim="1" data-acilis="solma">
-          <rect x="524" y="86" width="212" height="52" rx="26"/><text x="630" y="126">Güvenlik</text>
-          <rect x="524" y="144" width="212" height="52" rx="26"/><text x="630" y="184">Değer</text>
-          <rect x="524" y="202" width="212" height="52" rx="26"/><text x="630" y="242">Gelecek</text>
-          <rect x="524" y="260" width="212" height="52" rx="26"/><text x="630" y="300">Kimlik</text>
-          <rect x="524" y="318" width="212" height="52" rx="26"/><text x="630" y="358">Mutluluk</text>
-          <rect x="524" y="376" width="212" height="52" rx="26"/><text x="630" y="416">Konfor</text>
-        </g>
-      </g><circle class="r23-eksen" cx="410" cy="460" r="14"/>
-    </svg>
-  </div>
-  <div class="r23-ic-sesler">
-    <p data-adim="2" data-acilis="sol">Artık eskisi kadar<br><strong>mutlu olamayacağım.</strong></p>
-    <p data-adim="3" data-acilis="sol">Bir daha kimse<br><strong>beni böyle sevmeyecek.</strong></p>
-    <p data-adim="4" data-acilis="sol">Bir daha böyle bir<br><strong>ilişki yaşayamayacağım.</strong></p>
-    <p data-adim="5" data-acilis="sol">Onsuz nasıl bir<br><strong>hayat yaşayacağım?</strong></p>
-  </div>
-  <p class="r23-sonuc" data-adim="6" data-acilis="yuksel"><span aria-hidden="true">↓</span> Onsuz bir yaşam sürme korkusu</p>
+<section data-no="39" class="slayt d-ifade k24" data-sahne="K1" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="İlişkiler" data-hareket="k24-kol">
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm is" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm is" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point is down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M0 20 C-10 10 -26 0 -24 -12 C-22 -26 -6 -26 0 -16 C6 -26 22 -26 24 -12 C26 0 10 10 0 20Z"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">İlişkiler</span></div><div class="k24-point future down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b></div><div class="k24-point future down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b></div><div class="k24-point future up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-pairs c4"><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Bağımlı ilişkiler</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Yalnız kalma korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Kıskançlık ve kontrol ihtiyacı</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Kaybetme korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Ayrılma–ayrılmama ikilemi</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Güven ve konforu kaybetme korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Güven sorunları</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Yeniden incinme korkusu</span></p>
+   </div></div>
 </section>
 
-<section data-no="41" class="slayt d-ifade r23-iliski r23-r2" data-kaynak="yeni" data-zemin="gece" data-bolum="korku-iliski" data-sahne="R2" data-ag="yok" data-baslik="Sevgi değil, ihtiyaç üzerine kurulan ilişkiler">
-  <h2 class="r23-baslik">Sevgi değil, ihtiyaç üzerine kurulan ilişkiler<br>zamanla <em>koşullu ve bağımlı</em><br>ilişkilere dönüşür.</h2>
-  <figure class="r23-puzzle"><img data-zk-src="medya/b03/s040-puzzle-v3.jpg" alt="Birbirinden uzaklaşan iki insan; aralarında dağılan altın kıvılcımlar"><svg class="r23-puzzle-cizim" viewBox="0 0 760 430" aria-label="Kişinin göğsünde puzzle boşluğu ve uzaklaşan kişinin yanında ayrılmış parça" role="img"><g   class="r23-bosluk" transform="translate(160 145)"><path d="M0 0H17C9 -17 35 -17 27 0H44V17C61 9 61 35 44 27V44H27C35 61 9 61 17 44H0V27C-17 35 -17 9 0 17Z"/></g><g data-adim="1" data-acilis="solma"><path class="r23-kopma-izi" d="M208 175C300 176 354 226 494 240" pathLength="1"/><g   class="r23-ayri-parca" transform="translate(515 220)"><path d="M0 0H17C9 -17 35 -17 27 0H44V17C61 9 61 35 44 27V44H27C35 61 9 61 17 44H0V27C-17 35 -17 9 0 17Z"/></g></g></svg></figure>
-  <div class="r23-ihtiyaclar" data-adim="1" data-acilis="solma"><span>Güvenlik</span><span>Değer</span><span>Konfor</span><span>Gelecek</span></div>
-  <div class="r23-nedenler">
-    <div class="r23-neden" data-adim="2" data-acilis="sol"><p>Kıskançlık ve kontrol ihtiyacı</p><p><span class="r23-ok" aria-hidden="true">↓</span><strong>Kaybetme korkusu</strong></p></div>
-    <div class="r23-neden" data-adim="3" data-acilis="sol"><p>Ayrılma–ayrılmama ikilemi</p><p><span class="r23-ok" aria-hidden="true">↓</span><strong>Güven ve konforu<br>kaybetme korkusu</strong></p></div>
-    <div class="r23-neden" data-adim="4" data-acilis="sol"><p>Güven sorunları</p><p><span class="r23-ok" aria-hidden="true">↓</span><strong>Yeniden incinme korkusu</strong></p></div>
+<section data-no="40" data-k24-arsiv class="slayt d-iki" data-gizli data-kaynak="34" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Kurban rolü ve gerçeklik" data-hareket="s39">
+    <div class="b03-sol geri" data-isaret="2">
+    <div><h3 class="t-baslik"><span class="kalem" data-isaret="2" data-tasi="kurban-rolu">Kurban Rolü</span></h3></div>
+    <figure class="b03-erir foto--vinyet b03-miknatis" data-adim="1" data-acilis="yuksel"><img data-zk-src="medya/b03/s034-miknatis-v3.jpg" alt="Dev bir mıknatıs ve ona doğru savrulan insan silüetleri"></figure>
+    <p class="t-taban b03-soz" data-adim="1" data-acilis="yuksel" style="--sira:1">“Neden hep aynı insanlar beni buluyor?”</p>
+  </div>
+  <div class="yari yari--sag" data-zemin="kagit" data-adim="2" data-acilis="perde-sag">
+    <div class="dikis" data-acilis="dik" style="--gecikme:100ms"></div>
+    <div><h3 class="t-baslik">Gerçeklik</h3></div>
+    <figure class="foto foto--vinyet b03-resim" data-adim="3" data-acilis="yuksel"><img data-zk-src="medya/b03/s034-yapboz-dogal.png" alt="Yapbozun boşluğuna parça yerleştiren el"></figure>
+    <p class="t-okuma" data-adim="3" data-acilis="yuksel" style="--sira:1">Kimse seni bulmuyor. … <b class="kalem-alti">tercih ediyorsun.</b></p>
   </div>
 </section>
 
-<section data-no="42" class="slayt d-ifade r23-iliski r23-r3" data-kaynak="yeni" data-zemin="gece" data-bolum="korku-iliski" data-sahne="R3" data-ag="yok" data-baslik="Korkularını aşarsan ilişkilerinde ne değişir?">
-  <h2 class="r23-baslik">Korkularını aşarsan<br>ilişkilerinde <em>ne değişir?</em></h2>
-  <div class="r23-donusumler">
-    <div class="r23-donusum" data-adim="1" data-acilis="solma"><p>İhtiyaç duymak</p><span class="r23-ok" aria-hidden="true">→</span><p>Gerçekten sevmek</p></div>
-    <div class="r23-donusum" data-adim="2" data-acilis="solma"><p>Kendi değerini<br>başkasına bağlamak</p><span class="r23-ok" aria-hidden="true">→</span><p>Kendi değerinin<br>farkında olmak</p></div>
-    <div class="r23-donusum" data-adim="3" data-acilis="solma"><p>Kontrol etmek</p><span class="r23-ok" aria-hidden="true">→</span><p>Sınırlara saygı duymak</p></div>
-    <div class="r23-donusum" data-adim="4" data-acilis="solma"><p>Korkularınla karar vermek</p><span class="r23-ok" aria-hidden="true">→</span><p>Kendi tercihlerinle<br>karar vermek</p></div>
+<section data-no="41" data-k24-arsiv class="slayt d-sema" data-gizli data-kaynak="35" data-bolum="korku-iliski" data-zemin="kagit" data-ag="sessiz">
+  <h2 class="baslik t-baslik baslik--dar" data-kinetik>İlişkilerindeki yaşadığın her türlü sorun, senin kendinle kurduğun ilişkiyle başlar.</h2>
+  <div class="sema-alan">
+    <svg class="sema sema-bosluk" viewBox="0 0 750 520" role="img" aria-label="Kendi içindeki üç boşluk ve dışarıdan doldurma çabası"><circle class="s-kenar" pathLength="1" data-adim="1" data-acilis="ciz" data-ciz-sure="560" cx="260" cy="260" r="260"/><circle class="s-dugum" data-adim="1" data-giris="olcek" style="--gecikme:300ms" cx="138" cy="138" r="14"/><text class="s-etiket t-okuma" data-adim="1" data-acilis="solma" style="--gecikme:360ms" x="172" y="157" text-anchor="start">Özgüven</text><circle class="s-dugum" data-adim="1" data-giris="olcek" style="--gecikme:300ms" cx="138" cy="260" r="14"/><text class="s-etiket t-okuma" data-adim="1" data-acilis="solma" style="--gecikme:360ms" x="172" y="279" text-anchor="start">Özsevgi</text><circle class="s-dugum" data-adim="1" data-giris="olcek" style="--gecikme:300ms" cx="138" cy="382" r="14"/><text class="s-etiket t-okuma" data-adim="1" data-acilis="solma" style="--gecikme:360ms" x="172" y="401" text-anchor="start">Özdeğer</text><circle class="s-kenar" pathLength="1" data-adim="2" data-acilis="ciz" data-ciz-sure="560" cx="680" cy="260" r="70"/><line class="s-kenar" pathLength="1" data-adim="2" data-acilis="ciz" data-ciz-sure="400" style="--gecikme:160ms" x1="644" y1="200" x2="505" y2="200"/><line class="s-kenar" pathLength="1" data-adim="2" data-acilis="ciz" data-ciz-sure="400" style="--gecikme:160ms" x1="610" y1="260" x2="512" y2="260"/><line class="s-kenar" pathLength="1" data-adim="2" data-acilis="ciz" data-ciz-sure="400" style="--gecikme:160ms" x1="644" y1="320" x2="505" y2="320"/></svg>
+    <div class="sema-metin">
+      <div data-adim="2" data-acilis="yuksel"><p class="t-okuma"><b>Dışarıdan telafi</b></p></div>
+    </div>
+    <p class="t-okuma b03-kapanis" data-adim="3"><span class="bant">bağımlı ve koşullu ilişkiler</span></p>
   </div>
-  <p class="r23-final" data-adim="5" data-acilis="yuksel">İnsanlar değiştiği için değil, <strong>sen değiştiğin için</strong><br>ilişkilerin de değişmeye başlar.</p>
 </section>
 
+<section data-no="42" data-k24-arsiv class="slayt d-soru" data-gizli data-kaynak="36" data-bolum="korku-iliski" data-zemin="gece" data-ag="kapali"
+  data-hareket="s41">
+  <figure class="tam-gorsel tam-gorsel--sag foto--vinyet"><img data-zk-src="medya/b03/s036-pusula-temiz.jpg" alt="Göğsünde ışık taşıyan profilden bir kadın" data-goruntu="kenburns" data-kenburns-olcek="1.04" data-kenburns-sure="12000" data-odak="60% 45%"></figure>
+  <div class="soru">
+    <h2 class="t-buyuk" data-kinetik style="--gecikme:900ms">Gerçek Dönüşüm</h2>
+    <p class="t-alt" data-adim="1" data-acilis="yuksel"><b class="kalem-alti">Aslında pusulanın kendisi sensin!</b></p>
+  </div>
+</section>
 
 <section data-no="43" class="slayt d-ifade" data-sahne="B1" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="İlişkiler" data-baslik="İlişkiler · Geri bildirim"></section>
 
-<section data-no="44" class="slayt d-ifade z23-hub" data-sahne="K2" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Başarı"><div class="z23-center"><div class="z23-map"><svg width="1920" height="1080" viewBox="-960 -540 1920 1080" aria-hidden="true"><path class="z23-circuit" pathLength="1" d="M-370 148 L-370 -148 L0 -300 L370 -148 L370 148 L0 300 Z"/><g transform="rotate(158.199)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(21.801)" class="z23-arm on"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(90.000)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g transform="rotate(-21.801)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-158.199)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-90.000)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g class="z23-crown"><circle r="121" class="z23-core"/><g transform="rotate(0)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(30)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(60)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(90)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(120)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(150)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(180)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(210)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(240)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(270)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(300)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(330)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g></g></svg><span class="z23-label" data-birles-merkez>Ana<br>Virüs</span><span class="z23-name l past" style="left:590px;top:688px"><span>İlişkiler</span></span><span class="z23-name r on" data-adim="1" style="left:1330px;top:688px"><span>Başarı</span></span></div></div></section>
-
-<section data-no="45" class="slayt d-liste bp-scene bp-h bp-h1" data-kaynak="yeni" data-zemin="gece" data-bolum="korku-iliski" data-sahne="H1" data-hareket="bp23-zirve" data-ag="yok">
-  <h2 class="t-baslik bp-title">Başarının önündeki<br><span>asıl engel ne?</span></h2>
-  <div class="bp-list">
-    <p class="bp-pair" data-adim="1" data-acilis="sol"><span>Erteleme</span><svg aria-hidden="true" viewBox="0 0 60 36"><path d="M3 18H55M39 3L55 18 39 33"/></svg><strong>Başarısızlık korkusu</strong></p>
-    <p class="bp-pair" data-adim="2" data-acilis="sol"><span>Odaklanma<br>sorunları</span><svg aria-hidden="true" viewBox="0 0 60 36"><path d="M3 18H55M39 3L55 18 39 33"/></svg><strong>Gelecek kaygısı</strong></p>
-    <p class="bp-pair" data-adim="3" data-acilis="sol"><span>Adım atamamak</span><svg aria-hidden="true" viewBox="0 0 60 36"><path d="M3 18H55M39 3L55 18 39 33"/></svg><strong>Yanlış karar<br>verme korkusu</strong></p>
-    <p class="bp-pair" data-adim="4" data-acilis="sol"><span>Özgüven sorunları</span><svg aria-hidden="true" viewBox="0 0 60 36"><path d="M3 18H55M39 3L55 18 39 33"/></svg><strong>Rezil olma ve<br>yargılanma korkusu</strong></p>
-  </div>
-  <svg class="bp-art bp-summit" viewBox="0 0 760 760" aria-hidden="true" focusable="false" data-ag-kacin>
-    <circle class="bp-fill-sky" cx="411" cy="371" r="311"/>
-    <g class="bp-stroke-ice bp-fine">
-      <path opacity=".47" d="M68 325H203L222 316H263M116 280H175M95 342H235M567 247H617L638 236H704M630 260H677"/>
-      <path d="M300 149V165M292 157H308M665 354V370M657 362H673M215 212V223M209 217H221"/>
-    </g>
-    <circle cx="497" cy="201" r="102" fill="var(--z-anlam)" opacity=".12"/>
-    <circle cx="497" cy="201" r="82" fill="none" stroke="var(--z-anlam)" stroke-width="2" opacity=".52"/>
-    <path class="bp-fill-ridge" d="M31 526 212 330 275 384 402 322 498 429 621 302 745 506 747 632 63 632Z"/>
-    <path class="bp-fill-mid" d="M31 526 212 330 190 418 217 400 171 516 117 552ZM621 302 745 506 726 550 650 423 634 427Z"/>
-    <path class="bp-fill-strata" d="M7 637 189 478 232 466 356 276 385 260 456 146 548 285 592 319 644 440 752 585 738 683 476 706 199 697Z"/>
-    <path class="bp-fill-rock" d="M7 637 189 478 232 466 356 276 385 260 456 146 426 266 439 283 357 426 301 458 217 584 104 626Z"/>
-    <path class="bp-fill-mid" d="M456 146 548 285 592 319 644 440 752 585 635 496 600 446 545 418 492 297 446 260Z"/>
-    <path class="bp-fill-shade" d="M456 146 500 318 534 402 515 394 611 534 531 487 438 282Z"/>
-    <path class="bp-fill-snow" d="M324 325 356 276 385 260 456 146 548 285 592 319 519 290 490 262 453 267 440 302 422 287 357 350 380 295Z"/>
-    <path class="bp-fill-ice" d="M456 146 548 285 592 319 519 290 490 262 453 267 474 247 456 211 440 239Z"/>
-    <path class="bp-fill-sky" d="M3 659 183 586 229 591 315 565 358 586 430 574 553 517 600 546 653 529 755 579 755 661 548 688 243 687Z"/>
-    <path fill="var(--z-zemin)" d="M0 665 214 650 284 670 382 647 453 653 578 612 621 643 757 607 760 720H0Z"/>
-    <path class="bp-stroke-ice bp-fine" opacity=".55" d="M0 665 214 650 284 670M382 647 453 653 578 612 621 643 757 607M222 506 286 461 329 402M584 420 617 454 640 494"/>
-    <path d="M456 148V40" stroke="var(--z-guclu)" stroke-width="5" stroke-linecap="round"/>
-    <path d="M459 44C490 25 522 71 565 46L565 104C525 128 492 82 459 101Z" fill="var(--z-anlam)"/>
-    <path d="M459 74C495 59 519 100 565 75V104C525 128 492 82 459 101Z" fill="var(--z-isaret)"/>
-    <path d="M86 624Q152 571 240 566C451 555 552 534 527 493C508 462 345 475 325 423C311 387 424 372 446 332Q462 289 449 241L456 146" fill="none" stroke="var(--z-zemin)" stroke-opacity=".44" stroke-width="10"/>
-    <path d="M86 624Q152 571 240 566C451 555 552 534 527 493C508 462 345 475 325 423C311 387 424 372 446 332Q462 289 449 241L456 146" fill="none" stroke="var(--z-guclu)" stroke-linecap="round" stroke-width="4" stroke-dasharray="6 13"/>
-    <circle cx="86" cy="624" r="11" fill="var(--z-anlam)" stroke="var(--z-zemin)" stroke-width="5"/>
-    <g transform="translate(240 566)"><g data-adim="1" data-giris="solma"><g class="bp-lock"><circle r="31" fill="var(--z-zemin)" stroke="var(--z-anlam)" stroke-width="4"/><path d="M-11 -11L11 11M-11 11L11 -11" fill="none" stroke="var(--z-anlam)" stroke-width="6" stroke-linecap="round"/></g></g></g>
-    <g transform="translate(527 493)"><g data-adim="2" data-giris="solma"><g class="bp-lock"><circle r="31" fill="var(--z-zemin)" stroke="var(--z-anlam)" stroke-width="4"/><path d="M-11 -11L11 11M-11 11L11 -11" fill="none" stroke="var(--z-anlam)" stroke-width="6" stroke-linecap="round"/></g></g></g>
-    <g transform="translate(325 423)"><g data-adim="3" data-giris="solma"><g class="bp-lock"><circle r="31" fill="var(--z-zemin)" stroke="var(--z-anlam)" stroke-width="4"/><path d="M-11 -11L11 11M-11 11L11 -11" fill="none" stroke="var(--z-anlam)" stroke-width="6" stroke-linecap="round"/></g></g></g>
-    <g transform="translate(446 332)"><g data-adim="4" data-giris="solma"><g class="bp-lock"><circle r="31" fill="var(--z-zemin)" stroke="var(--z-anlam)" stroke-width="4"/><path d="M-11 -11L11 11M-11 11L11 -11" fill="none" stroke="var(--z-anlam)" stroke-width="6" stroke-linecap="round"/></g></g></g>
-  </svg>
+<section data-no="44" class="slayt d-ifade k24" data-sahne="K2" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Başarı" data-hareket="k24-kol">
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point is down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-24 20 L-5 -14 L15 20 Z M7 5 L15 -7 L30 20 H15 M-5 -14 V-29 L12 -24 L-5 -18"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Başarı</span></div><div class="k24-point future down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b></div><div class="k24-point future up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-pairs c4"><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Erteleme</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Başarısızlık korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Odaklanma sorunları</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Gelecek kaygısı</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Adım atamamak</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Yanlış karar verme korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Öz güven sorunları</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Rezil olma ve yargılanma korkusu</span></p>
+   </div></div>
 </section>
 
-<section data-no="46" class="slayt d-liste bp-scene bp-h bp-h2" data-kaynak="yeni" data-zemin="gece" data-bolum="korku-iliski" data-sahne="H2" data-hareket="bp23-basamak" data-ag="yok">
-  <h2 class="t-baslik bp-title">Korkularını dönüştürdüğünde<br><span>ne değişir?</span></h2>
-  <div class="bp-list">
-    <p class="bp-pair" data-adim="1" data-acilis="sol"><span>Ertelemek</span><svg aria-hidden="true" viewBox="0 0 60 36"><path d="M3 18H55M39 3L55 18 39 33"/></svg><strong>Harekete geçmek</strong></p>
-    <p class="bp-pair" data-adim="2" data-acilis="sol"><span>Gelecek kaygısı</span><svg aria-hidden="true" viewBox="0 0 60 36"><path d="M3 18H55M39 3L55 18 39 33"/></svg><strong>Yaptığın işe<br>odaklanmak</strong></p>
-    <p class="bp-pair" data-adim="3" data-acilis="sol"><span>Karar vermekten<br>korkmak</span><svg aria-hidden="true" viewBox="0 0 60 36"><path d="M3 18H55M39 3L55 18 39 33"/></svg><strong>Adım atmak</strong></p>
-    <p class="bp-pair" data-adim="4" data-acilis="sol"><span>Yargılanmaktan<br>korkmak</span><svg aria-hidden="true" viewBox="0 0 60 36"><path d="M3 18H55M39 3L55 18 39 33"/></svg><strong>Kendini özgürce<br>ifade etmek</strong></p>
+<section data-no="45" data-k24-arsiv class="slayt d-video d-video--yan" data-gizli data-kaynak="37" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Tanıklık videosu: eşiyle ilişkisi">
+  <div class="video-kap video-kap--dikey cerceve">
+    <video src="medya/video/s037-esi-iliskisi.mp4" data-zk-poster="medya/b03/s037-poster.jpg" preload="none" data-zk-preload="metadata" playsinline data-adim-oynat="1"></video>
+    <span class="oynat" aria-hidden="true"></span>
   </div>
-  <svg class="bp-art bp-stairs" viewBox="0 0 760 760" aria-hidden="true" focusable="false" data-ag-kacin>
-    <path class="bp-fill-sky" d="M37 625C37 307 268 144 535 144H677V699H37Z"/>
-    <path d="M42 519Q71 246 372 192" class="bp-stroke-mid bp-fine" stroke-dasharray="4 13"/>
-    <g class="bp-stroke-ice bp-fine"><path d="M373 133V153M363 143H383M169 218V234M161 226H177M243 297V309M237 303H249M106 364H202M121 349H161M322 232H421"/></g>
-    <g transform="translate(681 95) scale(.7) translate(-657 -137)"><g class="bp-target">
-      <circle cx="657" cy="137" r="99" fill="var(--z-anlam)" opacity=".1"/>
-      <circle cx="657" cy="137" r="81" fill="var(--z-zemin)" stroke="var(--z-anlam)" stroke-width="6"/>
-      <circle cx="657" cy="137" r="54" fill="none" stroke="var(--z-anlam)" stroke-width="6"/>
-      <circle cx="657" cy="137" r="27" fill="var(--z-anlam)"/>
-      <path d="M657 137 733 61M711 83V56L744 24 741 53 720 75M711 83H738L757 64H731" fill="var(--z-anlam)" stroke="var(--z-anlam)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    </g></g>
-    <g transform="translate(23 625)">
-      <path class="bp-fill-ice" d="M0 0 47 -21H167L120 0Z"/>
-      <path class="bp-fill-step bp-stroke-ridge" d="M0 0H120V85H0Z" stroke-width="2"/>
-      <path class="bp-stroke-snow" d="M0 0H120" stroke-width="4"/>
-      
-    </g>
-    <g transform="translate(143 541)">
-      <path class="bp-fill-ice" d="M0 0 47 -21H167L120 0Z"/>
-      <path class="bp-fill-step bp-stroke-ridge" d="M0 0H120V169H0Z" stroke-width="2"/>
-      <path class="bp-stroke-snow" d="M0 0H120" stroke-width="4"/>
-      <g data-adim="1" data-giris="solma"><path class="bp-lit" d="M0 0 47 -21H167L120 0Z" fill="var(--z-anlam)"/><path class="bp-fill-riser" d="M0 3H120V169H0Z" opacity=".56"/></g>
-    </g>
-    <g transform="translate(263 457)">
-      <path class="bp-fill-ice" d="M0 0 47 -21H167L120 0Z"/>
-      <path class="bp-fill-step bp-stroke-ridge" d="M0 0H120V253H0Z" stroke-width="2"/>
-      <path class="bp-stroke-snow" d="M0 0H120" stroke-width="4"/>
-      <g data-adim="2" data-giris="solma"><path class="bp-lit" d="M0 0 47 -21H167L120 0Z" fill="var(--z-anlam)"/><path class="bp-fill-riser" d="M0 3H120V253H0Z" opacity=".56"/></g>
-    </g>
-    <g transform="translate(383 373)">
-      <path class="bp-fill-ice" d="M0 0 47 -21H167L120 0Z"/>
-      <path class="bp-fill-step bp-stroke-ridge" d="M0 0H120V337H0Z" stroke-width="2"/>
-      <path class="bp-stroke-snow" d="M0 0H120" stroke-width="4"/>
-      <g data-adim="3" data-giris="solma"><path class="bp-lit" d="M0 0 47 -21H167L120 0Z" fill="var(--z-anlam)"/><path class="bp-fill-riser" d="M0 3H120V337H0Z" opacity=".56"/></g>
-    </g>
-    <g transform="translate(503 289)">
-      <path class="bp-fill-ice" d="M0 0 47 -21H228L181 0Z"/>
-      <path class="bp-fill-step bp-stroke-ridge" d="M0 0H181V421H0Z" stroke-width="2"/>
-      <path class="bp-stroke-snow" d="M0 0H181" stroke-width="4"/>
-      <g data-adim="4" data-giris="solma"><path class="bp-lit" d="M0 0 47 -21H228L181 0Z" fill="var(--z-anlam)"/><path class="bp-fill-riser" d="M0 3H181V421H0Z" opacity=".56"/></g>
-    </g>
-    <path class="bp-fill-ridge" d="M684 289 731 268V689L684 710Z"/>
-    <path class="bp-stroke-mid" d="M23 710H684L731 689" fill="none" stroke-width="2"/>
-    <g transform="translate(69 625)">
-      <g class="bp-walker">
-        <ellipse cx="-1" cy="-2" rx="46" ry="7" fill="var(--z-zemin)" opacity=".46"/>
-        <g class="bp-stroke-ice" fill="none" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
-          <path class="bp-back-arm" d="M16 -153 51 -137 80 -160"/>
-          <path class="bp-leg-back" d="M0 -104 6 -53 -19 -9 -4 -9"/>
-        </g>
-        <g fill="var(--z-guclu)">
-          <circle cx="28" cy="-190" r="19"/>
-          <path d="M19 -172 14 -158 28 -151 34 -174Z"/>
-          <path d="M-17 -109Q-15 -136 0 -159Q10 -173 26 -163Q38 -158 33 -141L17 -97Q4 -83 -13 -94Z"/>
-        </g>
-        <g fill="none" stroke="var(--z-guclu)" stroke-linecap="round" stroke-linejoin="round">
-          <path class="bp-leg-front" d="M0 -104 22 -58 9 -9 25 -9" stroke-width="18"/>
-          <path class="bp-front-arm" d="M13 -151 -19 -135 -37 -104" stroke-width="16"/>
-        </g>
-        <path fill="var(--z-anlam)" d="M8 -167 34 -157 31 -148 3 -157Z"/>
-        <path class="bp-scarf" d="M11 -165C-13 -178 -32 -153 -61 -170L-55 -156C-28 -139 -14 -165 9 -155Z" fill="var(--z-anlam)"/>
-      </g>
-    </g>
-  </svg>
+  <div class="video-metin" data-adim="1" data-acilis="sag">
+    <p class="t-baslik">“Bana gülüşümü geri verdiniz!”</p>
+    <p class="t-taban">Katılımcı</p>
+  </div>
 </section>
 
+<section data-no="46" data-k24-arsiv class="slayt d-eski" data-gizli data-zemin="gece" data-kaynak="38" data-bolum="korku-iliski" data-baslik="Bir İlişki Bittiğinde Seni Gerçekten Ne Acıtıyor? (ayna düzen, gizli sürüm)"><img data-zk-src="medya/eski/s038.jpg" alt="v5 slayt 38 (gizli)"></section>
 
 <section data-no="47" class="slayt d-ifade" data-sahne="B2" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Başarı" data-baslik="Başarı · Geri bildirim"></section>
 
-<section data-no="48" class="slayt d-ifade z23-hub" data-sahne="K3" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Para"><div class="z23-center"><div class="z23-map"><svg width="1920" height="1080" viewBox="-960 -540 1920 1080" aria-hidden="true"><path class="z23-circuit" pathLength="1" d="M-370 148 L-370 -148 L0 -300 L370 -148 L370 148 L0 300 Z"/><g transform="rotate(158.199)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(21.801)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(90.000)" class="z23-arm on"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g transform="rotate(-21.801)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-158.199)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-90.000)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g class="z23-crown"><circle r="121" class="z23-core"/><g transform="rotate(0)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(30)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(60)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(90)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(120)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(150)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(180)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(210)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(240)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(270)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(300)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(330)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g></g></svg><span class="z23-label" data-birles-merkez>Ana<br>Virüs</span><span class="z23-name l past" style="left:590px;top:688px"><span>İlişkiler</span></span><span class="z23-name r past" style="left:1330px;top:688px"><span>Başarı</span></span><span class="z23-name b on" data-adim="1" style="left:960px;top:840px"><span>Para</span></span></div></div></section>
+<section data-no="48" class="slayt d-ifade k24" data-sahne="K3" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Para" data-hareket="k24-kol">
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point is down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-8 -22 V21 Q15 21 19 -1 M-18 -5 L10 -16 M-18 4 L10 -7"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Para</span></div><div class="k24-point future up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-pairs c4"><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Daha fazla kazanma ihtiyacı</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Güçsüz kalma korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Finansal özgürlük ihtiyacı</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Müdahale edilme korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Sevmediği işten ayrılamamak</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Maddi güvenceyi kaybetme korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Para harcayamamak</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Parasız kalma korkusu</span></p>
+   </div></div>
+</section>
 
-<section data-no="49" class="slayt d-liste bp-scene bp-p1" data-kaynak="yeni" data-zemin="gece" data-bolum="korku-iliski" data-sahne="P1" data-hareket="bp23-para" data-ag="yok">
-  <h2 class="t-baslik bp-title">Gerçekten <span>parayı mı</span> istiyorsun, yoksa paranın<br>sana sağlayacağını düşündüğün şeyleri mi?</h2>
-  <div class="bp-voices">
-    <blockquote>“Ne kadar çalışırsam<br>çalışayım para yetmiyor.”</blockquote>
-    <blockquote>“Bir yerden geliyor,<br>başka bir yerden gidiyor.”</blockquote>
-    <blockquote>“Şu borçlarım bir bitsin,<br>rahatlayacağım.”</blockquote>
-  </div>
-  <div class="bp-cash" data-adim="1" data-giris="solma">
-    <svg viewBox="0 0 380 198" aria-hidden="true" focusable="false">
-      <g class="bp-bill"><g transform="translate(23 28) rotate(-8 150 68)">
-        <rect class="bp-fill-note-0 bp-stroke-mint" width="300" height="132" rx="9" stroke-width="3"/>
-        <rect class="bp-stroke-mint" x="10" y="10" width="280" height="112" rx="6" fill="none" stroke-width="2"/>
-        <path class="bp-stroke-mint" d="M17 40Q40 40 40 17H260Q260 40 283 40V92Q260 92 260 115H40Q40 92 17 92Z" fill="none" stroke-width="2"/>
-        <circle class="bp-fill-note-1 bp-stroke-mint" cx="150" cy="66" r="45" stroke-width="2"/>
-        <circle class="bp-fill-mint" cx="150" cy="66" r="39"/>
-        <path class="bp-stroke-note-0" d="M144 40V91Q170 91 171 67M133 60 158 50M133 71 158 61" fill="none" stroke-linecap="round" stroke-width="7"/>
-        <path class="bp-stroke-mint" d="M40 66H89M211 66H260M47 59H82M218 59H253M47 73H82M218 73H253" stroke-width="2"/>
-      </g></g>
-      <g class="bp-bill"><g transform="translate(34 37) rotate(-2 150 68)">
-        <rect class="bp-fill-note-1 bp-stroke-mint" width="300" height="132" rx="9" stroke-width="3"/>
-        <rect class="bp-stroke-mint" x="10" y="10" width="280" height="112" rx="6" fill="none" stroke-width="2"/>
-        <path class="bp-stroke-mint" d="M17 40Q40 40 40 17H260Q260 40 283 40V92Q260 92 260 115H40Q40 92 17 92Z" fill="none" stroke-width="2"/>
-        <circle class="bp-fill-note-1 bp-stroke-mint" cx="150" cy="66" r="45" stroke-width="2"/>
-        <circle class="bp-fill-mint" cx="150" cy="66" r="39"/>
-        <path class="bp-stroke-note-0" d="M144 40V91Q170 91 171 67M133 60 158 50M133 71 158 61" fill="none" stroke-linecap="round" stroke-width="7"/>
-        <path class="bp-stroke-mint" d="M40 66H89M211 66H260M47 59H82M218 59H253M47 73H82M218 73H253" stroke-width="2"/>
-      </g></g>
-      <g class="bp-bill"><g transform="translate(45 46) rotate(5 150 68)">
-        <rect class="bp-fill-note-2 bp-stroke-mint" width="300" height="132" rx="9" stroke-width="3"/>
-        <rect class="bp-stroke-mint" x="10" y="10" width="280" height="112" rx="6" fill="none" stroke-width="2"/>
-        <path class="bp-stroke-mint" d="M17 40Q40 40 40 17H260Q260 40 283 40V92Q260 92 260 115H40Q40 92 17 92Z" fill="none" stroke-width="2"/>
-        <circle class="bp-fill-note-1 bp-stroke-mint" cx="150" cy="66" r="45" stroke-width="2"/>
-        <circle class="bp-fill-mint" cx="150" cy="66" r="39"/>
-        <path class="bp-stroke-note-0" d="M144 40V91Q170 91 171 67M133 60 158 50M133 71 158 61" fill="none" stroke-linecap="round" stroke-width="7"/>
-        <path class="bp-stroke-mint" d="M40 66H89M211 66H260M47 59H82M218 59H253M47 73H82M218 73H253" stroke-width="2"/>
-      </g></g>
-    </svg>
-    <strong>Para bir araç</strong>
-  </div>
-  <svg class="bp-fork" viewBox="0 0 1728 96" aria-hidden="true" focusable="false">
-    <path d="M864 0V23" data-adim="1" data-giris="ciz" pathLength="1"/>
-    <path data-adim="2" pathLength="1" data-giris="ciz" d="M864 23H216V84M202 69L216 84  230 69"/>
-    <path data-adim="3" pathLength="1" data-giris="ciz" d="M648 23H648V84M634 69L648 84  662 69"/>
-    <path data-adim="4" pathLength="1" data-giris="ciz" d="M864 23H1080V84M1066 69L1080 84  1094 69"/>
-    <path data-adim="5" pathLength="1" data-giris="ciz" d="M1080 23H1512V84M1498 69L1512 84  1526 69"/>
-  </svg>
-  <div class="bp-meanings">
-    <div data-adim="2" data-acilis="yuksel">
-      <strong>Güç</strong>
-      <svg viewBox="0 0 40 42" aria-hidden="true"><path d="M20 2V38M6 24 20 38 34 24"/></svg>
-      <p>Güçsüz kalma<br>korkusu</p>
-    </div>
-    <div data-adim="3" data-acilis="yuksel">
-      <strong>Özgürlük</strong>
-      <svg viewBox="0 0 40 42" aria-hidden="true"><path d="M20 2V38M6 24 20 38 34 24"/></svg>
-      <p>Müdahale edilme<br>korkusu</p>
-    </div>
-    <div data-adim="4" data-acilis="yuksel">
-      <strong>Güven</strong>
-      <svg viewBox="0 0 40 42" aria-hidden="true"><path d="M20 2V38M6 24 20 38 34 24"/></svg>
-      <p>Maddi güvenceyi<br>kaybetme korkusu</p>
-    </div>
-    <div data-adim="5" data-acilis="yuksel">
-      <strong>Mutluluk</strong>
-      <svg viewBox="0 0 40 42" aria-hidden="true"><path d="M20 2V38M6 24 20 38 34 24"/></svg>
-      <p>İstediğin hayatı<br>yaşayamama korkusu</p>
+<section data-no="49" data-k24-arsiv class="slayt d-sema" data-gizli data-kaynak="39" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-hareket="s44">
+  <h2 class="baslik t-baslik baslik--dar" data-kinetik data-tasi="b03-acitiyor">Bir İlişki Bittiğinde Seni Gerçekten Ne Acıtıyor?</h2>
+  <figure class="foto foto--vinyet b03-terazi" data-tasi="b03-terazi"><img data-zk-src="medya/b03/s039-terazi-v3.jpg" data-goruntu="kenburns" data-kenburns-olcek="1.04" data-kenburns-sure="12000" data-odak="50% 55%" alt="Terazinin bir kefesinde çatlak kalp, diğerinde üst üste dizili taşlar"></figure>
+  <div class="sema-alan">
+    <div class="sema-metin">
+      <p class="t-alt" data-adim="1" data-kinetik>İlişkinin bitmesi mi?</p>
+      <div class="b03-alinti" data-adim="2">
+        <p class="t-taban" data-acilis="yuksel">İlk aklına gelen cümleler…</p>
+        <p class="t-taban" data-acilis="yuksel" style="--sira:2">“Onca yıl boşa mı geçti?”</p>
+        <p class="t-taban" data-adim="3" data-acilis="yuksel">“Ben onsuz ne yapacağım?”</p>
+        <p class="t-taban" data-adim="4" data-acilis="yuksel">“Beni gerçekten sevseydi gitmezdi.”</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section data-no="50" class="slayt d-liste bp-scene bp-p2" data-kaynak="yeni" data-zemin="gece" data-bolum="korku-iliski" data-sahne="P2" data-hareket="bp23-yol" data-ag="yok">
-  <h2 class="t-baslik bp-title">Para sadece<br><span>bir araçtır.</span></h2>
-  <div class="bp-speech">
-    <p data-cik="1">Peki bu korkularını dönüştürdüğünde<br>ne değişir?</p>
-    <p data-adim="1" data-cik="2" data-acilis="sol">Korkuyla değil,<br><strong>analiz ederek</strong><br>düşünmeye başlarsın.</p>
-    <p data-adim="2" data-cik="3" data-acilis="sol">Şikayet ederek değil,<br><strong>seçenek üreterek</strong><br>düşünürsün.</p>
-    <p data-adim="3" data-acilis="sol">Endişeyle değil,<br><strong>olasılıklarla</strong><br>düşünürsün.</p>
+<section data-no="50" data-k24-arsiv class="slayt d-sema" data-gizli data-kaynak="39+" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Bir İlişki Bittiğinde Seni Gerçekten Ne Acıtıyor? (taşlar)" data-hareket="s45">
+  <h2 class="baslik t-baslik baslik--dar" data-tasi="b03-acitiyor">Bir İlişki Bittiğinde Seni Gerçekten Ne Acıtıyor?</h2>
+  <figure class="foto foto--vinyet b03-terazi" data-tasi="b03-terazi"><img data-zk-src="medya/b03/s039-terazi-v3.jpg" alt="Terazinin bir kefesinde çatlak kalp, diğerinde üst üste dizili taşlar"></figure>
+  <div class="sema-alan">
+    <div class="sema-metin">
+      <p class="t-baslik" data-adim="1" data-kinetik>O kişiye yüklediğin <span class="zk-vurgu k-anahtar">anlam</span> mı?</p>
+      <div class="b03-etiketler">
+        <p class="t-alt" data-adim="2" data-acilis="yuksel">Güvenlik</p><p class="t-alt" data-adim="2" data-acilis="yuksel" style="--gecikme:60ms">Değer</p><p class="t-alt" data-adim="3" data-acilis="yuksel">Gelecek</p>
+        <p class="t-alt" data-adim="3" data-acilis="yuksel" style="--gecikme:60ms">Kimlik</p><p class="t-alt" data-adim="4" data-acilis="yuksel">Mutluluk</p><p class="t-alt" data-adim="4" data-acilis="yuksel" style="--gecikme:60ms">Konfor</p>
+      </div>
+    </div>
   </div>
-  <svg class="bp-art bp-country" viewBox="0 0 860 860" aria-hidden="true" focusable="false" data-ag-kacin>
-    <g class="bp-round">
-      <rect class="bp-fill-horizon" width="860" height="860"/>
-      <g fill="var(--z-metin)">
-        <circle cx="297" cy="188" r="94" opacity=".08"/><circle cx="297" cy="188" r="71" opacity=".17"/><circle cx="297" cy="188" r="54"/>
-      </g>
-      <g class="bp-stroke-snow bp-fine">
-        <path opacity=".68" d="M96 246H239M156 229H281M142 259H178M365 177H425L449 160H515M415 187H476M661 254H754"/>
-        <path d="M524 112V130M515 121H533M599 182V198M591 190H607M392 88V98M387 93H397"/>
-      </g>
-      <path class="bp-fill-ice" d="M0 408 134 285 204 342 382 207 449 281 485 269 616 380 801 279 860 442V616H0Z"/>
-      <path class="bp-fill-mid" d="M132 285 208 348 226 355 193 382ZM382 207 449 281 485 269 616 380 633 460 434 353 389 281 345 321Z"/>
-      <path class="bp-fill-snow" d="M292 276 382 207 449 281 411 269 400 284 379 251 363 277 354 265 335 282 329 272Z"/>
-      <path class="bp-fill-ridge" d="M0 320Q144 324 358 445T860 330V860H0Z"/>
-      <path class="bp-fill-sky" d="M0 503Q229 434 474 389T860 370V860H0Z"/>
-      <g class="bp-fill-ridge">
-        <path d="M0 -100 -20 -52 -11 -56 -29 -23 -15 -27 -35 0 -5 0 -5 12 5 12 5 0 35 0 15 -27 29 -23 11 -56 20 -52Z" transform="translate(236 450) scale(.76)"/><path d="M0 -100 -20 -52 -11 -56 -29 -23 -15 -27 -35 0 -5 0 -5 12 5 12 5 0 35 0 15 -27 29 -23 11 -56 20 -52Z" transform="translate(274 449) scale(1.15)"/>
-        <path d="M0 -100 -20 -52 -11 -56 -29 -23 -15 -27 -35 0 -5 0 -5 12 5 12 5 0 35 0 15 -27 29 -23 11 -56 20 -52Z" transform="translate(716 372) scale(.86)"/><path d="M0 -100 -20 -52 -11 -56 -29 -23 -15 -27 -35 0 -5 0 -5 12 5 12 5 0 35 0 15 -27 29 -23 11 -56 20 -52Z" transform="translate(753 370) scale(1.3)"/>
-      </g>
-      <path class="bp-fill-mid" d="M0 523Q204 411 464 483T860 493V840H0Z"/>
-      <path class="bp-fill-ridge" d="M0 562Q156 475 458 532T860 527V860H0Z"/>
-      <path class="bp-fill-sky" d="M0 647Q392 502 860 625V860H0Z"/>
-      <path class="bp-fill-ice" d="M232 812Q216 691 400 606C587 515 337 513 388 442Q407 416 602 383Q438 421 424 452C405 496 661 523 503 627Q370 715 483 818Z"/>
-      <g data-adim="2" data-giris="solma">
-        <path class="bp-fill-ice bp-turn" d="M470 599Q584 529 768 544Q661 561 540 616L450 663Z"/>
-        <path class="bp-fill-ice bp-turn" d="M397 613Q469 572 368 520Q258 464 183 460Q378 516 348 641Z"/>
-        <path class="bp-route" d="M422 610Q440 509 192 460M459 613Q610 548 766 545" stroke="var(--z-guclu)" stroke-width="4" stroke-dasharray="9 13" fill="none"/>
-      </g>
-      <path d="M350 799Q288 716 454 618C628 516 354 510 409 447Q429 417 598 385" stroke="var(--z-guclu)" stroke-width="5" stroke-dasharray="14 19" fill="none"/>
-      <g fill="var(--z-zemin)">
-        <path d="M0 -100 -20 -52 -11 -56 -29 -23 -15 -27 -35 0 -5 0 -5 12 5 12 5 0 35 0 15 -27 29 -23 11 -56 20 -52Z" transform="translate(143 612) scale(2.16)"/><path d="M0 -100 -20 -52 -11 -56 -29 -23 -15 -27 -35 0 -5 0 -5 12 5 12 5 0 35 0 15 -27 29 -23 11 -56 20 -52Z" transform="translate(225 632) scale(1.32)"/>
-        <path d="M0 -100 -20 -52 -11 -56 -29 -23 -15 -27 -35 0 -5 0 -5 12 5 12 5 0 35 0 15 -27 29 -23 11 -56 20 -52Z" transform="translate(704 692) scale(1.45)"/><path d="M0 -100 -20 -52 -11 -56 -29 -23 -15 -27 -35 0 -5 0 -5 12 5 12 5 0 35 0 15 -27 29 -23 11 -56 20 -52Z" transform="translate(751 702) scale(2.48)"/>
-      </g>
-      <g data-adim="3" data-giris="solma">
-        <g class="bp-home">
-          <path class="bp-fill-mid" d="M464 389Q574 357 737 373Q637 395 464 389Z"/>
-          <path class="bp-fill-snow" d="M532 276 607 208 679 285V375L532 383Z"/>
-          <path d="M607 208 691 225 742 299 679 285Z" fill="var(--z-isaret)"/>
-          <path class="bp-fill-ice" d="M679 285 742 299V364L679 375Z"/>
-          <path d="M674 247V195H703V279Z" fill="var(--z-isaret)"/>
-          <path d="M510 288 606 204 685 288" fill="none" stroke="var(--z-anlam)" stroke-width="17" stroke-linejoin="round"/>
-          <path class="bp-fill-ridge" d="M588 381V313H626V379Z"/>
-          <circle cx="617" cy="351" r="3" fill="var(--z-anlam)"/>
-          <g class="bp-stroke-ridge" fill="var(--z-anlam)" stroke-width="5"><path d="M543 317H570V348H543ZM641 315H665V345H641ZM700 313H726V342H700Z"/><circle cx="606" cy="271" r="17"/></g>
-          <path class="bp-stroke-ridge" stroke-width="4" d="M606 254V288M589 271H623M713 313V342M556 317V348M653 315V345"/>
-        </g>
-      </g>
-    </g>
-    <g transform="translate(326 696)">
-      <g data-cik="3" class="bp-purse">
-        <g transform="translate(-23 9) rotate(-14)"><g transform="scale(1.7)">
-        <circle r="45" fill="var(--z-isaret)" stroke="var(--z-anlam)" stroke-width="4"/>
-        <circle r="37" fill="var(--z-anlam)" stroke="var(--z-zemin)" stroke-opacity=".28" stroke-width="2"/>
-        <path d="M-7 -23V25Q18 25 19 2M-17 -4 7 -14M-17 7 7 -3" stroke="var(--z-zemin)" fill="none" stroke-width="7" stroke-linecap="round"/>
-      </g></g>
-        <g transform="translate(42 29) rotate(9)"><g transform="scale(1.45)">
-        <circle r="45" fill="var(--z-isaret)" stroke="var(--z-anlam)" stroke-width="4"/>
-        <circle r="37" fill="var(--z-anlam)" stroke="var(--z-zemin)" stroke-opacity=".28" stroke-width="2"/>
-        <path d="M-7 -23V25Q18 25 19 2M-17 -4 7 -14M-17 7 7 -3" stroke="var(--z-zemin)" fill="none" stroke-width="7" stroke-linecap="round"/>
-      </g></g>
-      </g>
-      <g data-adim="1" data-cik="2" data-giris="solma">
-        <g class="bp-lens" stroke-linecap="round">
-          <path d="M81 88 175 141" stroke="var(--z-zemin)" stroke-width="34"/><path class="bp-stroke-snow" d="M81 88 175 141" stroke-width="21"/>
-          <circle cx="0" cy="4" r="116" fill="none" stroke="var(--z-zemin)" stroke-width="24"/><circle cx="0" cy="4" r="116" fill="none" stroke="var(--z-guclu)" stroke-width="11"/>
-          <path d="M-92 -23Q-84 -58 -42 -79" fill="none" stroke="var(--z-guclu)" stroke-width="6"/>
-        </g>
-      </g>
-    </g>
-    <g class="bp-fly" opacity="0"><g>
-        <circle r="45" fill="var(--z-isaret)" stroke="var(--z-anlam)" stroke-width="4"/>
-        <circle r="37" fill="var(--z-anlam)" stroke="var(--z-zemin)" stroke-opacity=".28" stroke-width="2"/>
-        <path d="M-7 -23V25Q18 25 19 2M-17 -4 7 -14M-17 7 7 -3" stroke="var(--z-zemin)" fill="none" stroke-width="7" stroke-linecap="round"/>
-      </g></g>
-    <g class="bp-fly" opacity="0"><g>
-        <circle r="45" fill="var(--z-isaret)" stroke="var(--z-anlam)" stroke-width="4"/>
-        <circle r="37" fill="var(--z-anlam)" stroke="var(--z-zemin)" stroke-opacity=".28" stroke-width="2"/>
-        <path d="M-7 -23V25Q18 25 19 2M-17 -4 7 -14M-17 7 7 -3" stroke="var(--z-zemin)" fill="none" stroke-width="7" stroke-linecap="round"/>
-      </g></g>
-  </svg>
 </section>
-
 
 <section data-no="51" class="slayt d-ifade" data-sahne="B3" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Para" data-baslik="Para · Geri bildirim"></section>
 
-<section data-no="52" class="slayt d-ifade z23-hub" data-sahne="K4" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Mutluluk"><div class="z23-center"><div class="z23-map"><svg width="1920" height="1080" viewBox="-960 -540 1920 1080" aria-hidden="true"><path class="z23-circuit" pathLength="1" d="M-370 148 L-370 -148 L0 -300 L370 -148 L370 148 L0 300 Z"/><g transform="rotate(158.199)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(21.801)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(90.000)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g transform="rotate(-21.801)" class="z23-arm on"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-158.199)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-90.000)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g class="z23-crown"><circle r="121" class="z23-core"/><g transform="rotate(0)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(30)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(60)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(90)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(120)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(150)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(180)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(210)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(240)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(270)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(300)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(330)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g></g></svg><span class="z23-label" data-birles-merkez>Ana<br>Virüs</span><span class="z23-name l past" style="left:590px;top:688px"><span>İlişkiler</span></span><span class="z23-name r past" style="left:1330px;top:688px"><span>Başarı</span></span><span class="z23-name b past" style="left:960px;top:840px"><span>Para</span></span><span class="z23-name r on" data-adim="1" style="left:1330px;top:392px"><span>Mutluluk</span></span></div></div></section>
-
-<section data-no="53" class="slayt d-sema mb23 mb23-m" data-kaynak="yeni" data-zemin="gece" data-bolum="korku-iliski" data-sahne="M1" data-hareket="mbM1" data-gecis="akis" data-ag="yok" data-baslik="Mutluluk">
-  <h2 class="mb23-baslik">Mutlu olmak için mi yaşıyorsun, <span>mutsuz olmamak için mi?</span></h2>
-  <figure class="mb23-manzara">
-    <svg class="mb23-aksam" width="780" height="432" viewBox="0 0 780 432" role="img" aria-label="Göl kıyısında bankta oturan bir insan. Dağların arasından batan güneşe bakarken aklından kaygılar geçiyor.">
-      
-      <g class="mb23-ufuk">
-        <path fill="var(--z-kart)" d="M0 0H780V285H0Z"/>
-        <path fill="var(--z-ikincil)" class="mb23-ton24" d="M0 0H780V285H0Z"/>
-        <path fill="var(--z-ikincil)" class="mb23-ton26" d="M0 95Q202 68 383 98T780 83V285H0Z"/>
-        <path fill="var(--z-metin)" class="mb23-ton18" d="M0 149C289 123 468 175 780 124V285H0Z"/>
-        <path fill="var(--z-anlam)" class="mb23-ton32" d="M0 186Q400 155 780 184V285H0Z"/>
-        <g class="mb23-gunes">
-          <circle cx="603" cy="202" r="107" fill="var(--z-anlam)" class="mb23-ton14"/>
-          <circle cx="603" cy="202" r="83" fill="var(--z-anlam)" class="mb23-ton26"/>
-          <circle cx="603" cy="202" r="61" fill="var(--z-metin)"/>
-          <circle cx="603" cy="202" r="58" fill="var(--z-anlam)" class="mb23-ton48"/>
-        </g>
-        <g fill="none" stroke="var(--z-guclu)" stroke-linecap="round" class="mb23-ton45">
-          <path stroke-width="4" d="M482 178h66m-36-11h76m38 48h101m-64-10h94"/>
-          <path stroke-width="2" d="M568 183h36m-25-59h102m-39-7h66"/>
-        </g>
-        <g class="mb23-kuslar" stroke="var(--z-kart)" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3.5">
-          <path d="M582 79q13-3 20 7 6-12 17-14M636 68q10 0 15 6 3-8 13-10M655 93q8-2 14 4 4-7 11-8"/>
-        </g>
-        <path fill="var(--z-kart)" class="mb23-ton45" d="M0 288V231l98-55 101 63 57-23 47 16 138-58 87 53 28-9 58 24 75-50 90 34v62Z"/>
-        <path fill="var(--z-kart)" class="mb23-ton76" d="M0 212l111-31 122 63 72 8 84-39 63 15 42-3 107 40 62-29 50-11 66-48v110H0Z"/>
-        <path fill="var(--z-zemin)" class="mb23-ton84" d="M0 221q87-12 158 23 33 15 84 2l87 15q59-11 121-8l126 19h45l104-23 54-27v76H0Z"/>
-        <path d="M0 276H780V405H0Z" fill="var(--z-sonuk)"/>
-        <path fill="var(--z-anlam)" class="mb23-ton54" d="M0 276H780V292C555 306 262 285 0 296Z"/>
-        <path fill="var(--z-kart)" class="mb23-ton32" d="M0 302Q470 336 780 306V405H0Z"/>
-        <path fill="var(--z-kart)" class="mb23-ton32" d="M0 329C190 322 598 360 780 320V405H0Z"/>
-        <g class="mb23-yansima" fill="none" stroke="var(--z-guclu)" stroke-linecap="round">
-          <path stroke-width="4" d="M545 277h118m-97 7h67m-87 8h77m-40 10h56m-86 11h63m-22 9h39m-54 11h20"/>
-          <path stroke-width="2" class="mb23-ton7" d="M462 287h65m138-1h34m-69 10h42m-160 11h51m88 5h66m-3 15h41m-218 8h32M18 290h172m-143 41h50"/>
-        </g>
-        <g fill="var(--z-zemin)">
-          <path d="M0 276q94-6 142 32l118 26q142-4 201 27l163 6q75-15 156-50v108H0Z"/>
-          <g   transform="translate(45 312) scale(1.48)"><path d="M0 0v-98L-13-62l7-2-14 24 10-4-18 27 18-6-21 17 28-4V0h6v-10l28 4-21-17 18 6-18-27 10 4L6-64l7 2L0-98Z"/></g><g   transform="translate(94 320) scale(.91)"><path d="M0 0v-98L-13-62l7-2-14 24 10-4-18 27 18-6-21 17 28-4V0h6v-10l28 4-21-17 18 6-18-27 10 4L6-64l7 2L0-98Z"/></g>
-          <g   transform="translate(121 326) scale(.61)"><path d="M0 0v-98L-13-62l7-2-14 24 10-4-18 27 18-6-21 17 28-4V0h6v-10l28 4-21-17 18 6-18-27 10 4L6-64l7 2L0-98Z"/></g><g   transform="translate(722 352) scale(.77)"><path d="M0 0v-98L-13-62l7-2-14 24 10-4-18 27 18-6-21 17 28-4V0h6v-10l28 4-21-17 18 6-18-27 10 4L6-64l7 2L0-98Z"/></g>
-          <g   transform="translate(759 353) scale(1.19)"><path d="M0 0v-98L-13-62l7-2-14 24 10-4-18 27 18-6-21 17 28-4V0h6v-10l28 4-21-17 18 6-18-27 10 4L6-64l7 2L0-98Z"/></g>
-        </g>
-        <path fill="var(--z-kart)" d="M0 360q172-40 370 4t410-9v72H0Z"/>
-        <path fill="var(--z-zemin)" d="M0 384q116-22 270-9t311 6 199 14v36H0Z"/>
-        <g stroke="var(--z-ikincil)" stroke-width="3" fill="none" stroke-linecap="round" class="mb23-ton75">
-          <path d="M92 363l-11-12m16 11-4-21m7 22 8-13m439 37 9-16m-14 14-3-29m-3 30-9-14m137 0 10-12m-14 11-1-17"/>
-        </g>
-        <g stroke="var(--z-ikincil)" stroke-width="8" stroke-linecap="round" fill="none">
-          <path d="M186 294l14 109m213-109-9 109M192 350h250l11 50"/>
-        </g>
-        <path d="M163 350H464" stroke="var(--z-anlam)" stroke-width="10" stroke-linecap="round"/>
-        <g class="mb23-kisi">
-          <path fill="var(--z-kart)" stroke="var(--z-sonuk)" stroke-width="3" d="M294 338q25-11 58-7l56 8q23 4 23 22l9 37h-24l-14-36-92-8Z"/>
-          <path fill="var(--z-kart)" d="M306 248l5 19q-28 2-34 23l-10 46 67 10 6-46 20 22 29 8 6-12-26-12q-12-36-32-43l-3-19Z"/>
-          <path fill="var(--z-anlam)" d="M313 251l3 13q13 7 23-2l-3-11q11 2 13-4l2-9 5-1-6-12q-5-24-28-19l-16 25Z"/>
-          <path fill="var(--z-zemin)" stroke="var(--z-ikincil)" stroke-width="1.7" d="M346 220q-11 1-16 11l-6-2-2 7 5 6-7 12-11-2q-17-14-12-32 1-11 15-15 19-10 30 0 11 5 4 15Z"/>
-          <path fill="none" stroke="var(--z-guclu)" stroke-width="3" class="mb23-ton77" d="M304 266q17 12 39-2m0 17 13 29 26 13"/>
-          <path fill="var(--z-anlam)" d="M385 316l13 6 7 7-7 4-16-6Z"/>
-          <path fill="var(--z-ikincil)" d="M413 394q17 4 26-1l15 7 5 6h-44Z"/>
-        </g>
-        <path d="M158 300h277m-277 20h277m-274 17h274" stroke="var(--z-isaret)" stroke-width="12" stroke-linecap="round"/>
-        <path d="M160 295h272m-272 20h272m-272 17h272" stroke="var(--z-metin)" class="mb23-ton67" stroke-width="2" stroke-linecap="round"/>
-      </g>
-      <g class="mb23-dusunce" data-adim="1" fill="var(--z-zemin)" stroke="var(--z-cizgi-guclu)" stroke-width="2.5">
-        <circle cx="302" cy="193" r="5"/><circle cx="286" cy="180" r="9"/>
-        <path d="M68 157C8 159-12 91 30 64 22 24 79-6 128 15Q180-5 245 14 313-7 372 18 460-1 485 44 559 45 551 100 543 152 476 144 436 178 370 158 314 181 253 159 185 180 148 158 112 176 68 157Z"/>
-      </g>
-    </svg>
-    <div class="mb23-ses">
-      <p data-adim="1">Ya sevilmezsem?</p>
-      <p data-adim="2">Ya işler ters giderse?</p>
-      <p data-adim="3">Ya gelecekte...</p>
-    </div>
-    <figcaption data-adim="4">Gelecekte mutsuz olmamak için <br><b>bugünkü mutluluğundan</b> vazgeçiyorsun.</figcaption>
-  </figure>
-  <div class="mb23-kaygilar">
-    <div class="mb23-neden" data-adim="1">
-      <p>Herkesi memnun etmek, hayır diyememek</p>
-      <svg viewBox="0 0 44 44" aria-hidden="true"><path class="mb23-ok" pathLength="1" d="M22 3v37m-15-15 15 15 15-15"/></svg>
-      <p class="mb23-duygu">Sevilmeme ve kabul görmeme korkusu</p>
-    </div>
-    <div class="mb23-neden" data-adim="2">
-      <p>Mükemmeliyetçilik</p>
-      <svg viewBox="0 0 44 44" aria-hidden="true"><path class="mb23-ok" pathLength="1" d="M22 3v37m-15-15 15 15 15-15"/></svg>
-      <p class="mb23-duygu">Kontrolü kaybetme korkusu</p>
-    </div>
-    <div class="mb23-neden" data-adim="3">
-      <p>Anda yaşayamamak</p>
-      <svg viewBox="0 0 44 44" aria-hidden="true"><path class="mb23-ok" pathLength="1" d="M22 3v37m-15-15 15 15 15-15"/></svg>
-      <p class="mb23-duygu">Gelecek kaygısı</p>
-    </div>
-  </div>
-  <div class="mb23-kapanis" data-adim="4">
-    <p>Gelecekte mutsuz olmamak için bugün kendi mutsuzluğunu var ediyor olabilir misin?</p>
-    <p class="mb23-vurgu" data-adim="5">KAYGI, ENDİŞE VE KORKULARIN!</p>
-  </div>
+<section data-no="52" class="slayt d-ifade k24" data-sahne="K4" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Mutluluk" data-hareket="k24-kol">
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point was down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b><span class="k24-name">Para</span></div><div class="k24-point is up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-25 11 H25 M-15 11 A15 15 0 0 1 15 11 M0 -14 V-24 M-18 -7 L-25 -14 M18 -7 L25 -14 M-11 20 H11"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Mutluluk</span></div><div class="k24-point future up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-pairs c3"><div class="k24-row slim">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Herkesi memnun etmek, hayır diyememek</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Sevilmeme ve kabul görmeme korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Mükemmeliyetçilik</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Kontrolü kaybetme korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Anda yaşayamamak</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Gelecek kaygısı</span></p>
+   </div></div>
 </section>
 
+<section data-no="53" data-k24-arsiv class="slayt d-sema" data-gizli data-kaynak="40" data-bolum="korku-iliski" data-zemin="gece" data-ag="yok">
+  <figure class="tam-gorsel foto--vinyet"><img data-zk-src="medya/b03/s040-puzzle-v3.jpg" alt="Birbirinden uzaklaşan iki silüet; aralarında altın kıvılcım izi" data-goruntu="kenburns" data-kenburns-olcek="1.05" data-kenburns-sure="14000" data-odak="50% 55%"></figure>
+  <div class="b03-s40">
+    <h2 class="t-okuma" data-kinetik>Sevgi değil, ihtiyaç üzerine kurulan ilişkiler;</h2>
+    <p class="t-alt" data-adim="1" data-acilis="yuksel">Zamanla <b class="kalem-alti">koşullu ve bağımlı</b> ilişkilere dönüşür.</p>
+    <div class="b03-ihtiyac">
+      <p class="t-alt" data-adim="2" data-acilis="yuksel">Güvenlik</p><p class="t-alt" data-adim="3" data-acilis="yuksel">Değer</p><p class="t-alt" data-adim="4" data-acilis="yuksel">Konfor</p><p class="t-alt" data-adim="5" data-acilis="yuksel">Gelecek</p>
+    </div>
+  </div>
+</section>
 
 <section data-no="54" class="slayt d-ifade" data-sahne="B4" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Mutluluk" data-baslik="Mutluluk · Geri bildirim"></section>
 
-<section data-no="55" class="slayt d-ifade z23-hub" data-sahne="K5" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Bağımlılıklar"><div class="z23-center"><div class="z23-map"><svg width="1920" height="1080" viewBox="-960 -540 1920 1080" aria-hidden="true"><path class="z23-circuit" pathLength="1" d="M-370 148 L-370 -148 L0 -300 L370 -148 L370 148 L0 300 Z"/><g transform="rotate(158.199)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(21.801)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(90.000)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g transform="rotate(-21.801)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-158.199)" class="z23-arm on"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-90.000)" class="z23-arm off"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g class="z23-crown"><circle r="121" class="z23-core"/><g transform="rotate(0)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(30)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(60)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(90)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(120)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(150)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(180)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(210)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(240)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(270)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(300)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(330)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g></g></svg><span class="z23-label" data-birles-merkez>Ana<br>Virüs</span><span class="z23-name l past" style="left:590px;top:688px"><span>İlişkiler</span></span><span class="z23-name r past" style="left:1330px;top:688px"><span>Başarı</span></span><span class="z23-name b past" style="left:960px;top:840px"><span>Para</span></span><span class="z23-name r past" style="left:1330px;top:392px"><span>Mutluluk</span></span><span class="z23-name l on" data-adim="1" style="left:590px;top:392px"><span>Bağımlılıklar</span></span></div></div></section>
-
-<section data-no="56" class="slayt d-sema mb23 mb23-d" data-kaynak="yeni" data-zemin="gece" data-bolum="korku-iliski" data-sahne="D1" data-hareket="mbD1" data-gecis="akis" data-ag="yok" data-baslik="Bağımlılık">
-  <h2 class="mb23-baslik">Bağımlılık bir neden mi, <span>yoksa bir sonuç mu?</span></h2>
-  <div class="mb23-dortlu">
-    <svg class="mb23-omuz" viewBox="0 0 1728 514" width="1728" height="514" role="img" aria-label="Dört ok bir insanın göğsündeki eksik yapboz parçasını gösteriyor.">
-      
-      <g stroke="var(--z-cizgi-guclu)" stroke-width="3">
-        <circle cx="864" cy="68" r="63" fill="var(--z-ikincil)"/>
-        <path d="M668 496L633 264Q627 199 691 163Q725 143 806 138Q864 134 922 138Q1003 143 1037 163Q1101 199 1095 264L1060 496Z" fill="var(--z-kart)"/>
-        <path d="M668 496L633 264Q627 199 691 163Q725 143 806 138Q864 134 922 138Q1003 143 1037 163Q1101 199 1095 264L1060 496Z" fill="var(--z-sonuk)" class="mb23-ton36"/>
-        <path d="M638 241Q647 183 719 155Q793 134 885 139Q721 163 693 273L670 461Z" fill="var(--z-ikincil)" stroke="none" class="mb23-ton18"/>
-      </g>
-      <g fill="none" stroke="var(--z-zemin)" class="mb23-ton34" stroke-width="4">
-        <path d="M673 329q9 45 25 67l1 100m356-167q-9 45-25 67l-1 100"/>
-      </g>
-      <g   fill="var(--z-zemin)" stroke="var(--z-zemin)" stroke-width="9"><path d="M785 211H841C847 211 847 207 843 200C829 176 845 161 864 161S899 176 885 200C881 207 881 211 887 211H943V261C943 267 947 267 954 263C978 249 994 265 994 284S978 319 954 305C947 301 943 301 943 307V357H887C881 357 881 361 885 368C899 392 883 407 864 407S829 392 843 368C847 361 847 357 841 357H785V307C785 301 781 301 774 305C750 319 734 303 734 284S750 249 774 263C781 267 785 267 785 261Z"/></g>
-      <g  class="mb23-eksik"  fill="none" stroke="var(--z-anlam)" stroke-linecap="round" stroke-dasharray="8 10" stroke-width="4"><path d="M785 211H841C847 211 847 207 843 200C829 176 845 161 864 161S899 176 885 200C881 207 881 211 887 211H943V261C943 267 947 267 954 263C978 249 994 265 994 284S978 319 954 305C947 301 943 301 943 307V357H887C881 357 881 361 885 368C899 392 883 407 864 407S829 392 843 368C847 361 847 357 841 357H785V307C785 301 781 301 774 305C750 319 734 303 734 284S750 249 774 263C781 267 785 267 785 261Z"/></g>
-      <g class="mb23-bag" data-adim="1">
-        <path class="mb23-ok" pathLength="1" d="M484 112Q589 113 642 173T744 250"/>
-        <path class="mb23-uc" d="M714 257l30-7-14-28"/>
-      </g>
-      <g class="mb23-bag" data-adim="2">
-        <path class="mb23-ok" pathLength="1" d="M484 375Q588 382 659 351T737 316"/>
-        <path class="mb23-uc" d="M707 312l30 4-13 28"/>
-      </g>
-      <g class="mb23-bag" data-adim="3">
-        <path class="mb23-ok" pathLength="1" d="M1234 112Q1139 113 1086 173T984 250"/>
-        <path class="mb23-uc" d="M1014 257l-30-7 14-28"/>
-      </g>
-      <g class="mb23-bag" data-adim="4">
-        <path class="mb23-ok" pathLength="1" d="M1234 375Q1140 382 1069 351T991 316"/>
-        <path class="mb23-uc" d="M1021 312l-30 4 13 28"/>
-      </g>
-    </svg>
-    <p class="mb23-bosluk">İçindeki boşluk</p>
-    <div class="mb23-ornek mb23-yemek" data-adim="1">
-      <svg viewBox="0 0 156 156" aria-hidden="true">
-        <g class="mb23-ust">
-          <path fill="var(--z-anlam)" d="M10 65C10 34 39 13 78 13S146 34 146 65Z"/>
-          <path fill="none" stroke="var(--z-metin)" stroke-width="4" stroke-linecap="round" d="M35 45l6-5m8-10 6-2m19 7 5-4m14-4 5 3m10 13 5 2m-54 6 4-3m59 0 5 3"/>
-        </g>
-        <path stroke="var(--z-ikincil)" stroke-width="10" fill="none" stroke-linecap="round" d="M9 76q10-8 20 0t20 0 20 0 20 0 20 0 20 0 18-1"/>
-        <rect x="8" y="88" width="140" height="22" rx="11" fill="var(--z-isaret)"/>
-        <path d="M16 85h123l-14 7-18 11-15-10H37Z" fill="var(--z-metin)"/>
-        <path d="M11 117h134q-3 26-29 26H40q-26 0-29-26Z" fill="var(--z-anlam)"/>
-      </svg>
-      <p>Yemek<span class="mb23-duygu">Mutluluk</span></p>
-    </div>
-    <div class="mb23-ornek mb23-sigara" data-adim="2">
-      <svg viewBox="0 0 156 156" aria-hidden="true">
-        <g class="mb23-duman" stroke="var(--z-cizgi-guclu)" stroke-linecap="round" fill="none">
-          <path d="M136 83C155 59 86 45 121 16" stroke-width="5"/>
-          <path d="M146 70C152 52 124 44 136 28" stroke-width="3"/>
-        </g>
-        <path d="M10 94h125v26H10Z" fill="var(--z-metin)"/>
-        <path d="M6 94h42v26H6ZM135 94h10v26h-10Z" fill="var(--z-anlam)"/>
-        <path d="M55 94v26" stroke="var(--z-isaret)" stroke-width="3"/>
-        <path d="M146 95l4 7-4 5 4 6-4 6" fill="none" stroke="var(--z-ikincil)" stroke-width="4"/>
-      </svg>
-      <p>Sigara<span class="mb23-duygu">Rahatlama</span></p>
-    </div>
-    <div class="mb23-ornek mb23-alisveris" data-adim="3">
-      <svg viewBox="0 0 156 156" aria-hidden="true">
-        <path d="M22 45h108l16 98H9Z" fill="var(--z-anlam)"/>
-        <path d="M128 45l18 98h-26Z" fill="var(--z-isaret)"/>
-        <g class="mb23-sap" fill="none" stroke="var(--z-metin)" stroke-width="7" stroke-linecap="round">
-          <path d="M46 60V39a28 28 0 0 1 56 0v21"/>
-        </g>
-        <path d="M44 60h5m51 0h5" stroke="var(--z-kart)" stroke-linecap="round" stroke-width="8"/>
-      </svg>
-      <p>Alışveriş<span class="mb23-duygu">İyi hissetmek</span></p>
-    </div>
-    <div class="mb23-ornek mb23-sosyal" data-adim="4">
-      <svg viewBox="0 0 156 156" aria-hidden="true">
-        <rect x="28" y="7" width="97" height="143" rx="16" fill="var(--z-kart)" stroke="var(--z-metin)" stroke-width="5"/>
-        <path d="M64 18h24m-27 120h31" stroke="var(--z-metin)" stroke-linecap="round" stroke-width="4"/>
-        <rect x="41" y="32" width="70" height="37" rx="6" fill="var(--z-sonuk)"/>
-        <path d="M44 83h62m-62 11h47m-47 19h62m-62 11h47" stroke="var(--z-ikincil)" stroke-linecap="round" stroke-width="5"/>
-        <g class="mb23-kalp">
-          <path d="M91 24q0-9 9-9h40q9 0 9 9v27q0 9-9 9h-18l-13 12V60h-9q-9 0-9-9Z" fill="var(--z-anlam)"/>
-          <path d="M120 51C99 39 104 23 114 26q4 1 6 5 3-5 8-5 15 3-8 25Z" fill="var(--z-zemin)"/>
-        </g>
-      </svg>
-      <p>Sosyal medya<span class="mb23-duygu">Kaçış</span></p>
-    </div>
-  </div>
-  <p class="mb23-ihtiyac" data-adim="4">İhtiyaç duyduğun duyguları dışarıdan karşılamaya çalışıyorsun.</p>
-  <div class="mb23-kapanis" data-adim="5">
-    <p>Gerçekten bunları mı istiyorsun, yoksa hissetmek istemediğin duygulardan mı kaçıyorsun?</p>
-    <p class="mb23-vurgu" data-adim="6">İçindeki boşlukla yüzleşme korkusu</p>
-  </div>
+<section data-no="55" class="slayt d-ifade k24" data-sahne="K5" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Bağımlılıklar" data-hareket="k24-kol">
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point was down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b><span class="k24-name">Para</span></div><div class="k24-point was up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b><span class="k24-name">Mutluluk</span></div><div class="k24-point is up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-22 -19 H-6 A7 7 0 1 1 6 -19 H21 V-5 A7 7 0 1 0 21 7 V22 H5 A7 7 0 1 0 -7 22 H-22 V6 A7 7 0 1 1 -22 -6Z"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Bağımlılıklar</span></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-pairs c4"><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Yemek</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Mutluluk</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Sigara</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Rahatlama</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Alışveriş</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>İyi hissetmek</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Sosyal medya</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Kaçış</span></p>
+   </div><p class="k24-end" data-adim="2" data-acilis="solma">İçindeki boşlukla yüzleşme korkusu</p></div>
 </section>
 
+<section data-no="56" data-k24-arsiv class="slayt d-liste" data-gizli data-kaynak="40+" data-bolum="korku-iliski" data-zemin="kagit" data-ag="sessiz" data-baslik="Problem ilişki değil">
+  <div class="b03-akis">
+    <p class="t-okuma" data-adim="0" data-acilis="yuksel">Bu yüzden, birçok insan</p>
+    <ol class="liste liste--omurga">
+      <li class="t-alt" data-adim="1" data-acilis="sol">İlişki devam ederken de mutsuzdur.</li>
+      <li class="t-alt" data-adim="2" data-acilis="sol">İlişki bittiğinde de mutsuzdur.</li>
+    </ol>
+    <p class="t-buyuk" data-adim="3" data-acilis="yuksel">Çünkü problem ilişkinin kendisi değildir.</p>
+  </div>
+  <svg class="kf-sahne b03-iki" viewBox="1300 600 524 352" width="524" height="352" style="left:1300px;top:600px;width:524px;height:352px" aria-hidden="true" focusable="false" data-ag-kacin><g data-adim="1"><g class="kf kf-k47"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1414.9 786L1413.2 858L1412.5 930l-13.5 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1445.1 786L1446.8 858L1447.5 930l13.5 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1399.4 694.5C1399.4 715.5 1403 727.5 1406 751.5C1406 766.5 1396.4 769.5 1396.4 787.5Q1430 795 1463.6 787.5C1463.6 769.5 1454 766.5 1454 751.5C1457 727.5 1460.6 715.5 1460.6 694.5C1460.6 685.5 1452 680.1 1439.2 679.5Q1430 677.1 1420.8 679.5C1408 680.1 1399.4 685.5 1399.4 694.5Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1430 671.8V678.9"/></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1403.9 693L1388.9 750"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1388.9 750L1385.9 795"/></g></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1456.1 693L1471.1 750"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1471.1 750L1474.1 795"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1405.1 672.8C1401 655.5 1401 624.9 1430 626.1C1459 624.9 1459 655.5 1454.9 672.8"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1430 631a20.4 20.4 0 1 1 0 40.8a20.4 20.4 0 1 1 0 -40.8"/></g></g></g><g class="kf kf-e47"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1676.8 786L1675.3 858L1674.7 930l-13.5 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1703.2 786L1704.7 858L1705.3 930l13.5 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1652.5 694.5C1652.5 715.5 1657.6 727.5 1660.6 751.5C1660.6 766.5 1660.6 769.5 1660.6 787.5Q1690 795 1719.4 787.5C1719.4 769.5 1719.4 766.5 1719.4 751.5C1722.4 727.5 1727.5 715.5 1727.5 694.5C1727.5 685.5 1717 680.1 1701.2 679.5Q1690 677.1 1678.8 679.5C1663 680.1 1652.5 685.5 1652.5 694.5Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1690 671.8V678.9"/></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1657 693L1642 750"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1642 750L1639 795"/></g></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1723 693L1738 750"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1738 750L1741 795"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1690 631a20.4 20.4 0 1 1 0 40.8a20.4 20.4 0 1 1 0 -40.8"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1669 650.4C1667.6 624.9 1712.4 623.7 1711.2 649C1701.2 638.8 1681.8 637.1 1669 650.4Z"/></g></g></g></g><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" data-adim="2" d="M1488.1 795H1504.1M1518.1 795H1534.1M1548.1 795H1564.1M1578.1 795H1594.1M1608.1 795H1624.1"/></svg>
+</section>
 
 <section data-no="57" class="slayt d-ifade" data-sahne="B5" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Bağımlılıklar" data-baslik="Bağımlılıklar · Geri bildirim"></section>
 
-<section data-no="58" class="slayt d-ifade z23-hub" data-sahne="K6" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Sağlık"><div class="z23-center"><div class="z23-map"><svg width="1920" height="1080" viewBox="-960 -540 1920 1080" aria-hidden="true"><path class="z23-circuit" pathLength="1" d="M-370 148 L-370 -148 L0 -300 L370 -148 L370 148 L0 300 Z"/><g transform="rotate(158.199)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(21.801)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(90.000)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g transform="rotate(-21.801)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-158.199)" class="z23-arm past"><path class="z23-stem" pathLength="1" d="M180 0 H380.5"/><path class="z23-chevron" d="M364.5 -9 L379.5 0 L364.5 9"/><circle class="z23-dot" cx="398.5" r="10"/><circle class="z23-echo" cx="398.5" r="23"/></g><g transform="rotate(-90.000)" class="z23-arm on"><path class="z23-stem" pathLength="1" d="M180 0 H282.0"/><path class="z23-chevron" d="M266.0 -9 L281.0 0 L266.0 9"/><circle class="z23-dot" cx="300.0" r="10"/><circle class="z23-echo" cx="300.0" r="23"/></g><g class="z23-crown"><circle r="121" class="z23-core"/><g transform="rotate(0)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(30)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(60)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(90)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(120)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(150)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(180)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(210)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(240)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(270)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(300)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g><g transform="rotate(330)"><path d="M 0 -123 V -152"/><circle cy="-158" r="8" class="z23-tip"/></g></g></svg><span class="z23-label" data-birles-merkez>Ana<br>Virüs</span><span class="z23-name l past" style="left:590px;top:688px"><span>İlişkiler</span></span><span class="z23-name r past" style="left:1330px;top:688px"><span>Başarı</span></span><span class="z23-name b past" style="left:960px;top:840px"><span>Para</span></span><span class="z23-name r past" style="left:1330px;top:392px"><span>Mutluluk</span></span><span class="z23-name l past" style="left:590px;top:392px"><span>Bağımlılıklar</span></span><span class="z23-name t on" data-adim="1" style="left:960px;top:240px"><span>Sağlık</span></span></div></div></section>
-
-
+<section data-no="58" class="slayt d-ifade k24" data-sahne="K6" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Sağlık" data-hareket="k24-kol">
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point was down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b><span class="k24-name">Para</span></div><div class="k24-point was up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b><span class="k24-name">Mutluluk</span></div><div class="k24-point was up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b><span class="k24-name">Bağımlılıklar</span></div><div class="k24-point is up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-30 0 H-15 L-7 -19 L3 19 L12 -8 L17 0 H30"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Sağlık</span></div></div>
+ <div class="k24-pairs c4"><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Sürekli bedeni kontrol etmek</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Hastalanma korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Belirtileri felaketleştirmek</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Ölüm korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Takıntılı düşünce ve davranışlar</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Tehlikeyi engelleyememe korkusu</span></p>
+   </div><div class="k24-row">
+    <p class="k24-cause" data-adim="1" data-acilis="solma">Panik atak, anksiyete</p>
+    <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Ölüm ve kontrolü kaybetme korkusu</span></p>
+   </div></div>
+</section>
 
 <section data-no="59" class="slayt d-ifade" data-sahne="B6" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Sağlık" data-baslik="Sağlık · Geri bildirim"></section>
 
-<section data-no="60" class="slayt d-ifade z23-alarm" data-bolum="korku-iliski" data-kaynak="yeni" data-zemin="gece" data-ag="sessiz" data-sahne="S6" data-baslik="Panik atak ve anksiyete">
- <div class="z23-health"><h2 class="t-baslik">Zihnindeki kaygılar ve korkular<br>fiziksel bedenini nasıl etkiliyor?</h2>
- <svg width="1728" height="216" viewBox="0 0 1728 216" aria-hidden="true"><path class="z23-lifeline" pathLength="1" d="M0 111 H184 q22 0 40 -14 t40 14 h55 l18 -28 l20 48 l23 -70 l16 50 h88 q24 0 51 -24 t57 24 h60 l19 -34 l23 109 l24 -167 l27 98 l17 -6 h102 q28 0 58 -22 t58 22 h46 l21 -30 l23 58 l17 -96 l22 68 h185 q15 -1 31 -13 t40 13 H1728"/></svg>
- <p class="t-ekran" data-adim="1"><span class="kalem-alti">Panik atak</span> ve anksiyete</p></div></section>
+<section data-no="60" data-k24-arsiv class="slayt d-liste b03-gercek" data-gizli data-kaynak="40+" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-ortam="kod" data-ortam-bitir="2" data-baslik="Gerçek problem">
+  <figure class="b03-aile" data-adim="2" data-acilis="solma"><img data-zk-src="medya/foto/aile-y08-yari.jpg" alt="Burak Hoca ailesi ve dostlarıyla dış mekanda, güneşli bir günde yan yana gülümsüyor"></figure>
+  <div class="b03-akis">
+    <p class="t-alt"><b>Gerçek problem;</b></p>
+    <p class="t-baslik" data-adim="1" data-acilis="yuksel">Kendi değerini, güvenini, mutluluğunu başka bir insana teslim etmek.</p>
+    <p class="t-baslik" data-adim="2" data-acilis="yuksel"><b class="kalem-alti">İnsan ilişkide kendi mutsuzluğunu kendisi var ediyor olabilir mi?</b></p>
+  </div>
+</section>
 
 <section data-no="61" class="slayt d-iki" data-gizli data-kaynak="41" data-bolum="korku-iliski" data-zemin="kagit" data-ag="kapali" data-hareket="s49">
   <h2 class="baslik t-baslik baslik--dar" data-kinetik data-tasi="b03-hikaye">Farklı insanlar, aynı hikaye.</h2>
@@ -6821,115 +6373,6 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
     </ol>
   </div>
 </section>
-
-<section data-no="171" class="slayt d-iki" data-gizli data-kaynak="34" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Kurban rolü ve gerçeklik" data-hareket="s39">
-    <div class="b03-sol geri" data-isaret="2">
-    <div><h3 class="t-baslik"><span class="kalem" data-isaret="2" data-tasi="kurban-rolu">Kurban Rolü</span></h3></div>
-    <figure class="b03-erir foto--vinyet b03-miknatis" data-adim="1" data-acilis="yuksel"><img data-zk-src="medya/b03/s034-miknatis-v3.jpg" alt="Dev bir mıknatıs ve ona doğru savrulan insan silüetleri"></figure>
-    <p class="t-taban b03-soz" data-adim="1" data-acilis="yuksel" style="--sira:1">“Neden hep aynı insanlar beni buluyor?”</p>
-  </div>
-  <div class="yari yari--sag" data-zemin="kagit" data-adim="2" data-acilis="perde-sag">
-    <div class="dikis" data-acilis="dik" style="--gecikme:100ms"></div>
-    <div><h3 class="t-baslik">Gerçeklik</h3></div>
-    <figure class="foto foto--vinyet b03-resim" data-adim="3" data-acilis="yuksel"><img data-zk-src="medya/b03/s034-yapboz-dogal.png" alt="Yapbozun boşluğuna parça yerleştiren el"></figure>
-    <p class="t-okuma" data-adim="3" data-acilis="yuksel" style="--sira:1">Kimse seni bulmuyor. … <b class="kalem-alti">tercih ediyorsun.</b></p>
-  </div>
-</section>
-
-<section data-no="172" class="slayt d-sema" data-gizli data-kaynak="35" data-bolum="korku-iliski" data-zemin="kagit" data-ag="sessiz">
-  <h2 class="baslik t-baslik baslik--dar" data-kinetik>İlişkilerindeki yaşadığın her türlü sorun, senin kendinle kurduğun ilişkiyle başlar.</h2>
-  <div class="sema-alan">
-    <svg class="sema sema-bosluk" viewBox="0 0 750 520" role="img" aria-label="Kendi içindeki üç boşluk ve dışarıdan doldurma çabası"><circle class="s-kenar" pathLength="1" data-adim="1" data-acilis="ciz" data-ciz-sure="560" cx="260" cy="260" r="260"/><circle class="s-dugum" data-adim="1" data-giris="olcek" style="--gecikme:300ms" cx="138" cy="138" r="14"/><text class="s-etiket t-okuma" data-adim="1" data-acilis="solma" style="--gecikme:360ms" x="172" y="157" text-anchor="start">Özgüven</text><circle class="s-dugum" data-adim="1" data-giris="olcek" style="--gecikme:300ms" cx="138" cy="260" r="14"/><text class="s-etiket t-okuma" data-adim="1" data-acilis="solma" style="--gecikme:360ms" x="172" y="279" text-anchor="start">Özsevgi</text><circle class="s-dugum" data-adim="1" data-giris="olcek" style="--gecikme:300ms" cx="138" cy="382" r="14"/><text class="s-etiket t-okuma" data-adim="1" data-acilis="solma" style="--gecikme:360ms" x="172" y="401" text-anchor="start">Özdeğer</text><circle class="s-kenar" pathLength="1" data-adim="2" data-acilis="ciz" data-ciz-sure="560" cx="680" cy="260" r="70"/><line class="s-kenar" pathLength="1" data-adim="2" data-acilis="ciz" data-ciz-sure="400" style="--gecikme:160ms" x1="644" y1="200" x2="505" y2="200"/><line class="s-kenar" pathLength="1" data-adim="2" data-acilis="ciz" data-ciz-sure="400" style="--gecikme:160ms" x1="610" y1="260" x2="512" y2="260"/><line class="s-kenar" pathLength="1" data-adim="2" data-acilis="ciz" data-ciz-sure="400" style="--gecikme:160ms" x1="644" y1="320" x2="505" y2="320"/></svg>
-    <div class="sema-metin">
-      <div data-adim="2" data-acilis="yuksel"><p class="t-okuma"><b>Dışarıdan telafi</b></p></div>
-    </div>
-    <p class="t-okuma b03-kapanis" data-adim="3"><span class="bant">bağımlı ve koşullu ilişkiler</span></p>
-  </div>
-</section>
-
-<section data-no="173" class="slayt d-soru" data-gizli data-kaynak="36" data-bolum="korku-iliski" data-zemin="gece" data-ag="kapali"
-  data-hareket="s41">
-  <figure class="tam-gorsel tam-gorsel--sag foto--vinyet"><img data-zk-src="medya/b03/s036-pusula-temiz.jpg" alt="Göğsünde ışık taşıyan profilden bir kadın" data-goruntu="kenburns" data-kenburns-olcek="1.04" data-kenburns-sure="12000" data-odak="60% 45%"></figure>
-  <div class="soru">
-    <h2 class="t-buyuk" data-kinetik style="--gecikme:900ms">Gerçek Dönüşüm</h2>
-    <p class="t-alt" data-adim="1" data-acilis="yuksel"><b class="kalem-alti">Aslında pusulanın kendisi sensin!</b></p>
-  </div>
-</section>
-
-<section data-no="174" class="slayt d-video d-video--yan" data-gizli data-kaynak="37" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Tanıklık videosu: eşiyle ilişkisi">
-  <div class="video-kap video-kap--dikey cerceve">
-    <video src="medya/video/s037-esi-iliskisi.mp4" data-zk-poster="medya/b03/s037-poster.jpg" preload="none" data-zk-preload="metadata" playsinline data-adim-oynat="1"></video>
-    <span class="oynat" aria-hidden="true"></span>
-  </div>
-  <div class="video-metin" data-adim="1" data-acilis="sag">
-    <p class="t-baslik">“Bana gülüşümü geri verdiniz!”</p>
-    <p class="t-taban">Katılımcı</p>
-  </div>
-</section>
-
-<section data-no="175" class="slayt d-eski" data-gizli data-zemin="gece" data-kaynak="38" data-bolum="korku-iliski" data-baslik="Bir İlişki Bittiğinde Seni Gerçekten Ne Acıtıyor? (ayna düzen, gizli sürüm)"><img data-zk-src="medya/eski/s038.jpg" alt="v5 slayt 38 (gizli)"></section>
-
-<section data-no="176" class="slayt d-sema" data-gizli data-kaynak="39" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-hareket="s44">
-  <h2 class="baslik t-baslik baslik--dar" data-kinetik data-tasi="b03-acitiyor">Bir İlişki Bittiğinde Seni Gerçekten Ne Acıtıyor?</h2>
-  <figure class="foto foto--vinyet b03-terazi" data-tasi="b03-terazi"><img data-zk-src="medya/b03/s039-terazi-v3.jpg" data-goruntu="kenburns" data-kenburns-olcek="1.04" data-kenburns-sure="12000" data-odak="50% 55%" alt="Terazinin bir kefesinde çatlak kalp, diğerinde üst üste dizili taşlar"></figure>
-  <div class="sema-alan">
-    <div class="sema-metin">
-      <p class="t-alt" data-adim="1" data-kinetik>İlişkinin bitmesi mi?</p>
-      <div class="b03-alinti" data-adim="2">
-        <p class="t-taban" data-acilis="yuksel">İlk aklına gelen cümleler…</p>
-        <p class="t-taban" data-acilis="yuksel" style="--sira:2">“Onca yıl boşa mı geçti?”</p>
-        <p class="t-taban" data-adim="3" data-acilis="yuksel">“Ben onsuz ne yapacağım?”</p>
-        <p class="t-taban" data-adim="4" data-acilis="yuksel">“Beni gerçekten sevseydi gitmezdi.”</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section data-no="177" class="slayt d-sema" data-gizli data-kaynak="39+" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Bir İlişki Bittiğinde Seni Gerçekten Ne Acıtıyor? (taşlar)" data-hareket="s45">
-  <h2 class="baslik t-baslik baslik--dar" data-tasi="b03-acitiyor">Bir İlişki Bittiğinde Seni Gerçekten Ne Acıtıyor?</h2>
-  <figure class="foto foto--vinyet b03-terazi" data-tasi="b03-terazi"><img data-zk-src="medya/b03/s039-terazi-v3.jpg" alt="Terazinin bir kefesinde çatlak kalp, diğerinde üst üste dizili taşlar"></figure>
-  <div class="sema-alan">
-    <div class="sema-metin">
-      <p class="t-baslik" data-adim="1" data-kinetik>O kişiye yüklediğin <span class="zk-vurgu k-anahtar">anlam</span> mı?</p>
-      <div class="b03-etiketler">
-        <p class="t-alt" data-adim="2" data-acilis="yuksel">Güvenlik</p><p class="t-alt" data-adim="2" data-acilis="yuksel" style="--gecikme:60ms">Değer</p><p class="t-alt" data-adim="3" data-acilis="yuksel">Gelecek</p>
-        <p class="t-alt" data-adim="3" data-acilis="yuksel" style="--gecikme:60ms">Kimlik</p><p class="t-alt" data-adim="4" data-acilis="yuksel">Mutluluk</p><p class="t-alt" data-adim="4" data-acilis="yuksel" style="--gecikme:60ms">Konfor</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section data-no="178" class="slayt d-sema" data-gizli data-kaynak="40" data-bolum="korku-iliski" data-zemin="gece" data-ag="yok">
-  <figure class="tam-gorsel foto--vinyet"><img data-zk-src="medya/b03/s040-puzzle-v3.jpg" alt="Birbirinden uzaklaşan iki silüet; aralarında altın kıvılcım izi" data-goruntu="kenburns" data-kenburns-olcek="1.05" data-kenburns-sure="14000" data-odak="50% 55%"></figure>
-  <div class="b03-s40">
-    <h2 class="t-okuma" data-kinetik>Sevgi değil, ihtiyaç üzerine kurulan ilişkiler;</h2>
-    <p class="t-alt" data-adim="1" data-acilis="yuksel">Zamanla <b class="kalem-alti">koşullu ve bağımlı</b> ilişkilere dönüşür.</p>
-    <div class="b03-ihtiyac">
-      <p class="t-alt" data-adim="2" data-acilis="yuksel">Güvenlik</p><p class="t-alt" data-adim="3" data-acilis="yuksel">Değer</p><p class="t-alt" data-adim="4" data-acilis="yuksel">Konfor</p><p class="t-alt" data-adim="5" data-acilis="yuksel">Gelecek</p>
-    </div>
-  </div>
-</section>
-
-<section data-no="179" class="slayt d-liste" data-gizli data-kaynak="40+" data-bolum="korku-iliski" data-zemin="kagit" data-ag="sessiz" data-baslik="Problem ilişki değil">
-  <div class="b03-akis">
-    <p class="t-okuma" data-adim="0" data-acilis="yuksel">Bu yüzden, birçok insan</p>
-    <ol class="liste liste--omurga">
-      <li class="t-alt" data-adim="1" data-acilis="sol">İlişki devam ederken de mutsuzdur.</li>
-      <li class="t-alt" data-adim="2" data-acilis="sol">İlişki bittiğinde de mutsuzdur.</li>
-    </ol>
-    <p class="t-buyuk" data-adim="3" data-acilis="yuksel">Çünkü problem ilişkinin kendisi değildir.</p>
-  </div>
-  <svg class="kf-sahne b03-iki" viewBox="1300 600 524 352" width="524" height="352" style="left:1300px;top:600px;width:524px;height:352px" aria-hidden="true" focusable="false" data-ag-kacin><g data-adim="1"><g class="kf kf-k47"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1414.9 786L1413.2 858L1412.5 930l-13.5 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1445.1 786L1446.8 858L1447.5 930l13.5 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1399.4 694.5C1399.4 715.5 1403 727.5 1406 751.5C1406 766.5 1396.4 769.5 1396.4 787.5Q1430 795 1463.6 787.5C1463.6 769.5 1454 766.5 1454 751.5C1457 727.5 1460.6 715.5 1460.6 694.5C1460.6 685.5 1452 680.1 1439.2 679.5Q1430 677.1 1420.8 679.5C1408 680.1 1399.4 685.5 1399.4 694.5Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1430 671.8V678.9"/></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1403.9 693L1388.9 750"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1388.9 750L1385.9 795"/></g></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1456.1 693L1471.1 750"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1471.1 750L1474.1 795"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1405.1 672.8C1401 655.5 1401 624.9 1430 626.1C1459 624.9 1459 655.5 1454.9 672.8"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1430 631a20.4 20.4 0 1 1 0 40.8a20.4 20.4 0 1 1 0 -40.8"/></g></g></g><g class="kf kf-e47"><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1676.8 786L1675.3 858L1674.7 930l-13.5 0"/></g><g class="kf-bacak"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1703.2 786L1704.7 858L1705.3 930l13.5 0"/></g><g class="kf-ust"><g class="kf-govde"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1652.5 694.5C1652.5 715.5 1657.6 727.5 1660.6 751.5C1660.6 766.5 1660.6 769.5 1660.6 787.5Q1690 795 1719.4 787.5C1719.4 769.5 1719.4 766.5 1719.4 751.5C1722.4 727.5 1727.5 715.5 1727.5 694.5C1727.5 685.5 1717 680.1 1701.2 679.5Q1690 677.1 1678.8 679.5C1663 680.1 1652.5 685.5 1652.5 694.5Z"/><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1690 671.8V678.9"/></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1657 693L1642 750"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1642 750L1639 795"/></g></g><g class="kf-kol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1723 693L1738 750"/><g class="kf-onkol"><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1738 750L1741 795"/></g></g><g class="kf-bas"><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1690 631a20.4 20.4 0 1 1 0 40.8a20.4 20.4 0 1 1 0 -40.8"/><path class="kf-c kf-d" pathLength="1" data-acilis="ciz" data-ciz-sure="560" d="M1669 650.4C1667.6 624.9 1712.4 623.7 1711.2 649C1701.2 638.8 1681.8 637.1 1669 650.4Z"/></g></g></g></g><path class="kf-c" pathLength="1" data-acilis="ciz" data-ciz-sure="560" data-adim="2" d="M1488.1 795H1504.1M1518.1 795H1534.1M1548.1 795H1564.1M1578.1 795H1594.1M1608.1 795H1624.1"/></svg>
-</section>
-
-<section data-no="180" class="slayt d-liste b03-gercek" data-gizli data-kaynak="40+" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-ortam="kod" data-ortam-bitir="2" data-baslik="Gerçek problem">
-  <figure class="b03-aile" data-adim="2" data-acilis="solma"><img data-zk-src="medya/foto/aile-y08-yari.jpg" alt="Burak Hoca ailesi ve dostlarıyla dış mekanda, güneşli bir günde yan yana gülümsüyor"></figure>
-  <div class="b03-akis">
-    <p class="t-alt"><b>Gerçek problem;</b></p>
-    <p class="t-baslik" data-adim="1" data-acilis="yuksel">Kendi değerini, güvenini, mutluluğunu başka bir insana teslim etmek.</p>
-    <p class="t-baslik" data-adim="2" data-acilis="yuksel"><b class="kalem-alti">İnsan ilişkide kendi mutsuzluğunu kendisi var ediyor olabilir mi?</b></p>
-  </div>
-</section>
     </main>
     <div id="karart" aria-hidden="true"></div>
   </div>
@@ -8314,13 +7757,13 @@ window.ZK_AYAR = {
       });
     },
     son:function(s,a,H){
-      var n=Math.ceil(a/2), scene=H.sec('.t24-sahne',s);
+      var n=Math.ceil(a/5), scene=H.sec('.t24-sahne',s);
       if(n) scene.setAttribute('data-tepki',n); else scene.removeAttribute('data-tepki');
       H.hepsi('.t25-kare',scene).forEach(function(el,i){el.classList.toggle('aktif',i+1===n);});
     },
     adim:function(s,a,t,hizli,H){
-      if(hizli || a%2!==1)return;
-      var n=(a-1)/2, fig=H.sec('.aktif .t25-fig',s);
+      if(hizli || a%5!==1)return;
+      var n=(a-1)/5, fig=H.sec('.aktif .t25-fig',s);
       if(!fig)return;
       var frames=[],times=n===0?[0,.27,.65,1]:[0,.43,.86,1];
       for(var i=0;i<=36;i++){
@@ -8357,8 +7800,9 @@ window.ZK_AYAR = {
   
  
   hareketKaydet('limon18', {
-    son: function () {},
+    son: function (s) { s.setAttribute('data-k18-durgun',''); },
     adim: function (s, a, t, hizli, H) {
+      if (!hizli) s.removeAttribute('data-k18-durgun');
       if (hizli || a !== 4) return;
       var d = H.sec('.k18-damla--dus', s);
       if (d) H.oyna(d, [{ transform: 'translateY(-40px)', opacity: 0 }, { transform: 'translateY(-40px)', opacity: 1, offset: .3 }, { transform: 'none', opacity: 1 }],
@@ -10036,194 +9480,22 @@ hareketKaydet("z23-akis",{
  }
 });
 
- 
-(function () {
-  hareketKaydet('r23-terazi', {
-    cizim: true,
-    son: function (s, a) {
-      var dolu = a >= 1;
-      s.querySelector('.r23-kol').style.transform = 'rotate(' + (dolu ? 8 : 0) + 'deg)';
-      s.querySelector('.r23-sol-kefe').style.transform = 'translateY(' + (dolu ? -31 : 0) + 'px)';
-      s.querySelector('.r23-sag-kefe').style.transform = 'translateY(' + (dolu ? 31 : 0) + 'px)';
-    },
-    adim: function (s, a, t, hizli, H) {
-      if (a !== 1) return;
-      var o = {duration:hizli ? 250 : 680, delay:t, easing:'cubic-bezier(.2,.7,.2,1)'};
-      H.oyna(s.querySelector('.r23-kol'), [{transform:'rotate(0deg)'},{transform:'rotate(8deg)'}], o);
-      H.oyna(s.querySelector('.r23-sol-kefe'), [{transform:'translateY(0)'},{transform:'translateY(-31px)'}], o);
-      H.oyna(s.querySelector('.r23-sag-kefe'), [{transform:'translateY(0)'},{transform:'translateY(31px)'}], o);
-    }
-  });
-})();
-
-
-
- 
-(function () {
-  function bpPlay(H, el, frames, delay, duration, easing) {
-    if (el) H.oyna(el, frames, { delay: delay, duration: duration, easing: easing || H.E.GUCLU });
-  }
-  function bpReveal(H, el, t) {
-    bpPlay(H, el, [
-      { opacity: 0, transform: 'scale(.38)' },
-      { opacity: 1, transform: 'scale(1.08)', offset: .74 },
-      { opacity: 1, transform: 'none' }
-    ], t, 390);
-  }
-  hareketKaydet('bp23-zirve', {
-    cizim: true,
-    adim: function(s, a, t, hizli, H) {
-      if (!a || hizli) return;
-      bpReveal(H, H.hepsi('.bp-lock', s)[a - 1], t);
-    }
-  });
-  
- 
-  function bpSmooth(x) {
-    x = Math.max(0, Math.min(1, x));
-    return x*x*(3 - 2*x);
-  }
-  function bpLeg(x, y, width) {
-    var dy = y + 104, len = Math.max(1, Math.hypot(x, dy));
-    var bend = Math.sqrt(Math.max(0, 51*51 - .25*len*len));
-    var kx = .5*x + dy*bend/len, ky = -104 + .5*dy - x*bend/len;
-    return { d: 'path("M0 -104 L' + kx.toFixed(2) + ' ' + ky.toFixed(2) +
-      ' L' + x.toFixed(2) + ' ' + y.toFixed(2) + ' L' + (x + width).toFixed(2) + ' ' + y.toFixed(2) + '")' };
-  }
-  hareketKaydet('bp23-basamak', {
-    cizim: true,
-    adim: function(s, a, t, hizli, H) {
-      if (!a || hizli) return;
-      var human = H.sec('.bp-walker', s), walk = [], front = [], back = [];
-      for (var i = 0; i <= 32; i++) {
-        var u = i/32, elev = bpSmooth((u - .26)/.64);
-        var move = 120*bpSmooth((u - .04)/.9);
-        var rise = -84*elev + 7*Math.sin(Math.PI*2*u);
-        walk.push({ transform: 'translate(' + (120*(a-1) + move) + 'px,' + (-84*(a-1) + rise) + 'px)' });
-        var frontX = 9 + 120*bpSmooth((u - .15)/.42), frontY = -9 - 84*bpSmooth(u/.36) - 12*Math.sin(Math.PI*bpSmooth(u/.55));
-        var backX = -19 + 120*bpSmooth((u - .66)/.34), backY = -9 - 84*bpSmooth((u - .46)/.37) - 12*Math.sin(Math.PI*bpSmooth((u - .5)/.5));
-        front.push(bpLeg(frontX - move, frontY - rise, 16));
-        back.push(bpLeg(backX - move, backY - rise, 15));
-      }
-      var dur = 785;
-      bpPlay(H, human, walk, t, dur, 'linear');
-      bpPlay(H, H.sec('.bp-leg-front', s), front, t, dur, 'linear');
-      bpPlay(H, H.sec('.bp-leg-back', s), back, t, dur, 'linear');
-      [['.bp-front-arm', -71], ['.bp-back-arm', 59], ['.bp-scarf', 14]].forEach(function(pair) {
-        bpPlay(H, H.sec(pair[0], s), [
-          { transform:'rotate(0deg)' }, { transform:'rotate(' + pair[1] + 'deg)' },
-          { transform:'rotate(0deg)' }
-        ], t, dur, 'ease-in-out');
-      });
-      bpPlay(H, H.hepsi('.bp-lit', s)[a-1], [{transform:'scaleX(0)'},{transform:'none'}], t + 210, 360);
-      if (a === 4) bpPlay(H, H.sec('.bp-target', s), [
-        {transform:'none'}, {transform:'scale(1.09)'}, {transform:'none'}
-      ], t + 525, 345, 'ease-in-out');
-    }
-  });
-  hareketKaydet('bp23-para', {
-    cizim: true,
-    adim: function(s, a, t, hizli, H) {
-      if (hizli || a !== 1) return;
-      H.hepsi('.bp-bill', s).forEach(function(el, i) {
-        bpPlay(H, el, [
-          {opacity:0, transform:'translate(0,28px) rotate(' + (12-i*8) + 'deg)'},
-          {opacity:1, transform:'none'}
-        ], t + i*73, 405);
-      });
-    }
-  });
-  hareketKaydet('bp23-yol', {
-    cizim: true,
-    adim: function(s, a, t, hizli, H) {
-      if (hizli || !a) return;
-      if (a === 1) bpPlay(H, H.sec('.bp-lens', s), [
-        {opacity:0, transform:'translate(123px,-128px) scale(.76)'},
-        {opacity:1, transform:'none'}
-      ], t, 540);
-      if (a === 2) H.hepsi('.bp-turn', s).forEach(function(el, i) {
-        bpPlay(H, el, [{transform:'scale(.12)',opacity:0},{transform:'none',opacity:1}], t + i*76, 470);
-      });
-      if (a === 3) {
-        H.hepsi('.bp-fly', s).forEach(function(el, i) {
-          bpPlay(H, el, [
-            {transform:'translate(' + (i ? 368 : 303) + 'px,' + (i ? 725 : 705) + 'px) scale(' + (i ? 1.45 : 1.7) + ')', opacity:1},
-            {transform:'translate(472px,590px) scale(1.05)', opacity:1, offset:.31},
-            {transform:'translate(415px,455px) scale(.7)', opacity:1, offset:.62},
-            {transform:'translate(593px,379px) scale(.36)', opacity:1, offset:.9},
-            {transform:'translate(609px,365px) scale(.21)', opacity:0}
-          ], t + i*74, 560, 'linear');
-        });
-        bpPlay(H, H.sec('.bp-home', s), [
-          {transform:'scale(.18)',opacity:0},
-          {transform:'scale(1.03)',opacity:1,offset:.78},
-          {transform:'none',opacity:1}
-        ], t + 460, 406);
-      }
-    }
-  });
-})();
-
-
- 
-(function () {
-  function ciz(el, t, H) {
-    H.oyna(el, [{ strokeDasharray:'1 1', strokeDashoffset:1 }, { strokeDasharray:'1 1', strokeDashoffset:0 }],
-      {duration:410, delay:t, easing:H.E.KALEM});
-  }
-  function kay(el, x, y, t, H) {
-    H.oyna(el, [{ transform:'translate('+x+'px,'+y+'px)' },{ transform:'none' }],
-      {duration:560, delay:t, easing:H.E.SINEMA});
-  }
-  function nabiz(el, t, H) {
-    H.oyna(el, [{transform:'none'},{transform:'scale(1.055)', offset:.46},{transform:'none'}],
-      {duration:320, delay:t, easing:H.E.GUCLU});
-  }
-  function yerlestir(el,t,H) {
-    H.oyna(el,[{transform:getComputedStyle(el).getPropertyValue('--mb23-ilk').trim()},{transform:'none'}],
-      {duration:340,delay:t,easing:H.E.SINEMA});
-  }
-  hareketKaydet('mbM1', {
-    cizim:true,
-    adim:function (s,a,t,hizli,H) {
-      if(hizli) return;
-      if(a===0) {
-        kay(H.sec('.mb23-gunes',s),0,-26,t,H);
-        kay(H.sec('.mb23-kuslar',s),-46,8,t,H);
-        kay(H.sec('.mb23-yansima',s),-15,0,t+70,H);
-      } else if(a<=3) {
-        ciz(H.sec('.mb23-neden[data-adim="'+a+'"] .mb23-ok',s),t,H);
-        if(a===1) {
-          yerlestir(H.sec('.mb23-manzara',s),t,H);
-          H.oyna(H.sec('.mb23-neden',s),[{opacity:0},{opacity:1}],{duration:140,delay:t+75,easing:H.E.GUCLU});
-        } else {
-          H.oyna(H.sec('.mb23-ses',s),[{transform:'translateY(23.5px)'},{transform:'none'}],{duration:185,delay:t,easing:H.E.GUCLU});
-        }
-      } else if(a===4) {
-        H.oyna(H.sec('.mb23-yansima',s),[{opacity:.35},{opacity:1}],{duration:460,delay:t,easing:H.E.GUCLU});
-      }
-    }
-  });
-  hareketKaydet('mbD1', {
-    cizim:true,
-    adim:function (s,a,t,hizli,H) {
-      if(hizli) return;
-      if(a>=1 && a<=4) {
-        var g=H.sec('.mb23-bag[data-adim="'+a+'"]',s);
-        ciz(H.sec('.mb23-ok',g),t,H);
-        H.oyna(H.sec('.mb23-uc',g),[{opacity:0},{opacity:1}],{duration:125,delay:t+315,easing:H.E.GUCLU});
-        if(a===1) {
-          yerlestir(H.sec('.mb23-dortlu',s),t,H);
-          kay(H.sec('.mb23-ust',s),0,-15,t,H);
-        }
-        if(a===2) kay(H.sec('.mb23-duman',s),6,18,t,H);
-        if(a===3) kay(H.sec('.mb23-alisveris svg',s),0,14,t,H);
-        if(a===4) nabiz(H.sec('.mb23-kalp',s),t,H);
-      }
-      if(a===0 || a===6) nabiz(H.sec('.mb23-eksik',s),t,H);
-    }
-  });
-})();
+hareketKaydet('k24-kol',{
+ adim:function(s,a,t,hizli,H){
+   if(a!==1 || hizli)return;
+   function move(el,frames,ms){if(el)H.oyna(el,frames,{duration:ms,easing:H.E.GUCLU,fill:'backwards'});}
+   move(H.sec('.k24-plot',s),[{transform:'translateX(520px)'},{transform:'none'}],365);
+   H.hepsi('.k24-point',s).forEach(function(pt){
+     var dx=parseFloat(pt.style.getPropertyValue('--x'))-parseFloat(pt.style.getPropertyValue('--u'));
+     var dy=parseFloat(pt.style.getPropertyValue('--y'))-parseFloat(pt.style.getPropertyValue('--v'));
+     move(pt,[{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'none'}],365);
+   });
+   move(H.sec('.wide',s),[{opacity:1},{opacity:0}],155);
+   move(H.sec('.narrow',s),[{opacity:0},{opacity:0,offset:.26},{opacity:1}],355);
+   move(H.sec('.k24-icon',s),[{opacity:0,transform:'scale(.3)'},{opacity:1,transform:'none'}],320);
+   move(H.sec('.k24-pairs',s),[{opacity:0,transform:'translateX(68px)'},{opacity:0,offset:.29},{opacity:1,transform:'none'}],225);
+ }
+});
   })();
 
   
@@ -13467,6 +12739,10 @@ hareketKaydet("z23-akis",{
     if (!m) return null;
     var i = noIleBul(parseInt(m[1], 10));
     if (i < 0) return null;
+     
+    if (KIP === 'sahne' && !d.gizliGoster && S[i].el.hasAttribute('data-k24-arsiv')) {
+      return { i: noIleBul(39), a: 0 };
+    }
     return { i: i, a: m[2] === 'son' ? 'son' : (m[2] ? parseInt(m[2], 10) : 0) };
   }
   window.addEventListener('hashchange', function () {
