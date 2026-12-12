@@ -1738,6 +1738,38 @@ html:not(.yakala) #sahne:not(.anlik) .slayt.etkin .gorunur .v16-koyu{animation:v
 
 .mozaik21 .m21-soru{inset:96px}.mozaik21 .m21-kare p{inset:98px 96px}.tepki25 .t24-ornek p{font-size:44px}
 
+
+ 
+.tepki25 .t25-buz { transform-box:view-box; transform-origin:0 0; stroke:none; fill:none; }
+.tepki25 .t25-buz .t25-prizma path { stroke:none; fill-opacity:1; }
+.tepki25 .t25-buz .t25-prizma .buz-cam { fill:#96d8f4; fill-opacity:.58; stroke:#3778a2; stroke-width:3.6px; }
+.tepki25 .t25-buz .t25-prizma .buz-golge { fill:#519cc7; fill-opacity:.43; }
+.tepki25 .t25-buz .t25-prizma .buz-isik { fill:#e4faff; fill-opacity:.88; }
+.tepki25 .t25-buz .t25-prizma .buz-kenar { fill:none; stroke:#f3fdff; stroke-width:3px; }
+.tepki25 .t25-on .t25-prizma .buz-cam { fill:#bdeeff; fill-opacity:.86; }
+.tepki25 .t25-usume { stroke:#4187ad; }
+.tepki25 .t25-kar { fill:none; stroke:#519cc7; stroke-width:3.5px; }
+.tepki25 .t25-parilti { fill:#fff; stroke:none; }
+.tepki25 .t25-toz > * { transform-box:view-box; transform-origin:0 0; }
+.tepki25 .t25-iz,.tepki25 .t25-vurus { transform-box:view-box; transform-origin:0 0; }
+.tepki25 .t25-savas .t25-dalga { fill:none; stroke:var(--z-isaret); stroke-width:5px; }
+.tepki25 .t25-savas .t25-hiz { fill:none; stroke:var(--z-ikincil); stroke-width:4px; }
+.tepki25 .t25-fig .t25-bilek { fill:var(--z-isaret); stroke:none; }
+
+ 
+.tepki25.slayt > .baslik {top:96px;font-size:74px}
+.tepki25 .t25-adlar {left:96px;top:250px}
+.tepki25 .t25-adlar li {align-items:baseline;gap:28px;line-height:1}
+.tepki25 .t25-adlar li::before {min-width:144px;font-size:126px;line-height:1;font-weight:810;letter-spacing:-.058em;color:var(--z-isaret)}
+.tepki25 .t25-adlar li .madde p {font-size:101px;font-weight:800;line-height:1;letter-spacing:-.034em}
+.tepki25 .t24-aciklama{top:429px;width:1050px}
+.tepki25 .t24-aciklama > div{gap:52px}
+.tepki25 .t24-tanim{font-size:50px;line-height:1.16;letter-spacing:-.02em}
+.tepki25 .t24-ornek{gap:25px}
+.tepki25 .t24-ornek p{font-size:45px;line-height:1.13;text-wrap:balance;padding-left:50px;letter-spacing:-.012em}
+.tepki25 .t24-ornek p::before{height:5px;width:27px;border-radius:3px}
+.tepki25 .t24-sahne{left:1160px;top:277px;width:664px;height:602px}
+
  
 
 
@@ -2805,20 +2837,21 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 .k24 .k24-name{white-space:nowrap;line-height:1.06;font-weight:630;font-size:50px;letter-spacing:-.024em;color:var(--z-ikincil);translate:-50% 0}
 .k24-point.up .k24-name{bottom:28px}
 .k24-point.down .k24-name{top:28px}
-.k24 .k24-point.is .k24-name{color:var(--hot);font-size:66px;font-weight:830;letter-spacing:-.032em}
-.k24 .k24-point.is.up .k24-name{bottom:57px}
-.k24 .k24-point.is.down .k24-name{top:57px}
-.k24 .k24-icon{left:-44px;top:-44px;opacity:0;stroke:var(--hot);stroke-width:4}
-.k24 .k24-icon circle{fill:var(--z-zemin);stroke-width:3}
-.k24 .k24-icon path{stroke-width:4.5}
-.k24 .narrow{opacity:0}
-.k24:not([data-adim-simdi="0"]) .k24-plot{left:440px}
-.k24:not([data-adim-simdi="0"]) .k24-point{left:var(--u);top:var(--v)}
-.k24:not([data-adim-simdi="0"]) .k24-icon,.k24:not([data-adim-simdi="0"]) .narrow{opacity:1}
-.k24:not([data-adim-simdi="0"]) .wide{opacity:0}
-.k24:not([data-adim-simdi="0"]) .k24-arm.is {stroke:var(--hot);stroke-width:6}
-.k24:not([data-adim-simdi="0"]) .was .k24-name {font-size:46px}
-.k24 .k24-pairs{top:110px;height:860px;left:845px;right:98px;display:flex;flex-direction:column;justify-content:center}
+
+.k24 .was .k24-name{paint-order:stroke fill;-webkit-text-stroke:13px var(--z-zemin)}
+.k24:not([data-adim-simdi="0"]) .k24-plot{left:263px;top:540px;transform:scale(.87);transform-origin:0 0}
+.k24[data-sahne="K5"]:not([data-adim-simdi="0"]) .k24-plot{top:491px}
+.k24:not([data-adim-simdi="0"]) .k24-web,.k24:not([data-adim-simdi="0"]) .k24-point,.k24[data-adim-simdi="0"] .k25-flow {visibility:hidden}
+.k24 .k25-flow,.k24 .k25-cable,.k24 .k25-symbol,.k24 .k25-title{position:absolute}
+.k24 .k25-flow{inset:0}
+.k24 .k25-cable{left:0;top:0;fill:none;stroke:var(--z-ikincil);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.k24 .k25-split circle{fill:var(--z-isaret);stroke:none}
+.k24 .k25-feed {stroke:var(--z-isaret);stroke-width:5}
+.k24 .k25-symbol {left:494px;top:calc(var(--point) - 66px);fill:none;stroke:var(--z-isaret);stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+.k24 .k25-symbol circle{fill:var(--z-zemin);stroke-width:2.4}
+.k24 .k25-title{width:408px;left:356px;translate:none;top:calc(var(--point) + 86px);margin:0;text-align:center;font-size:76px;line-height:1.06;font-weight:790;letter-spacing:-.033em;color:var(--z-isaret)}
+.k24[data-sahne="K5"] .k25-title{font-size:62px;letter-spacing:-.035em}
+.k24 .k24-pairs{top:110px;height:860px;left:864px;right:98px;display:flex;flex-direction:column;justify-content:stretch;grid-template-columns:minmax(0,1fr)}
 .k24-row{position:relative;display:flex;flex-direction:column;justify-content:center;gap:14px;min-height:196px;padding:14px 0}
 .k24 .c3 .k24-row{min-height:226px}
 .k24-row+.k24-row:before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:var(--z-cizgi-guclu);opacity:.52;transform-origin:0 50%}
@@ -2831,22 +2864,25 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 .k24 .k24-pairs .k24-end{margin-top:40px;font-size:53px;line-height:1.1;font-weight:790;color:var(--z-guclu);text-decoration:underline;text-decoration-color:var(--z-isaret);text-underline-offset:.15em;text-decoration-thickness:.065em}
 .k24 .k24-pairs .k24-cause {transition:translate .38s var(--e-sinema)}
 .k24[data-adim-simdi="1"] .k24-pairs .k24-cause {translate:0 34px}
+
+.k24 .k24-pairs.c4{display:grid;grid-template-rows:repeat(4,196px);align-content:center}
+.k24 .k24-pairs.c3{display:grid;grid-template-rows:repeat(3,226px);align-content:center}
+.k24[data-sahne="K5"] .k24-pairs.c4{grid-template-rows:repeat(4,156px);align-content:start;top:179px;height:790px}
+.k24[data-sahne="K5"] .k24-end {font-size:51px;line-height:1.08;margin-top:41px}
+.k24 .k24-row {padding:8px 0;gap:10px}
+.k24 .k24-pairs p{font-size:51px}
+.k24 .k24-pairs .k24-fear {font-size:48px}
+.k24 .k24-pairs .slim p{font-size:46px}
+.k24 .k24-row+.k24-row:before {opacity:.37}
+.k24[data-adim-simdi="0"] .k24-row:before{opacity:0}
 @media(prefers-reduced-motion:no-preference){
- html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .k24-row:before{animation:k24-line .4s var(--e-sinema) both}
- html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="2"] .k24-fear svg path{animation:z23-draw .32s var(--e-sinema) both}
- html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .k24-icon path{animation:z23-draw .45s var(--e-sinema) both}
+ html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .k24-row:before{animation:k25-hr 450ms var(--e-sinema) both}
+ html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="2"] .k24-fear svg path{animation:z23-draw 340ms var(--e-sinema) both}
+ html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .k25-feed,
+ html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .k25-symbol path,
+ html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .k25-split path[pathLength]{animation:z23-draw .46s var(--e-sinema) both}
 }
-@keyframes k24-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.k24 .k24-name{paint-order:stroke fill;-webkit-text-stroke:13px var(--z-zemin)}
-.k24[data-sahne="K5"] .k24-point.is .k24-name{font-size:51px;margin-left:7px}
-.k24 .k24-point.was.up .k24-name{bottom:35px}
-.k24 .k24-point.was.down .k24-name{top:35px}
-.k24:not([data-adim-simdi="0"]) .k24-core{transform:scale(.88);transform-origin:center}
-.k24:not([data-adim-simdi="0"]) .k24-center{font-size:49px}
-.k24 .narrow .k24-arm.is .k24-arr{display:none}
-@media(prefers-reduced-motion:no-preference){
- html:not(.yakala) #sahne:not(.anlik) .k24.etkin[data-adim-simdi="1"] .narrow .k24-arm.is .k24-line{animation:z23-draw 415ms var(--e-sinema) both}
-}
+@keyframes k25-hr {from{transform:scaleX(0)}to{transform:scaleX(1)}}
 </style>
 </head>
 <body class="zk yukleniyor">
@@ -3855,15 +3891,9 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
       </g>
     </g>
     <g class="t25-kare t25-don">
-      <g class="t25-buz t25-arka">
-        <path d="M195 500 162 315 195 271 220 325 225 139 262 70 284 115 320 29 370 95 384 224 423 177 451 264 437 495Z"/>
-        <path d="M195 271 190 352 238 450M262 70 256 186 225 139m59-24 36 62 50-82m14 129 25 73 14-120"/>
-      </g>
+      <g class="t25-buz t25-arka"></g>
       <g class="t25-fig"></g>
-      <g class="t25-buz t25-on">
-        <path d="M164 500 133 419 144 358 209 407 219 327 263 382 291 486 328 413 370 396 399 289 458 342 432 440 487 410 463 500Z"/>
-        <path d="m144 358 47 111 18-62 42 93m-32-173 20 78 24-23m28 104 21 14 58-104 4 104 84-158-43 30-16-83m33 151 10 60"/>
-      </g>
+      <g class="t25-buz t25-on"></g>
       <path class="t25-usume" d="m139 173-14 33 17 17-17 28m-15-99-20 49 14 20-18 33m379-132 17 28-12 16 15 19m13-83 22 43-11 22 21 27"/>
     </g>
   </svg>
@@ -3877,6 +3907,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
     <li data-adim="6" data-cik="11" data-acilis="sol"><div class="madde"><p class="t-baslik"><b>Savaşma</b></p></div></li>
     <li data-adim="11" data-acilis="sol"><div class="madde"><p class="t-baslik"><b>Donma</b></p></div></li>
   </ol>
+  
 </section>
 
 
@@ -4229,7 +4260,11 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 </section>
 
 <section data-no="39" class="slayt d-ifade k24" data-sahne="K1" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="İlişkiler" data-hareket="k24-kol">
- <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm is" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm is" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point is down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M0 20 C-10 10 -26 0 -24 -12 C-22 -26 -6 -26 0 -16 C6 -26 22 -26 24 -12 C26 0 10 10 0 20Z"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">İlişkiler</span></div><div class="k24-point future down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b></div><div class="k24-point future down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b></div><div class="k24-point future up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm is" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point is down" style="--x:-353px;--y:191px"><b></b></div><div class="k24-point future down" style="--x:353px;--y:191px"><b></b></div><div class="k24-point future down" style="--x:0px;--y:326px"><b></b></div><div class="k24-point future up" style="--x:353px;--y:-191px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px"><b></b></div></div>
+ <div class="k25-flow" style="--point:540px"><svg class="k25-cable" width="846" height="1080" viewBox="0 0 846 1080" aria-hidden="true">
+ <path class="k25-feed" pathLength="1" d="M428 540H486M469 527L486 540 469 553"/>
+ <g class="k25-split"><path d="M624 540H716"/><path d="M712 540Q762 540 762 490V280Q762 246 796 246H817" pathLength="1"/><circle cx="823" cy="246" r="7"/><path d="M712 540Q762 540 762 490V476Q762 442 796 442H817" pathLength="1"/><circle cx="823" cy="442" r="7"/><path d="M712 540Q762 540 762 590V604Q762 638 796 638H817" pathLength="1"/><circle cx="823" cy="638" r="7"/><path d="M712 540Q762 540 762 590V800Q762 834 796 834H817" pathLength="1"/><circle cx="823" cy="834" r="7"/></g></svg>
+ <svg class="k25-symbol" width="132" height="132" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M0 20 C-10 10 -26 0 -24 -12 C-22 -26 -6 -26 0 -16 C6 -26 22 -26 24 -12 C26 0 10 10 0 20Z"/></svg><h2 class="k24-name k25-title" data-adim="1" data-acilis="solma">İlişkiler</h2></div>
  <div class="k24-pairs c4"><div class="k24-row">
     <p class="k24-cause" data-adim="1" data-acilis="solma">Bağımlı ilişkiler</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Yalnız kalma korkusu</span></p>
@@ -4243,6 +4278,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
     <p class="k24-cause" data-adim="1" data-acilis="solma">Güven sorunları</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Yeniden incinme korkusu</span></p>
    </div></div>
+ 
 </section>
 
 <section data-no="40" data-k24-arsiv class="slayt d-iki" data-gizli data-kaynak="34" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Kurban rolü ve gerçeklik" data-hareket="s39">
@@ -4282,7 +4318,11 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 <section data-no="43" class="slayt d-ifade" data-sahne="B1" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="İlişkiler" data-baslik="İlişkiler · Geri bildirim"></section>
 
 <section data-no="44" class="slayt d-ifade k24" data-sahne="K2" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Başarı" data-hareket="k24-kol">
- <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point is down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-24 20 L-5 -14 L15 20 Z M7 5 L15 -7 L30 20 H15 M-5 -14 V-29 L12 -24 L-5 -18"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Başarı</span></div><div class="k24-point future down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b></div><div class="k24-point future up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point is down" style="--x:353px;--y:191px"><b></b></div><div class="k24-point future down" style="--x:0px;--y:326px"><b></b></div><div class="k24-point future up" style="--x:353px;--y:-191px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px"><b></b></div></div>
+ <div class="k25-flow" style="--point:540px"><svg class="k25-cable" width="846" height="1080" viewBox="0 0 846 1080" aria-hidden="true">
+ <path class="k25-feed" pathLength="1" d="M428 540H486M469 527L486 540 469 553"/>
+ <g class="k25-split"><path d="M624 540H716"/><path d="M712 540Q762 540 762 490V280Q762 246 796 246H817" pathLength="1"/><circle cx="823" cy="246" r="7"/><path d="M712 540Q762 540 762 490V476Q762 442 796 442H817" pathLength="1"/><circle cx="823" cy="442" r="7"/><path d="M712 540Q762 540 762 590V604Q762 638 796 638H817" pathLength="1"/><circle cx="823" cy="638" r="7"/><path d="M712 540Q762 540 762 590V800Q762 834 796 834H817" pathLength="1"/><circle cx="823" cy="834" r="7"/></g></svg>
+ <svg class="k25-symbol" width="132" height="132" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-24 20 L-5 -14 L15 20 Z M7 5 L15 -7 L30 20 H15 M-5 -14 V-29 L12 -24 L-5 -18"/></svg><h2 class="k24-name k25-title" data-adim="1" data-acilis="solma">Başarı</h2></div>
  <div class="k24-pairs c4"><div class="k24-row">
     <p class="k24-cause" data-adim="1" data-acilis="solma">Erteleme</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Başarısızlık korkusu</span></p>
@@ -4296,6 +4336,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
     <p class="k24-cause" data-adim="1" data-acilis="solma">Öz güven sorunları</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Rezil olma ve yargılanma korkusu</span></p>
    </div></div>
+ 
 </section>
 
 <section data-no="45" data-k24-arsiv class="slayt d-video d-video--yan" data-gizli data-kaynak="37" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Tanıklık videosu: eşiyle ilişkisi">
@@ -4314,7 +4355,11 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 <section data-no="47" class="slayt d-ifade" data-sahne="B2" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Başarı" data-baslik="Başarı · Geri bildirim"></section>
 
 <section data-no="48" class="slayt d-ifade k24" data-sahne="K3" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Para" data-hareket="k24-kol">
- <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point is down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-8 -22 V21 Q15 21 19 -1 M-18 -5 L10 -16 M-18 4 L10 -7"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Para</span></div><div class="k24-point future up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point is down" style="--x:0px;--y:326px"><b></b></div><div class="k24-point future up" style="--x:353px;--y:-191px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px"><b></b></div></div>
+ <div class="k25-flow" style="--point:540px"><svg class="k25-cable" width="846" height="1080" viewBox="0 0 846 1080" aria-hidden="true">
+ <path class="k25-feed" pathLength="1" d="M428 540H486M469 527L486 540 469 553"/>
+ <g class="k25-split"><path d="M624 540H716"/><path d="M712 540Q762 540 762 490V280Q762 246 796 246H817" pathLength="1"/><circle cx="823" cy="246" r="7"/><path d="M712 540Q762 540 762 490V476Q762 442 796 442H817" pathLength="1"/><circle cx="823" cy="442" r="7"/><path d="M712 540Q762 540 762 590V604Q762 638 796 638H817" pathLength="1"/><circle cx="823" cy="638" r="7"/><path d="M712 540Q762 540 762 590V800Q762 834 796 834H817" pathLength="1"/><circle cx="823" cy="834" r="7"/></g></svg>
+ <svg class="k25-symbol" width="132" height="132" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-8 -22 V21 Q15 21 19 -1 M-18 -5 L10 -16 M-18 4 L10 -7"/></svg><h2 class="k24-name k25-title" data-adim="1" data-acilis="solma">Para</h2></div>
  <div class="k24-pairs c4"><div class="k24-row">
     <p class="k24-cause" data-adim="1" data-acilis="solma">Daha fazla kazanma ihtiyacı</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Güçsüz kalma korkusu</span></p>
@@ -4328,6 +4373,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
     <p class="k24-cause" data-adim="1" data-acilis="solma">Para harcayamamak</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Parasız kalma korkusu</span></p>
    </div></div>
+ 
 </section>
 
 <section data-no="49" data-k24-arsiv class="slayt d-sema" data-gizli data-kaynak="39" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-hareket="s44">
@@ -4363,7 +4409,11 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 <section data-no="51" class="slayt d-ifade" data-sahne="B3" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Para" data-baslik="Para · Geri bildirim"></section>
 
 <section data-no="52" class="slayt d-ifade k24" data-sahne="K4" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Mutluluk" data-hareket="k24-kol">
- <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point was down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b><span class="k24-name">Para</span></div><div class="k24-point is up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-25 11 H25 M-15 11 A15 15 0 0 1 15 11 M0 -14 V-24 M-18 -7 L-25 -14 M18 -7 L25 -14 M-11 20 H11"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Mutluluk</span></div><div class="k24-point future up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point was down" style="--x:0px;--y:326px"><b></b><span class="k24-name">Para</span></div><div class="k24-point is up" style="--x:353px;--y:-191px"><b></b></div><div class="k24-point future up" style="--x:-353px;--y:-191px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px"><b></b></div></div>
+ <div class="k25-flow" style="--point:540px"><svg class="k25-cable" width="846" height="1080" viewBox="0 0 846 1080" aria-hidden="true">
+ <path class="k25-feed" pathLength="1" d="M428 540H486M469 527L486 540 469 553"/>
+ <g class="k25-split"><path d="M624 540H716"/><path d="M712 540Q762 540 762 490V348Q762 314 796 314H817" pathLength="1"/><circle cx="823" cy="314" r="7"/><path d="M712 540H817"/><circle cx="823" cy="540" r="7"/><path d="M712 540Q762 540 762 590V732Q762 766 796 766H817" pathLength="1"/><circle cx="823" cy="766" r="7"/></g></svg>
+ <svg class="k25-symbol" width="132" height="132" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-25 11 H25 M-15 11 A15 15 0 0 1 15 11 M0 -14 V-24 M-18 -7 L-25 -14 M18 -7 L25 -14 M-11 20 H11"/></svg><h2 class="k24-name k25-title" data-adim="1" data-acilis="solma">Mutluluk</h2></div>
  <div class="k24-pairs c3"><div class="k24-row slim">
     <p class="k24-cause" data-adim="1" data-acilis="solma">Herkesi memnun etmek, hayır diyememek</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Sevilmeme ve kabul görmeme korkusu</span></p>
@@ -4374,6 +4424,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
     <p class="k24-cause" data-adim="1" data-acilis="solma">Anda yaşayamamak</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Gelecek kaygısı</span></p>
    </div></div>
+ 
 </section>
 
 <section data-no="53" data-k24-arsiv class="slayt d-sema" data-gizli data-kaynak="40" data-bolum="korku-iliski" data-zemin="gece" data-ag="yok">
@@ -4390,7 +4441,11 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 <section data-no="54" class="slayt d-ifade" data-sahne="B4" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Mutluluk" data-baslik="Mutluluk · Geri bildirim"></section>
 
 <section data-no="55" class="slayt d-ifade k24" data-sahne="K5" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Bağımlılıklar" data-hareket="k24-kol">
- <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point was down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b><span class="k24-name">Para</span></div><div class="k24-point was up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b><span class="k24-name">Mutluluk</span></div><div class="k24-point is up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-22 -19 H-6 A7 7 0 1 1 6 -19 H21 V-5 A7 7 0 1 0 21 7 V22 H5 A7 7 0 1 0 -7 22 H-22 V6 A7 7 0 1 1 -22 -6Z"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Bağımlılıklar</span></div><div class="k24-point future up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b></div></div>
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm future" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point was down" style="--x:0px;--y:326px"><b></b><span class="k24-name">Para</span></div><div class="k24-point was up" style="--x:353px;--y:-191px"><b></b><span class="k24-name">Mutluluk</span></div><div class="k24-point is up" style="--x:-353px;--y:-191px"><b></b></div><div class="k24-point future up" style="--x:0px;--y:-326px"><b></b></div></div>
+ <div class="k25-flow" style="--point:491px"><svg class="k25-cable" width="846" height="1080" viewBox="0 0 846 1080" aria-hidden="true">
+ <path class="k25-feed" pathLength="1" d="M428 491H486M469 478L486 491 469 504"/>
+ <g class="k25-split"><path d="M624 491H716"/><path d="M712 491Q762 491 762 441V291Q762 257 796 257H817" pathLength="1"/><circle cx="823" cy="257" r="7"/><path d="M712 491Q762 491 762 441V447Q762 413 796 413H817" pathLength="1"/><circle cx="823" cy="413" r="7"/><path d="M712 491Q762 491 762 541V535Q762 569 796 569H817" pathLength="1"/><circle cx="823" cy="569" r="7"/><path d="M712 491Q762 491 762 541V691Q762 725 796 725H817" pathLength="1"/><circle cx="823" cy="725" r="7"/></g></svg>
+ <svg class="k25-symbol" width="132" height="132" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-22 -19 H-6 A7 7 0 1 1 6 -19 H21 V-5 A7 7 0 1 0 21 7 V22 H5 A7 7 0 1 0 -7 22 H-22 V6 A7 7 0 1 1 -22 -6Z"/></svg><h2 class="k24-name k25-title" data-adim="1" data-acilis="solma">Bağımlılıklar</h2></div>
  <div class="k24-pairs c4"><div class="k24-row">
     <p class="k24-cause" data-adim="1" data-acilis="solma">Yemek</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Mutluluk</span></p>
@@ -4404,6 +4459,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
     <p class="k24-cause" data-adim="1" data-acilis="solma">Sosyal medya</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Kaçış</span></p>
    </div><p class="k24-end" data-adim="2" data-acilis="solma">İçindeki boşlukla yüzleşme korkusu</p></div>
+ 
 </section>
 
 <section data-no="56" data-k24-arsiv class="slayt d-liste" data-gizli data-kaynak="40+" data-bolum="korku-iliski" data-zemin="kagit" data-ag="sessiz" data-baslik="Problem ilişki değil">
@@ -4421,7 +4477,11 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 <section data-no="57" class="slayt d-ifade" data-sahne="B5" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Bağımlılıklar" data-baslik="Bağımlılıklar · Geri bildirim"></section>
 
 <section data-no="58" class="slayt d-ifade k24" data-sahne="K6" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="gece" data-ag="sessiz" data-baslik="Sağlık" data-hareket="k24-kol">
- <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-web narrow" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-200 159 L0 310 L200 159 L200 -159 L0 -310 L-200 -159Z"/><g class="k24-arm was" transform="rotate(141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-38.485)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-141.515)"><path class="k24-line" d="M170 0H236.50" pathLength="1"/><path class="k24-arr" d="M220.50 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-90.000)"><path class="k24-line" d="M170 0H291.00" pathLength="1"/><path class="k24-arr" d="M275.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px;--u:-200px;--v:159px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px;--u:200px;--v:159px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point was down" style="--x:0px;--y:326px;--u:0px;--v:310px"><b></b><span class="k24-name">Para</span></div><div class="k24-point was up" style="--x:353px;--y:-191px;--u:200px;--v:-159px"><b></b><span class="k24-name">Mutluluk</span></div><div class="k24-point was up" style="--x:-353px;--y:-191px;--u:-200px;--v:-159px"><b></b><span class="k24-name">Bağımlılıklar</span></div><div class="k24-point is up" style="--x:0px;--y:-326px;--u:0px;--v:-310px"><b></b><svg class="k24-icon" width="88" height="88" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-30 0 H-15 L-7 -19 L3 19 L12 -8 L17 0 H30"/></svg><span class="k24-name" data-adim="1" data-acilis="solma">Sağlık</span></div></div>
+ <div class="k24-plot"><svg class="k24-web wide" viewBox="-430 -392 860 784" width="860" height="784" aria-hidden="true"><path class="k24-loop" d="M-353 191 L0 326 L353 191 L353 -191 L0 -326 L-353 -191Z"/><g class="k24-arm was" transform="rotate(151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-28.417)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm was" transform="rotate(-151.583)"><path class="k24-line" d="M192 0H382.36" pathLength="1"/><path class="k24-arr" d="M366.36 -9l16 9 -16 9"/></g><g class="k24-arm is" transform="rotate(-90.000)"><path class="k24-line" d="M192 0H307.00" pathLength="1"/><path class="k24-arr" d="M291.00 -9l16 9 -16 9"/></g></svg><svg class="k24-core" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div class="k24-center">Kaygı<br>Endişe<br>Korku</div><div class="k24-point was down" style="--x:-353px;--y:191px"><b></b><span class="k24-name">İlişkiler</span></div><div class="k24-point was down" style="--x:353px;--y:191px"><b></b><span class="k24-name">Başarı</span></div><div class="k24-point was down" style="--x:0px;--y:326px"><b></b><span class="k24-name">Para</span></div><div class="k24-point was up" style="--x:353px;--y:-191px"><b></b><span class="k24-name">Mutluluk</span></div><div class="k24-point was up" style="--x:-353px;--y:-191px"><b></b><span class="k24-name">Bağımlılıklar</span></div><div class="k24-point is up" style="--x:0px;--y:-326px"><b></b></div></div>
+ <div class="k25-flow" style="--point:540px"><svg class="k25-cable" width="846" height="1080" viewBox="0 0 846 1080" aria-hidden="true">
+ <path class="k25-feed" pathLength="1" d="M428 540H486M469 527L486 540 469 553"/>
+ <g class="k25-split"><path d="M624 540H716"/><path d="M712 540Q762 540 762 490V280Q762 246 796 246H817" pathLength="1"/><circle cx="823" cy="246" r="7"/><path d="M712 540Q762 540 762 490V476Q762 442 796 442H817" pathLength="1"/><circle cx="823" cy="442" r="7"/><path d="M712 540Q762 540 762 590V604Q762 638 796 638H817" pathLength="1"/><circle cx="823" cy="638" r="7"/><path d="M712 540Q762 540 762 590V800Q762 834 796 834H817" pathLength="1"/><circle cx="823" cy="834" r="7"/></g></svg>
+ <svg class="k25-symbol" width="132" height="132" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path pathLength="1" d="M-30 0 H-15 L-7 -19 L3 19 L12 -8 L17 0 H30"/></svg><h2 class="k24-name k25-title" data-adim="1" data-acilis="solma">Sağlık</h2></div>
  <div class="k24-pairs c4"><div class="k24-row">
     <p class="k24-cause" data-adim="1" data-acilis="solma">Sürekli bedeni kontrol etmek</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Hastalanma korkusu</span></p>
@@ -4435,6 +4495,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
     <p class="k24-cause" data-adim="1" data-acilis="solma">Panik atak, anksiyete</p>
     <p class="k24-fear" data-adim="2" data-acilis="solma"><svg width="58" height="38" viewBox="0 0 58 38" aria-hidden="true"><path d="M3 19H52 M37 4L52 19 37 34" pathLength="1"/></svg><span>Ölüm ve kontrolü kaybetme korkusu</span></p>
    </div></div>
+ 
 </section>
 
 <section data-no="59" class="slayt d-ifade" data-sahne="B6" data-kaynak="yeni" data-bolum="korku-iliski" data-zemin="kagit" data-ag="yok" data-konu="Sağlık" data-baslik="Sağlık · Geri bildirim"></section>
@@ -7748,54 +7809,171 @@ window.ZK_AYAR = {
       el:fist(elbow,wrist)
     };
   }
-  hareketKaydet('tepki24', {
-    cizim:true,
-    kur:function(s,H) {
-      H.hepsi('.t25-fig',s).forEach(function(fig,i){
-        var pose=i===1?t25Savas(1):t25Ciz(t25Poz[i][3],i===0?-1:1);
-        Object.keys(pose).forEach(function(k){fig.appendChild(H.svg('path',{'class':k,d:pose[k]}));});
+
+  
+ 
+  var t25Kayit=new WeakMap();
+  function t25Ease(a,b,t){
+    var u=Math.max(0,Math.min(1,(t-a)/(b-a)));
+    return u*u*(3-2*u);
+  }
+  function t25Yer(el,x,y,k,dy){
+    el.setAttribute('transform','translate('+x+' '+y+') scale('+k+' '+(dy==null?k:dy)+') translate('+(-x)+' '+(-y)+')');
+  }
+  function t25PozYaz(paths,pose){
+    Object.keys(paths).forEach(function(k){paths[k].setAttribute('d',pose[k]);});
+  }
+  function t25Kos(t,still,q){
+    
+ 
+    var first=t<3460, local=first?t:(t-3460)%7010;
+    var dur=first?3460:1610, w=still?0:t25Ease(0,280,local)*(1-t25Ease(dur-320,dur,local));
+    var phase=still?0:(local/dur*(first?5:2))%1, a=phase*Math.PI*2, rest=still?0:Math.sin(t*.0026);
+    var x=257+(first&&!still?103*(1-t25Ease(0,2850,t)):0)+w*4*Math.sin(a*2);
+    var y=297+w*(-9+12*Math.sin(2*a-.85))+(1-w)*rest*1.6;
+    var hip=[x,y],shoulder=[x-46-7*w,y-102-2*Math.sin(a*2)*w],head=[shoulder[0]-31,shoulder[1]-55];
+    function leg(p,near){
+      var points=[[0,-91,493,0],[.18,-19,493,0],[.38,62,488,6],[.46,98,454,15],
+                  [.58,145,388,24],[.70,100,374,24],[.79,18,392,19],[.90,-76,440,11],[.967,-99,479,2],[1,-91,493,0]];
+      var i=1;while(p>points[i][0])i++;
+      var l=points[i-1],r=points[i],u=(p-l[0])/(r[0]-l[0]);
+      function at(j){return l[j]+(r[j]-l[j])*u;}
+      var dx=(near?-81:110)*(1-w)+w*at(1),fy=(near?493:484)*(1-w)+w*at(2);
+      var dy=fy-y, d=Math.hypot(dx,dy), h=Math.sqrt(Math.max(0,116*116-d*d/4));
+      var toe=at(3)*w+(near?0:9)*(1-w);
+      return [[x+dx/2-dy*h/d,y+dy/2+dx*h/d],[x+dx,fy],[-Math.sqrt(900-toe*toe),toe]];
+    }
+    function arm(front){
+      var angle=.19+(front?1:-1)*(w*1.04*Math.cos(a-.22)+(1-w)*.91);
+      var el=[shoulder[0]+82*Math.sin(angle),shoulder[1]+82*Math.cos(angle)];
+      var bend=angle-1.52;
+      return [el,[el[0]+72*Math.sin(bend),el[1]+72*Math.cos(bend)]];
+    }
+    var far=leg((phase+.5)%1,false),near=leg(phase,true),fa=arm(false),na=arm(true);
+    var pose=t25Ciz([hip,shoulder,head,far[0],far[1],near[0],near[1],fa[0],fa[1],na[0],na[1]],-1);
+    pose.ayak='M'+far[1].join(' ')+'l'+far[2].join(' ')+'M'+near[1].join(' ')+'l'+near[2].join(' ');
+    t25PozYaz(q.paths,pose);
+    q.trace.setAttribute('transform','translate('+(x-257+w*39*Math.sin(2*a))+' 0)');
+    q.trace.style.opacity=.57+.35*w;
+    q.dust.forEach(function(el,i){
+      var p=(phase*2+i*.21)%1, cx=[270,402,388,481,537][i],cy=[502,502,433,442,473][i];
+      var k=1-w+w*(.24+.88*p), tx=w*(104*p-65)-k*cx+cx, ty=w*((i<2?6:49)*(1-p)-25*p);
+      el.setAttribute('transform','translate('+(tx+x-257)+' '+(ty+cy*(1-k))+') scale('+k+')');
+      el.style.opacity=(i===1?.28:.54)*(1-w+w*Math.sin(Math.PI*p));
+    });
+  }
+  function t25Darbe(t,still,q){
+    
+ 
+    var first=t<3480, local=first?t:(t-3480)%6750, m=first?local%1160:local;
+    var u=m<795?m/795:1-t25Ease(795,1160,m);
+    if(!first){
+      if(m<420)u=1-t25Ease(0,420,m);
+      else if(m<1250)u=(m-420)/830;
+      else u=1;
+    }
+    var recoil=(first&&local>3115)||(!first&&m>1250);
+    if(still||recoil)u=1;
+    var hit=first?m-491:m-935;
+    var pulse=(still||recoil)?0:t25Ease(-50,24,hit)*(1-t25Ease(24,295,hit));
+    var power=still?1:t25Ease(.535,.625,u);
+    var pose=t25Savas(u);t25PozYaz(q.paths,pose);
+    var k=.34+.66*power+.21*pulse;
+    t25Yer(q.hit,476,185,k);q.hit.style.opacity=power;
+    q.wave.style.opacity=pulse*.82;t25Yer(q.wave,478,185,.38+Math.max(0,Math.min(1,hit/295))*1.05);
+    q.speed.style.opacity=still?.52:Math.max(pulse, .45*power);
+    q.speed.setAttribute('transform','translate('+(42*power-42)+' 0)');
+  }
+  function t25BuzKur(q,H){
+    var layers=[[[300,504,328,35,65],[239,503,240,88,46],[387,504,409,136,45],[188,504,158,239,40],[432,504,470,276,45]],
+                [[196,504,142,358,49],[411,504,448,315,56],[267,504,225,334,51],[345,504,370,385,53],[454,504,502,419,32],[304,504,292,432,36]]];
+    q.ice=[];q.snow=[];
+    layers.forEach(function(layer,i){
+      var root=H.sec(i?'.t25-on':'.t25-arka',q.el);
+      layer.forEach(function(v,j){
+        var x=v[0],y=v[1],dx=v[2]-x,dy=v[3]-y,b=v[4],k=dx*.78,h=dy*.78;
+        var prism=H.svg('g',{'class':'t25-prizma'});root.appendChild(prism);
+        function facet(name,d){prism.appendChild(H.svg('path',{'class':name,d:d}));}
+        var L=(k-b)+' '+h,R=(k+b)+' '+(h+10),top=dx+' '+dy,
+            botL=(-b*.78)+' 0',botR=b*.76+' 0',ridge=(k+.19*b)+' '+(h+16);
+        facet('buz-cam','M'+botL+'L'+L+' '+top+' '+R+' '+botR+'Z');
+        facet('buz-golge','M'+top+'L'+R+' '+botR+' 7 0 '+ridge+'Z');
+        facet('buz-isik','M'+top+'L'+L+' '+ridge+'Z');
+        facet('buz-kenar','M'+L+'L'+ridge+' '+R+'M'+ridge+'L7 0');
+        q.ice.push({el:prism,x:x,y:y,start:(i?1150:285)+j*(i?208:185)});
       });
+    });
+    [[144,168,1],[476,98,.84],[527,217,.72],[103,318,.62],[419,332,.78],[248,151,.82],[334,96,.7],[219,391,.76],[391,435,.8]].forEach(function(v,i){
+      var e=H.svg('path',{'class':i<4?'t25-kar':'t25-parilti',
+        d:i<4?'M0 -22V22M-19 -11L19 11M-19 11L19 -11M-6 -17L0 -12 6 -17M-6 17L0 12 6 17M-17 -3L-11 -6 -12 -14M17 3L11 6 12 14M17 -3L11 -6 12 -14M-17 3L-11 6 -12 14':'M0 -19Q2 -2 13 0Q2 2 0 19Q-2 2 -13 0Q-2 -2 0 -19Z'});
+      q.el.appendChild(e);q.snow.push({el:e,x:v[0],y:v[1],scale:v[2]});
+    });
+  }
+  function t25Donma(t,still,q){
+    var u=t25Ease(0,420,t),v=t25Ease(360,980,t);
+    var p=y14Mix(y14Mix(t25Dik,t25Poz[2][1],u),t25Poz[2][3],v);
+    var local=(t-3400)%4900;
+    var tremor=still?0:t<3400?t25Ease(330,870,t)*(1-t25Ease(2050,3400,t)):t25Ease(220,410,local)*(1-t25Ease(880,1330,local))*.64;
+    var shake=tremor*(4.7*Math.sin(t*.066)+1.1*Math.sin(t*.103));
+    [0,1,2,7,8,9,10].forEach(function(j){p[j][0]+=shake*(j===0?.2:j===2?1.21:1);});
+    t25PozYaz(q.paths,t25Ciz(p,1));
+    q.chill.style.opacity=u*(.61+.39*tremor);
+    q.chill.setAttribute('transform','translate('+(-shake)+' 0)');
+    q.ice.forEach(function(item){
+      var r=t25Ease(item.start,item.start+720,t);
+      item.el.setAttribute('transform','translate('+item.x+' '+item.y+') scale('+(.38+.62*r)+' '+r+')');
+      item.el.style.opacity=Math.min(1,r*5);
+    });
+    q.snow.forEach(function(o,i){
+      var z=still?0:Math.sin(t*.0033+i*2.31);
+      var e=t25Ease(1100+i*192,1630+i*192,t);
+      o.el.style.opacity=e*(.72+.28*z);
+      o.el.setAttribute('transform','translate('+o.x+' '+(o.y+(i<4?7*z:0))+') rotate('+(i<4?z*18:0)+') scale('+(e*o.scale*(1+.21*z))+')');
+    });
+  }
+  hareketKaydet('tepki24', {
+    kur:function(s,H){
+      var state={n:0,step:0,play:false,start:null,scene:H.sec('.t24-sahne',s)};
+      t25Kayit.set(s,state);
+      state.parts=H.hepsi('.t25-kare',s).map(function(el,i){
+        var fig=H.sec('.t25-fig',el),q={el:el,paths:{},draw:[t25Kos,t25Darbe,t25Donma][i]};
+        var pose=i===1?t25Savas(1):t25Ciz(t25Poz[i][3],i===0?-1:1);
+        Object.keys(pose).forEach(function(k){q.paths[k]=H.svg('path',{'class':k,d:pose[k]});fig.appendChild(q.paths[k]);});
+        if(i===0){
+          q.trace=H.sec('.t25-iz',el);q.dust=H.hepsi('.t25-toz > *',el);
+        }else if(i===1){
+          q.hit=H.sec('.t25-vurus',el);
+          q.wave=H.svg('path',{'class':'t25-dalga',d:'M507 118Q573 181 519 249'});
+          q.speed=H.svg('path',{'class':'t25-hiz',d:'M351 153h52m13 0h12M370 208h72'});
+          el.appendChild(q.wave);el.insertBefore(q.speed,fig);
+        }else{q.chill=H.sec('.t25-usume',el);t25BuzKur(q,H);}
+        q.draw(3480,true,q);return q;
+      });
+      H.sahneSaati(s,function(ms,still){
+        if(!state.n||!state.play)return;
+        var q=state.parts[state.n-1];
+        if(still){state.play=false;q.draw(3480,true,q);return;}
+        if(state.start==null||ms<state.start)state.start=ms;
+        q.draw(ms-state.start,false,q);
+      },3480,3600000,48);
     },
     son:function(s,a,H){
-      var n=Math.ceil(a/5), scene=H.sec('.t24-sahne',s);
-      if(n) scene.setAttribute('data-tepki',n); else scene.removeAttribute('data-tepki');
-      H.hepsi('.t25-kare',scene).forEach(function(el,i){el.classList.toggle('aktif',i+1===n);});
+      var r=t25Kayit.get(s),n=Math.ceil(a/5);
+      if(n!==r.n||a!==r.step+1||!H.hareketVar()){
+        r.play=false;r.start=null;
+        if(n)r.parts[n-1].draw(3480,true,r.parts[n-1]);
+      }
+      r.n=n;r.step=a;
+      if(n)r.scene.setAttribute('data-tepki',n);else r.scene.removeAttribute('data-tepki');
+      r.parts.forEach(function(q,i){q.el.classList.toggle('aktif',i+1===n);});
     },
     adim:function(s,a,t,hizli,H){
-      if(hizli || a%5!==1)return;
-      var n=(a-1)/5, fig=H.sec('.aktif .t25-fig',s);
-      if(!fig)return;
-      var frames=[],times=n===0?[0,.27,.65,1]:[0,.43,.86,1];
-      for(var i=0;i<=36;i++){
-        if(n===1){frames.push(t25Savas(i/36));continue;}
-        var u=i/36,j=u<times[1]?0:u<times[2]?1:2;
-        var v=(u-times[j])/(times[j+1]-times[j]);
-        frames.push(t25Ciz(y14Mix(t25Poz[n][j],t25Poz[n][j+1],v*v*(3-2*v)),n===0?-1:1));
-      }
-      H.hepsi('path',fig).forEach(function(path){
-        var k=path.getAttribute('class');
-        H.oyna(path,frames.map(function(f){return {d:'path("'+f[k]+'")'};}),{duration:[710,680,400][n],delay:t,easing:'linear'});
-      });
-      if(n===0){
-        belir(H.sec('.t25-iz',s),410,t+190,H.E.KALEM,H,'scaleX(.08)');
-        H.hepsi('.t25-toz > *',s).forEach(function(el,i){
-          var alpha=i===1 ? .28 : .56;
-          H.oyna(el,[{opacity:0,transform:'translate(-'+(30+i*41)+'px, 36px) scale(.08)'},{opacity:alpha,transform:'none'}],
-            {duration:438,delay:t+315+i*30,easing:H.E.GUCLU});
-        });
-      } else if(n===1) {
-        H.oyna(H.sec('.t25-vurus',s),[{opacity:0,transform:'scale(.22)'},{opacity:1,transform:'scale(1.12)',offset:.36},{opacity:1,transform:'none'}],{duration:270,delay:t+410,easing:H.E.VUR});
-      } else {
-        var shake=[];
-        for(var tick=0;tick<=18;tick++) shake.push({transform:'translateX('+(tick===0?0:(tick%2?1:-1)*6*(1-tick/18))+'px)'});
-        H.oyna(fig,shake,{duration:623,delay:t+285,easing:'linear'});
-        H.hepsi('.t25-buz',s).forEach(function(el,i){
-          belir(el,490,t+300+i*112,H.E.KALEM,H,'scale(.78, .01)');
-        });
-        belir(H.sec('.t25-usume',s),230,t+330,H.E.GUCLU,H);
-      }
+      if(a%5!==1||new URLSearchParams(location.search).has('kare')||
+        matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      var r=t25Kayit.get(s),q=r.parts[r.n-1];r.start=null;r.play=true;q.draw(0,false,q);
     }
   });
+
 
   
  
@@ -9483,17 +9661,12 @@ hareketKaydet("z23-akis",{
 hareketKaydet('k24-kol',{
  adim:function(s,a,t,hizli,H){
    if(a!==1 || hizli)return;
-   function move(el,frames,ms){if(el)H.oyna(el,frames,{duration:ms,easing:H.E.GUCLU,fill:'backwards'});}
-   move(H.sec('.k24-plot',s),[{transform:'translateX(520px)'},{transform:'none'}],365);
-   H.hepsi('.k24-point',s).forEach(function(pt){
-     var dx=parseFloat(pt.style.getPropertyValue('--x'))-parseFloat(pt.style.getPropertyValue('--u'));
-     var dy=parseFloat(pt.style.getPropertyValue('--y'))-parseFloat(pt.style.getPropertyValue('--v'));
-     move(pt,[{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'none'}],365);
-   });
-   move(H.sec('.wide',s),[{opacity:1},{opacity:0}],155);
-   move(H.sec('.narrow',s),[{opacity:0},{opacity:0,offset:.26},{opacity:1}],355);
-   move(H.sec('.k24-icon',s),[{opacity:0,transform:'scale(.3)'},{opacity:1,transform:'none'}],320);
-   move(H.sec('.k24-pairs',s),[{opacity:0,transform:'translateX(68px)'},{opacity:0,offset:.29},{opacity:1,transform:'none'}],225);
+   var diff=s.getAttribute('data-sahne')==='K5'?49:0;
+   function go(el,frames,ms){if(el)H.oyna(el,frames,{duration:ms,easing:H.E.GUCLU,fill:'backwards'});}
+   go(H.sec('.k24-plot',s),[{transform:'translate(697px,'+diff+'px) scale(1)'},{transform:'translate(0,0) scale(.87)'}],430);
+   go(H.sec('.k25-symbol',s),[{opacity:0,transform:'scale(.68)'},{opacity:1,transform:'none'}],290);
+   go(H.sec('.k25-flow',s),[{opacity:0},{opacity:0,offset:.36},{opacity:1}],209);
+   go(H.sec('.k24-pairs',s),[{opacity:0,transform:'translateX(34px)'},{opacity:0,offset:.22},{opacity:1,transform:'none'}],207);
  }
 });
   })();
