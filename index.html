@@ -1224,7 +1224,21 @@ video.video-bekliyor { outline: 4px solid var(--z-isaret); outline-offset: -4px;
  
 .t-alt { letter-spacing: -.02em; }
  
-[data-bolum="teklif"] .kapanis-portre > img { -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent 94%); mask-image: linear-gradient(180deg, #000 62%, transparent 94%); }
+[data-hareket="b06-kapanis"] .kapanis-portre > img {
+  --veda-maske: linear-gradient(180deg, #000 55%, rgba(0,0,0,.91) 66%, rgba(0,0,0,.49) 79%, rgba(0,0,0,.09) 91%, transparent 98%);
+  -webkit-mask-image: var(--veda-maske);
+  mask-image: var(--veda-maske);
+}
+.slayt[data-hareket="b06-kapanis"] .kapanis-portre::before,
+.slayt[data-hareket="b06-kapanis"] .kapanis-portre::after {
+  display:block; content:""; position:absolute; inset:0; border:0; pointer-events:none;
+}
+.slayt[data-hareket="b06-kapanis"] .kapanis-portre::before {
+  background:radial-gradient(ellipse 506px 550px at 1080px 43%, rgba(42,82,145,.71), rgba(26,61,119,.41) 55%, transparent 100%);
+}
+.slayt[data-hareket="b06-kapanis"] .kapanis-portre::after {
+  background:radial-gradient(ellipse 448px 583px at 1060px 30%, transparent 20%, rgba(9,31,79,.07) 51%, rgba(6,23,66,.25) 83%, transparent 110%);
+}
 [data-bolum="teklif"] .icerik--hafif .icerik-kutu > .t-baslik, [data-bolum="teklif"] .icerik-satir--tek > .t-baslik { font-size: var(--t-buyuk); line-height: 1; }
 
  
@@ -2408,7 +2422,7 @@ html:not(.yakala) #sahne:not(.anlik) .slayt.etkin .ag16.gorunur .ag-n{animation:
 .b06-fiyat .t17-both {top:422px;display:flex;align-items:center;justify-content:center;gap:132px;font-size:83px;line-height:1.14;letter-spacing:-.04em;font-weight:700}
 .t17-both p {position:relative;white-space:nowrap}
 .t17-both p:first-child .t17-pen {height:18px}
-.b06-fiyat .t17-new {top:649px;line-height:1.05;font-size:156px;font-weight:800;white-space:nowrap;letter-spacing:-.04em;color:#e99630}
+.b06-fiyat .t17-new {top:625px;right:0;width:max-content;margin:0 auto;padding:20px 68px 30px;line-height:1.05;font-size:184px;font-weight:800;white-space:nowrap;letter-spacing:-.04em;background:var(--turuncu);color:#031f51}
 .b06-fiyat .t17-new,.b06-fiyat .t17-both {transition:none}
 .b06-fiyat[data-adim-simdi="1"] .t17-total {transform:translateY(-96px) scale(.62)}
 .b06-fiyat[data-adim-simdi="1"] .t17-both {top:607px}
@@ -2613,8 +2627,8 @@ html:not(.yakala) #sahne:not(.anlik) .slayt.etkin .ag16.gorunur .ag-n{animation:
 .slayt[data-hareket="b06-kapanis"] .kapanis-metin {position:absolute;left:96px;top:0;height:1080px;gap:56px;width:1010px}
 .slayt[data-hareket="b06-kapanis"] .kapanis-metin h2 {font-size:178px;letter-spacing:-.055em;white-space:nowrap;padding-bottom:48px;border-bottom:2px solid var(--z-isaret)}
 .slayt[data-hareket="b06-kapanis"] .kapanis-metin p {font-size:83px;line-height:1.05;letter-spacing:-.035em}
-.slayt[data-hareket="b06-kapanis"] .kapanis-portre {position:absolute;top:0;left:750px;width:1170px;height:1080px;overflow:hidden;pointer-events:none}
-.slayt[data-hareket="b06-kapanis"] .kapanis-portre img {width:100%;height:100%;object-fit:cover;object-position:138px -98px;mask-image:none}
+.slayt[data-hareket="b06-kapanis"] .kapanis-portre {position:absolute;top:0;left:400px;width:1520px;isolation:isolate;height:1080px;overflow:hidden;pointer-events:none}
+.slayt[data-hareket="b06-kapanis"] .kapanis-portre img {width:100%;height:100%;object-fit:cover;object-position:355px -166px;transform-origin:71% 30%;position:relative}
 
  
 
