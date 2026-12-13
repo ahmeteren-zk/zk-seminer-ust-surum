@@ -2011,14 +2011,6 @@ html:not(.yakala) #sahne:not(.anlik) .slayt.etkin .gorunur .v16-koyu{animation:v
 
 [data-bolum="para-maliyet"] .seminer-zihin-agi { position: absolute; right: 120px; top: 96px; width: 520px; height: 355px; opacity: .52; }
 
-[data-hareket="sY3-yorunge"] .b05-y3-merkez { position: absolute; width: 510px; left: -255px; top: -158px; display: grid; justify-items: center; text-align: center; }
-[data-hareket="sY3-yorunge"] .k14-virus-svg { width: 240px; height: 240px; }
-[data-hareket="sY3-yorunge"] .b05-y3-merkez p { max-width: 500px; }
-[data-hareket="sY3-yorunge"] .b05-y3-bag path { fill: none; stroke-dasharray: 1; }
-[data-hareket="sY3-yorunge"] .k14-govde, [data-hareket="sY3-yorunge"] .k14-ic { fill: none; stroke: var(--z-isaret); stroke-width: 7; stroke-linecap: round; }
-[data-hareket="sY3-yorunge"] .k14-ic { stroke-width: 5; }
-[data-hareket="sY3-yorunge"] .k14-diken { stroke: var(--z-isaret); stroke-width: 6; stroke-linecap: round; }
-[data-hareket="sY3-yorunge"] .k14-uc { fill: var(--z-isaret); }
 
 [data-bolum="para-maliyet"] .b05-nasil-oku { display: grid; grid-template-columns: 475px minmax(0, 1fr); gap: 48px; align-items: center; height: 100%; }
 [data-bolum="para-maliyet"] .b05-nasil-oku h2 { font-size: var(--t-ekran); }
@@ -2727,7 +2719,9 @@ html:not(.yakala) #sahne:not(.anlik) .slayt.etkin .ag16.gorunur .ag-n{animation:
 .f26-feature>span {display:inline-block;position:relative}
 .f26-feature b {color:var(--turuncu-parlak);font-weight:800}
 .f26-feature svg {position:absolute;left:0;top:calc(100% + 3px);width:100%;height:21px;fill:none;stroke:var(--turuncu);stroke-width:7;stroke-linecap:round}
-.f26-final {position:absolute;top:675px;left:0;right:0;width:max-content;margin:auto;background:var(--turuncu);color:var(--v2-murekkep);font-size:151px;line-height:1.08;letter-spacing:-.038em;font-weight:820;padding:14px 48px 22px;white-space:nowrap;z-index:2}
+.f26-final {position:absolute;top:675px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:46px;width:max-content;margin:auto;white-space:nowrap;z-index:2}
+.f26-final .s28-special {color:var(--kagit);font-size:76px;line-height:1.1;letter-spacing:-.033em;font-weight:740}
+.s28-sale {position:relative;background:var(--turuncu);color:var(--v2-murekkep);font-size:151px;line-height:1.08;letter-spacing:-.038em;font-weight:820;padding:14px 48px 22px}
 .f26 .f26-burst.sahne-efekt {
   position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none;z-index:0;
    
@@ -2741,7 +2735,7 @@ html:not(.yakala) #sahne:not(.anlik) .slayt.etkin .ag16.gorunur .ag-n{animation:
 .f26-burst i:nth-child(3n) {width:11px;height:19px}
 .f26-burst i:nth-child(7n) {width:8px;height:38px}
 .f26-burst i:nth-child(11n) {width:15px;height:15px;border-radius:50%}
-.f26-final>span {position:relative;z-index:1}
+.s28-sale>span {position:relative;z-index:1}
 .f26-final .f26-glint {position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .f26-glint i {display:block;opacity:0;height:100%;width:34%;border-left:20px solid rgba(255,246,211,.41);border-right:6px solid rgba(255,246,211,.52);background:rgba(255,246,211,.18)}
 @media print,(prefers-reduced-motion:reduce) {
@@ -2770,25 +2764,28 @@ html:not(.yakala) #sahne:not(.anlik) .slayt.etkin .ag16.gorunur .ag-n{animation:
 .f26-total p{width:max-content;margin:0 auto}
 
 
+
+
  
 .slayt.r27 {display:block;color:var(--z-guclu);font-size:44px;font-weight:520;line-height:1.15;letter-spacing:-.021em}
 .r27 :is(h2,h3,h4,p){margin:0}
 .r27 :is(h2,h3,h4){font-weight:770;letter-spacing:-.029em}
-.r27-top, .r27-date, .r27-date p, .r27-art, .r27-extras>div, .r27-contact, .r27-join, .r27-prices {display:flex;align-items:center}
-.r27-top{position:absolute;top:106px;left:96px;right:96px;justify-content:space-between}
-.r27-top h2{font-size:77px;line-height:1.08;font-weight:820;white-space:nowrap}
-.r27-top h2 span,.r27-dot {color:var(--z-anlam)}
+.r27-top, .r27-date, .r27-art, .r27-extras>div, .r27-contact, .r27-prices {display:flex;align-items:center}
+.r27-top{position:absolute;top:107px;left:96px;right:96px;justify-content:space-between}
+.r27-top h2{font-size:62px;line-height:1.08;font-weight:820;white-space:nowrap}
+.r27-top h2 span {color:var(--z-anlam)}
 .r27-date{gap:20px}
 .r27-date svg,.r27-extras svg,.r27-contact svg,.r27-action svg{width:60px;height:60px;stroke:var(--z-isaret);stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
-.r27-date p{font-size:49px;letter-spacing:-.023em;gap:18px;white-space:nowrap}
+.r27-date p{font-size:44px;letter-spacing:-.024em;line-height:1.05;color:#d1dded;white-space:nowrap}
+.r27-date b{display:block;font-size:46px;line-height:1.12;letter-spacing:-.026em;white-space:nowrap}
 .r27-date b{font-weight:670}
-.r27-links{position:absolute;inset:0;width:100%;height:480px;pointer-events:none;fill:var(--z-anlam)}
+.r27-links{position:absolute;top:-49px;left:0;width:100%;height:480px;pointer-events:none;fill:var(--z-anlam)}
 .r27-links path{fill:none;stroke:#6ca4dc;stroke-width:2;opacity:.36}
 .r27-links circle{opacity:.8}
-.r27-offer {position:absolute;display:grid;grid-template-columns:repeat(3,1fr);left:96px;right:96px;top:194px;text-align:center}
-.r27-point h3{font-size:50px;line-height:1.09;letter-spacing:-.034em;white-space:nowrap}
-.r27-point p{margin-top:15px;color:#d1dded;font-size:44px;line-height:1.12;letter-spacing:-.026em}
-.r27-art{height:269px;justify-content:center}
+.r27-offer {position:absolute;display:grid;grid-template-columns:repeat(3,1fr);left:96px;right:96px;top:201px;text-align:center}
+.r27-point h3{font-size:48px;line-height:1.09;letter-spacing:-.034em;white-space:nowrap}
+.r27-point p{margin-top:13px;color:#d1dded;font-size:36px;line-height:1.16;letter-spacing:-.02em}
+.r27-art{height:160px;justify-content:center;transform:scale(.635)}
 .r27-frame{position:relative;width:214px;height:214px;border:3px solid #70beff;border-radius:50%;padding:7px}
 .r27-pic{position:relative;overflow:hidden;background:#c3dbf2;width:100%;height:100%;border-radius:50%}
 .r27-pic img{position:absolute;max-width:none;left:-28%;top:-27%;width:142%;height:auto}
@@ -2818,24 +2815,31 @@ html:not(.yakala) #sahne:not(.anlik) .slayt.etkin .ag16.gorunur .ag-n{animation:
 .r27-box{fill:#ffb447}
 .r27-tie{stroke-width:7;stroke:var(--z-isaret);fill:none}
 .r27-tape{fill:#fff2ce;stroke:none}
-.r27-extras {position:absolute;top:636px;left:114px;right:114px;display:flex;justify-content:space-around;align-items:center;border-top:2px solid #425984;padding-top:31px}
-.r27-extras>div{gap:24px}
-.r27-extras svg{width:78px;height:78px}
-.r27-extras h4{font-size:46px;line-height:1.12;font-weight:730}
-.r27-extras p{font-size:44px;margin-top:6px;color:#d1dded}
-.r27-band{position:absolute;left:0;right:0;bottom:0;top:818px;padding:29px 96px 94px;display:grid;align-items:center;grid-template-columns:549px 484px 695px;background:#f6f3ec;color:#061d4a}
+.r27-extras {position:absolute;top:689px;left:100px;right:100px;display:flex;justify-content:space-between;align-items:center}
+.r27-extras>div{gap:16px}
+.r27-extras svg{width:60px;height:60px}
+.r27-extras h4{font-size:44px;line-height:1.06;font-weight:730}
+.r27-extras p{font-size:37px;margin-top:7px;line-height:1.1;letter-spacing:-.021em;color:#d1dded}
+.r28-topics{position:absolute;top:565px;left:98px;right:98px;border-block:2px solid #3c5681;display:flex;align-items:center;gap:42px;padding:12px 0 12px}
+.r28-topics h4{font-size:44px;color:#ffb348}
+.r28-topics p{font-size:37px;color:#d1dded;letter-spacing:-.015em;line-height:1.12}
+.r27-band{position:absolute;left:0;right:0;bottom:0;top:837px;padding:10px 96px 97px;display:grid;align-items:center;grid-template-columns:537px 528px 663px;background:#f6f3ec;color:#061d4a}
 .r27-band p{font-size:44px;letter-spacing:-.025em;white-space:nowrap;line-height:1.18}
 .r27 .r27-band strong{display:block;color:#061d4a;font-weight:820;font-size:57px;letter-spacing:-.035em;line-height:1.15;white-space:nowrap}
 .r27-contact {gap:19px}
 .r27-contact svg{width:74px;height:74px;stroke:#138467;stroke-width:4}
 .r27-terms{text-align:center;border-left:2px solid #c5cbd3;border-right:2px solid #c5cbd3}
-.r27 .r27-terms strong{font-size:57px;color:#924a03}
+.r27 .r27-terms strong{font-size:47px;color:#924a03;line-height:1.07}
+.r27-terms p{font-size:37px;line-height:1.12;font-weight:630}
+.r27-terms p:last-child{font-weight:540}
+.r27-band .r27-contact p{font-size:36px;line-height:1.10;font-weight:620}
+.r27-band .r27-contact p:last-child{font-weight:510}
+.r27 .r27-band .r27-contact strong{font-size:54px;line-height:1.04}
+.r27 .r27-top h2{font-size:58px}
+.r27 .r27-date p{font-size:40px}
+.r27 .r27-date{gap:15px}
 .r27-action{position:relative;height:128px}
-.r27-action>div,.r27-action>p{position:absolute;inset:0;align-items:center;justify-content:center}
-.r27-action .r27-join{font-size:60px;gap:26px;font-weight:790}
-.r27-action .r27-join svg{width:92px;stroke:#d9821d;stroke-width:6}
-.r27[data-adim-simdi="1"] .r27-join {display:none}
-.r27-action .r27-prices{gap:37px;text-align:center;justify-content:center;padding-left:30px}
+.r27-action .r27-prices{position:absolute;inset:0;gap:40px;text-align:center;justify-content:flex-end}
 .r27-prices div{display:grid;justify-items:center;gap:5px}
 .r27 .r27-prices div:first-child strong{position:relative;color:#566884;font-size:62px;padding-inline:6px}
 .r27-prices div:first-child strong::after{content:'';position:absolute;left:1%;top:47%;width:98%;height:7px;border-radius:5px;background:#df882d;transform:rotate(-6deg)}
@@ -5840,26 +5844,80 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
   <div class="seminer-zihin-agi" aria-hidden="true"></div>
 </section>
 
-<section data-no="129" class="slayt d-sema d-sema--yorunge" data-sahne="Y3" data-kaynak="yeni" data-bolum="para-maliyet" data-zemin="gece" data-ag="yok" data-hareket="sY3-yorunge">
-  <div class="yorunge">
-    <div class="yorunge-halka">
-      <svg class="yorunge-svg" viewBox="-400 -400 800 800" aria-hidden="true" data-adim="1">
-        <g class="b05-y3-bag">
-          <path class="y-kol" pathLength="1" d="M-96 -27Q-238 4 -395 150"/>
-          <path class="y-kol" pathLength="1" d="M96 -27Q238 4 395 150"/>
-          <path class="y-kol" pathLength="1" d="M0 235V300"/>
-          <path class="y-kol" pathLength="1" d="M0 -134V-300"/>
-          <path class="y-kol" pathLength="1" d="M91 -73L350 -170"/>
-        </g>
-      </svg>
-      <div class="yorunge-et yorunge-et--sol" style="--x:-395px;--y:150px"><span class="t-okuma" data-adim="1">İlişkiler</span></div>
-      <div class="yorunge-et yorunge-et--sag" style="--x:395px;--y:150px"><span class="t-okuma" data-adim="1">Başarı</span></div>
-      <div class="yorunge-et yorunge-et--alt" style="--x:0px;--y:300px"><span class="t-okuma" data-adim="1">Para</span></div>
-      <div class="yorunge-et yorunge-et--ust" style="--x:0px;--y:-300px"><span class="t-okuma" data-adim="1">Sağlık</span></div>
-      <div class="yorunge-et yorunge-et--sag" style="--x:350px;--y:-170px"><span class="t-okuma" data-adim="1">Mutluluk</span></div>
-    </div>
-    <div class="b05-y3-merkez"><svg class="k14-virus-svg" viewBox="-120 -120 240 240" aria-hidden="true"><circle class="k14-govde" r="61"/><line class="k14-diken" x1="62.0" y1="0.0" x2="84.0" y2="0.0"/><circle class="k14-uc" cx="84.0" cy="0.0" r="6"/><line class="k14-diken" x1="53.7" y1="31.0" x2="72.7" y2="42.0"/><circle class="k14-uc" cx="72.7" cy="42.0" r="6"/><line class="k14-diken" x1="31.0" y1="53.7" x2="42.0" y2="72.7"/><circle class="k14-uc" cx="42.0" cy="72.7" r="6"/><line class="k14-diken" x1="0.0" y1="62.0" x2="0.0" y2="84.0"/><circle class="k14-uc" cx="0.0" cy="84.0" r="6"/><line class="k14-diken" x1="-31.0" y1="53.7" x2="-42.0" y2="72.7"/><circle class="k14-uc" cx="-42.0" cy="72.7" r="6"/><line class="k14-diken" x1="-53.7" y1="31.0" x2="-72.7" y2="42.0"/><circle class="k14-uc" cx="-72.7" cy="42.0" r="6"/><line class="k14-diken" x1="-62.0" y1="0.0" x2="-84.0" y2="0.0"/><circle class="k14-uc" cx="-84.0" cy="0.0" r="6"/><line class="k14-diken" x1="-53.7" y1="-31.0" x2="-72.7" y2="-42.0"/><circle class="k14-uc" cx="-72.7" cy="-42.0" r="6"/><line class="k14-diken" x1="-31.0" y1="-53.7" x2="-42.0" y2="-72.7"/><circle class="k14-uc" cx="-42.0" cy="-72.7" r="6"/><line class="k14-diken" x1="-0.0" y1="-62.0" x2="-0.0" y2="-84.0"/><circle class="k14-uc" cx="-0.0" cy="-84.0" r="6"/><line class="k14-diken" x1="31.0" y1="-53.7" x2="42.0" y2="-72.7"/><circle class="k14-uc" cx="42.0" cy="-72.7" r="6"/><line class="k14-diken" x1="53.7" y1="-31.0" x2="72.7" y2="-42.0"/><circle class="k14-uc" cx="72.7" cy="-42.0" r="6"/><path class="k14-ic" d="M-39.6 -2.4Q-25.2 -32.4 -4.8 -10.8T34.8 -2.4M-26.4 16.8Q-7.2 31.2 18 15.6"/></svg><p class="t-okuma">Kaygı, Endişe ve Korkular</p></div>
+<section data-no="129" class="slayt d-ifade k24" data-sahne="Y3" data-kaynak="yeni" data-bolum="para-maliyet" data-zemin="gece" data-ag="sessiz" data-baslik="Kaygı, Endişe ve Korku" data-hareket="k24-kol">
+ <div class="ag26 gorunur" role="group" aria-label="Kaygı, endişe ve korkunun altı alana yayılması">
+  <svg class="ag26-hat" width="1920" height="1080" viewBox="-960 -540 1920 1080" aria-hidden="true">
+   <g transform="scale(-1 1)">
+ <g class="ag26-lif">
+  <path d="M0 -220 L105 -357 268 -412 380 -353 M105 -357 L226 -308 268 -412 M226 -308 L326 -208 409 -244 380 -353 M326 -208 L190 -110 358 -18 409 -244 M190 110 L358 -18 434 125 306 202 190 110 M306 202 L246 294 383 380 M246 294 L125 393 0 220 M125 393 L0 450"/>
+  <circle cx="105" cy="-357" r="5"/><circle cx="268" cy="-412" r="4"/>
+  <circle cx="226" cy="-308" r="4"/><circle cx="326" cy="-208" r="5"/>
+  <circle cx="409" cy="-244" r="3"/><circle cx="358" cy="-18" r="5"/>
+  <circle cx="434" cy="125" r="4"/><circle cx="306" cy="202" r="5"/>
+  <circle cx="246" cy="294" r="4"/><circle cx="125" cy="393" r="5"/>
+  <circle cx="383" cy="380" r="3"/>
+ </g>
+  <g class="ag26-dal">
+    <path class="ag26-yol" d="M110 -190.526 C178 -308 268 -356 464 -356" pathLength="1"/>
+    <g class="ag26-isik" opacity="0"><circle r="18" opacity=".15"/><circle r="9"/><circle r="4" fill="var(--z-guclu)"/></g>
+  </g>
+  <g class="ag26-dal">
+    <path class="ag26-yol" d="M220 0 C371 0 393 -44 565 -44" pathLength="1"/>
+    <g class="ag26-isik" opacity="0"><circle r="18" opacity=".15"/><circle r="9"/><circle r="4" fill="var(--z-guclu)"/></g>
+  </g>
+  <g class="ag26-dal">
+    <path class="ag26-yol" d="M110 190.526 C188 325 273 268 464 268" pathLength="1"/>
+    <g class="ag26-isik" opacity="0"><circle r="18" opacity=".15"/><circle r="9"/><circle r="4" fill="var(--z-guclu)"/></g>
+  </g></g><g transform="scale(1 1)">
+ <g class="ag26-lif">
+  <path d="M0 -220 L105 -357 268 -412 380 -353 M105 -357 L226 -308 268 -412 M226 -308 L326 -208 409 -244 380 -353 M326 -208 L190 -110 358 -18 409 -244 M190 110 L358 -18 434 125 306 202 190 110 M306 202 L246 294 383 380 M246 294 L125 393 0 220 M125 393 L0 450"/>
+  <circle cx="105" cy="-357" r="5"/><circle cx="268" cy="-412" r="4"/>
+  <circle cx="226" cy="-308" r="4"/><circle cx="326" cy="-208" r="5"/>
+  <circle cx="409" cy="-244" r="3"/><circle cx="358" cy="-18" r="5"/>
+  <circle cx="434" cy="125" r="4"/><circle cx="306" cy="202" r="5"/>
+  <circle cx="246" cy="294" r="4"/><circle cx="125" cy="393" r="5"/>
+  <circle cx="383" cy="380" r="3"/>
+ </g>
+  <g class="ag26-dal">
+    <path class="ag26-yol" d="M110 -190.526 C178 -308 268 -356 464 -356" pathLength="1"/>
+    <g class="ag26-isik" opacity="0"><circle r="18" opacity=".15"/><circle r="9"/><circle r="4" fill="var(--z-guclu)"/></g>
+  </g>
+  <g class="ag26-dal">
+    <path class="ag26-yol" d="M220 0 C371 0 393 -44 565 -44" pathLength="1"/>
+    <g class="ag26-isik" opacity="0"><circle r="18" opacity=".15"/><circle r="9"/><circle r="4" fill="var(--z-guclu)"/></g>
+  </g>
+  <g class="ag26-dal">
+    <path class="ag26-yol" d="M110 190.526 C188 325 273 268 464 268" pathLength="1"/>
+    <g class="ag26-isik" opacity="0"><circle r="18" opacity=".15"/><circle r="9"/><circle r="4" fill="var(--z-guclu)"/></g>
+  </g></g>
+  </svg>
+  <div class="ag26-odak"><svg class="ag26-virus" viewBox="-196 -196 392 392" width="392" height="392" aria-hidden="true"><circle r="146"/><g transform="rotate(0)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(30)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(60)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(90)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(120)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(150)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(180)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(210)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(240)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(270)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(300)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g><g transform="rotate(330)"><path d="M0 -146V-174"/><circle cx="0" cy="-176" r="7"/></g></svg><div>Kaygı<br>Endişe<br>Korku</div></div>
+  
+  <div class="ag26-konu" style="left:420px;top:184px">
+   <svg width="168" height="168" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path d="M0 20 C-10 10 -26 0 -24 -12 C-22 -26 -6 -26 0 -16 C6 -26 22 -26 24 -12 C26 0 10 10 0 20Z" pathLength="1"/></svg>
+   <span>İlişkiler</span>
   </div>
+  <div class="ag26-konu" style="left:319px;top:496px">
+   <svg width="168" height="168" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path d="M-24 20 L-5 -14 L15 20 Z M7 5 L15 -7 L30 20 H15 M-5 -14 V-29 L12 -24 L-5 -18" pathLength="1"/></svg>
+   <span>Başarı</span>
+  </div>
+  <div class="ag26-konu" style="left:420px;top:808px">
+   <svg width="168" height="168" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path d="M-8 -22 V21 Q15 21 19 -1 M-18 -5 L10 -16 M-18 4 L10 -7" pathLength="1"/></svg>
+   <span>Para</span>
+  </div>
+  <div class="ag26-konu" style="left:1500px;top:184px">
+   <svg width="168" height="168" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path d="M-25 11 H25 M-15 11 A15 15 0 0 1 15 11 M0 -14 V-24 M-18 -7 L-25 -14 M18 -7 L25 -14 M-11 20 H11" pathLength="1"/></svg>
+   <span>Mutluluk</span>
+  </div>
+  <div class="ag26-konu" style="left:1601px;top:496px">
+   <svg width="168" height="168" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path d="M-22 -19 H-6 A7 7 0 1 1 6 -19 H21 V-5 A7 7 0 1 0 21 7 V22 H5 A7 7 0 1 0 -7 22 H-22 V6 A7 7 0 1 1 -22 -6Z" pathLength="1"/></svg>
+   <span>Bağımlılıklar</span>
+  </div>
+  <div class="ag26-konu" style="left:1500px;top:808px">
+   <svg width="168" height="168" viewBox="-44 -44 88 88" aria-hidden="true"><circle r="40"/><path d="M-30 0 H-15 L-7 -19 L3 19 L12 -8 L17 0 H30" pathLength="1"/></svg>
+   <span>Sağlık</span>
+  </div>
+ </div>
 </section>
 
 
@@ -6381,7 +6439,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
   <div class="f26-total"><p>Toplam Değer</p><strong><span data-ayar="egitim_toplam_deger"></span>
     <svg class="f26-cross" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1000 80"><path pathLength="1" d="M10 65 Q480 14 986 12"/></svg></strong></div>
   <div class="f26-benefits"><p data-adim="1" class="f26-feature"><span><span data-ayar="indirim_orani"></span> İndirim<svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 340 23"><path pathLength="1" d="M6 16 Q170 2 332 10"/></svg></span></p><p data-adim="2" class="f26-feature"><span>Peşin Fiyatına <span data-ayar="taksit_sayisi"></span> Taksit<svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 535 23"><path pathLength="1" d="M6 16 Q267 2 527 10"/></svg></span></p><p data-adim="3" class="f26-feature"><span><b>+</b> 1 Yıl Panele Sınırsız Erişim<svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 700 23"><path pathLength="1" d="M6 16 Q350 2 692 10"/></svg></span></p></div>
-<div class="f26-final" data-adim="4"><span data-ayar="fiyat_seminer"></span><i class="f26-glint" aria-hidden="true"><i></i></i></div>
+<div class="f26-final" data-adim="4"><strong class="s28-special">Seminere Özel</strong><div class="s28-sale"><span data-ayar="fiyat_seminer"></span><i class="f26-glint" aria-hidden="true"><i></i></i></div></div>
 <div class="f26-burst sahne-efekt" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </section>
 
@@ -6591,7 +6649,11 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
   <h2>Zihin Kodlama <span data-ayar="kamp_adi"></span></h2>
   <div class="r27-date">
     <svg aria-hidden="true" viewBox="0 0 64 64"><rect x="5" y="10" width="54" height="49" rx="8"/><path d="M6 24H58M18 4V15M46 4V15M21 40L29 48L44 33"/></svg>
-    <p><b data-ayar="egitim_baslangic"></b><span class="r27-dot">·</span><b data-ayar="yayin_saati"></b></p>
+    <div><p>Eğitim Başlangıcı</p><b data-ayar="egitim_baslangic"></b></div>
+  </div>
+  <div class="r27-date r28-clock">
+   <svg aria-hidden="true" viewBox="0 0 64 64"><circle cx="32" cy="32" r="27"/><path d="M32 14V33L44 41"/></svg>
+   <div><p>Haftalık Canlı Yayınlar</p><b data-ayar="yayin_saati"></b></div>
   </div>
 </div>
 <svg class="r27-links" viewBox="0 0 1920 480" aria-hidden="true">
@@ -6606,7 +6668,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
         <svg class="r27-camera" aria-hidden="true" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40"/><rect x="17" y="27" width="34" height="30" rx="8"/><path d="M55 35L69 27V57L55 49Z"/></svg>
       </div>
     </div>
-    <h3>30 Günlük Eğitim</h3><p>Günlük video ve uygulamalar</p>
+    <h3>30 Günlük Eğitim</h3><p>Günlük eğitim videoları<br>Her videonun sonunda<br>uygulama çalışmaları</p>
   </div>
   <div class="r27-point">
     <div class="r27-art">
@@ -6617,7 +6679,7 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
        <circle cx="215" cy="130" r="82"/><path class="r27-play" d="M195 90Q188 86 188 97V163Q188 174 198 168L253 136Q262 130 253 124Z"/>
       </svg>
     </div>
-    <h3>12 Saat Canlı Yayın</h3><p>Burak Hoca’yla soru-cevap</p>
+    <h3>12 Saat Canlı Yayın</h3><p>Burak Hoca’yla soru-cevap<br>Haftalık özet, sorgulama örnekleri<br>ve dönüşüm stratejileri</p>
   </div>
   <div class="r27-point">
     <div class="r27-art"><div class="r27-pc"><div class="r27-lid"><svg class="r27-screen" aria-hidden="true" viewBox="0 0 350 174" xmlns="http://www.w3.org/2000/svg">
@@ -6638,22 +6700,23 @@ html:not(.yakala) #sahne:not(.anlik) .r23-r3.etkin .r23-donusum.gorunur:not(:has
 </svg></div><div class="r27-base"></div>
       <svg viewBox="0 0 94 98" class="r27-present" aria-hidden="true"><path class="r27-wrap" d="M10 39H84V91Q84 95 80 95H14Q10 95 10 91Z"/><rect class="r27-box" x="4" y="29" width="86" height="19" rx="4"/><path class="r27-tie" d="M46 30C31 -12 0 7 19 21C24 25 36 27 46 30C64 -14 94 9 74 21C69 25 56 27 46 30Z"/><path class="r27-tape" d="M40 30H54V94H40Z"/></svg>
     </div></div>
-    <h3>1 Yıl Sınırsız Panel Erişimi</h3><p>Seminere özel hediye</p>
+    <h3>1 Yıl Sınırsız Panel Erişimi</h3><p>Podcast ve YouTube içerikleriyle<br>aktif öğrenme, takip ve rehberlik<br>Seminere özel hediye</p>
   </div>
 </div>
+<div class="r28-topics"><h4>Konular</h4><p>Kaygı ve korkular · Erteleme · Odaklanma · Özgüven ve motivasyon<br>Bağımlılıklar · Mutluluk · Sağlık · Başarı · Para ve hayatınızdaki diğer konular</p></div>
 <div class="r27-extras">
   <div><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M11 49V36A29 29 0 0 1 69 36V52Q69 68 48 68"/><rect x="6" y="33" width="16" height="25" rx="6"/><rect x="58" y="33" width="16" height="25" rx="6"/><rect x="35" y="64" width="15" height="8" rx="4"/></svg>
-    <div><h4>Birebir Mentörlük ve 7/24 Canlı Destek</h4><p>30 gün boyunca kişisel geri bildirim</p></div>
+    <div><h4>Birebir Mentörlük ve 7/24 Canlı Destek</h4><p>Psikolog ekibiyle günlük takip ve 30 gün boyunca<br>her çalışmaya özel kişisel geri bildirim</p></div>
   </div>
   <div><svg viewBox="0 0 80 80" aria-hidden="true"><rect x="6" y="27" width="68" height="16" rx="3"/><path d="M12 43V72H68V43M40 27V72M40 26C7 26 15-11 40 26C65-11 73 26 40 26Z"/></svg>
-    <div><h4>Hediye E-Katalog ve PDF’ler</h4><p>Yayın sonunda sohbette</p></div>
+    <div><h4>Hediye E-Katalog ve PDF’ler</h4><p>Yayın sonunda sohbetten<br>paylaşılacak.</p></div>
   </div>
 </div>
 <div class="r27-band">
-  <div class="r27-contact"><svg viewBox="0 0 64 64" aria-hidden="true" class="r27-wa"><path d="M10 46A26 26 0 1 1 20 55L5 59Z"/><path d="M20 18L26 20L29 27L25 31Q29 38 36 40L40 35L47 39L46 45Q41 51 26 40Q14 29 20 18Z"/></svg><div><p>WhatsApp Destek Hattı</p><strong data-ayar="whatsapp_destek"></strong></div></div>
-  <div class="r27-terms"><strong><span data-ayar="indirim_orani"></span> İndirim</strong><p>Peşin Fiyatına <span data-ayar="taksit_sayisi"></span> Taksit</p></div>
-  <div class="r27-action"><p class="r27-join" data-cik="1">Şimdi Katıl <svg viewBox="0 0 84 50" aria-hidden="true"><path d="M3 25H78M55 4L78 25L55 46"/></svg></p>
-   <div class="r27-prices" data-adim="1" data-acilis="solma"><div><p>Toplam Değer</p><strong data-ayar="egitim_toplam_deger"></strong></div><div><p>Seminere Özel</p><strong data-ayar="fiyat_seminer"></strong></div></div>
+  <div class="r27-contact"><svg viewBox="0 0 64 64" aria-hidden="true" class="r27-wa"><path d="M10 46A26 26 0 1 1 20 55L5 59Z"/><path d="M20 18L26 20L29 27L25 31Q29 38 36 40L40 35L47 39L46 45Q41 51 26 40Q14 29 20 18Z"/></svg><div><p>WhatsApp Destek Hattı</p><strong data-ayar="whatsapp_destek"></strong><p>Ödeme sorularınız için</p></div></div>
+  <div class="r27-terms"><strong><span data-ayar="indirim_orani"></span> İndirim</strong><p>Peşin Fiyatına <span data-ayar="taksit_sayisi"></span> Taksit</p><p>+ 1 Yıl Panel Erişimi Hediye</p></div>
+  <div class="r27-action">
+   <div class="r27-prices"><div><p>Toplam Değer</p><strong data-ayar="egitim_toplam_deger"></strong></div><div><p>Seminere Özel</p><strong data-ayar="fiyat_seminer"></strong></div></div>
   </div>
 </div>
 </section>
@@ -9499,16 +9562,6 @@ hareketKaydet('s116-zihin-agi', {
   }
 });
 
-hareketKaydet('sY3-yorunge', {
-  cizim: true,
-  adim: function (s, a, t, hizli, H) {
-    if (a !== 1 || hizli) return;
-    H.hepsi('.b05-y3-bag path', s).forEach(function (kol, i) {
-      b05Ciz(H, kol, t + 32 * i, H.SURE.orta);
-    });
-  }
-});
-
 
  
 var T13Y = {
@@ -9990,6 +10043,11 @@ hareketKaydet('t26-teklif',{
         var fee=Math.min(1,Math.max(0,(Math.abs(x-960)-405)/90));
         var textZone=Math.max(0,Math.min(1,(Math.abs(y-500)-60)/56));
         var fade=y<388?fee:1;
+        if(y>590&&y<951){
+          var orta=Math.max(0,Math.min(1,(Math.abs(x-960)-649)/82));
+          var alt=Math.max(0,Math.min(1,(Math.abs(y-761)-117)/61));
+          fade=Math.min(fade,Math.max(orta,alt));
+        }
         if(x>123&&x<1797)fade=Math.min(fade,textZone);
         frames.push({transform:tr,opacity:Math.min(1,p*20,(1-p)*6)*fade});
       }
@@ -10053,9 +10111,10 @@ hareketKaydet('k24-kol',{
  kur:function(s,H){
    var harita=H.sec('.ag26',s);
    if(!harita || !H.sahneSaati)return;
+   var agAdimi=s.getAttribute('data-sahne')==='Y3'?'0':'3';
    var saat=document.createElement('span');
    function acKapat(){
-     saat.classList.toggle('etkin',s.classList.contains('etkin')&&s.getAttribute('data-adim-simdi')==='3');
+     saat.classList.toggle('etkin',s.classList.contains('etkin')&&s.getAttribute('data-adim-simdi')===agAdimi);
    }
    new MutationObserver(acKapat).observe(s,{attributes:true,attributeFilter:['class','data-adim-simdi']});
    acKapat();
@@ -10083,13 +10142,14 @@ hareketKaydet('k24-kol',{
 
  adim:function(s,a,t,hizli,H){
    
-   if(a===3 && s.getAttribute('data-sahne')==='K6'){
+   var tekrar=s.getAttribute('data-sahne')==='Y3';
+   if((a===3 && s.getAttribute('data-sahne')==='K6') || (tekrar && a===0)){
      if(hizli)return;
      function yay(el,kare,sure,bekle,egri){
        H.oyna(el,kare,{duration:sure,delay:bekle||0,easing:egri||H.E.GUCLU,fill:'backwards',cizim:true});
      }
      yay(H.sec('.ag26-odak',s),[
-       {transform:'translateX(-697px) scale(.696)'},
+       {transform:tekrar?'scale(.86)':'translateX(-697px) scale(.696)'},
        {transform:'translateX(0) scale(1)'}
      ],365);
      yay(H.sec('.ag26-hat',s),[{opacity:0},{opacity:1}],270,164);
